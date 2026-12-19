@@ -1,0 +1,491 @@
+{
+  "$schema": "https://schemas.wp.org/trunk/theme.json",
+  "version": 3,
+  "title": "Santiago Detailing — Dual-Surface System",
+  "settings": {
+    "appearanceTools": true,
+    "useRootPaddingAwareAlignments": true,
+    "layout": {
+      "contentSize": "1200px",
+      "wideSize": "1320px"
+    },
+    "color": {
+      "defaultPalette": false,
+      "defaultGradients": false,
+      "defaultDuotone": false,
+      "custom": false,
+      "customGradient": false,
+      "palette": [
+        {
+          "slug": "surface-light",
+          "name": "Superficie Light (Canvas Web)",
+          "color": "#FFFFFF"
+        },
+        {
+          "slug": "surface-light-alt",
+          "name": "Superficie Light Alterna",
+          "color": "#F8FAFC"
+        },
+        {
+          "slug": "surface-light-subtle",
+          "name": "Superficie Light Sutil",
+          "color": "#F1F5F9"
+        },
+        {
+          "slug": "ink-primary",
+          "name": "Tinta Principal (Deep Ink)",
+          "color": "#0B1220"
+        },
+        {
+          "slug": "ink-secondary",
+          "name": "Tinta Secundaria",
+          "color": "#334155"
+        },
+        {
+          "slug": "ink-muted",
+          "name": "Tinta Metadatos (AA+)",
+          "color": "#475569"
+        },
+        {
+          "slug": "border-light",
+          "name": "Borde Light",
+          "color": "#E2E8F0"
+        },
+        {
+          "slug": "border-light-strong",
+          "name": "Borde Light Fuerte",
+          "color": "#CBD5E1"
+        },
+        {
+          "slug": "surface-dark",
+          "name": "Dark-Studio Canvas",
+          "color": "#090D12"
+        },
+        {
+          "slug": "surface-dark-alt",
+          "name": "Dark-Studio Panel",
+          "color": "#10161F"
+        },
+        {
+          "slug": "surface-dark-elevated",
+          "name": "Dark-Studio Elevado",
+          "color": "#17202C"
+        },
+        {
+          "slug": "brand-navy-950",
+          "name": "Azul Escudo Profundo",
+          "color": "#06203B"
+        },
+        {
+          "slug": "brand-navy-800",
+          "name": "Azul Escudo Faceta",
+          "color": "#1E3C53"
+        },
+        {
+          "slug": "brand-steel",
+          "name": "Acero Técnico",
+          "color": "#3D5369"
+        },
+        {
+          "slug": "chrome-highlight",
+          "name": "Cromo Destello (Texto Dark)",
+          "color": "#EDF0ED"
+        },
+        {
+          "slug": "chrome-core",
+          "name": "Plata Núcleo (Cuerpo Dark)",
+          "color": "#B5BCBE"
+        },
+        {
+          "slug": "chrome-muted",
+          "name": "Plata Metadatos (Dark)",
+          "color": "#8794A3"
+        },
+        {
+          "slug": "accent-cobalt",
+          "name": "Azul Cobalto CTA (Light)",
+          "color": "#1D4ED8"
+        },
+        {
+          "slug": "accent-cobalt-hover",
+          "name": "Azul Cobalto Hover",
+          "color": "#1E40AF"
+        },
+        {
+          "slug": "accent-cobalt-soft",
+          "name": "Azul Cobalto Suave",
+          "color": "#EFF6FF"
+        },
+        {
+          "slug": "accent-electric",
+          "name": "Azul Eléctrico CTA (Dark-Studio)",
+          "color": "#2B9BFF"
+        },
+        {
+          "slug": "whatsapp-deep",
+          "name": "WhatsApp Light (AA Texto Blanco)",
+          "color": "#15803D"
+        },
+        {
+          "slug": "whatsapp-bright",
+          "name": "WhatsApp Dark (AAA Texto Oscuro)",
+          "color": "#25D366"
+        },
+        {
+          "slug": "whatsapp-on-bright",
+          "name": "Texto sobre WhatsApp Bright",
+          "color": "#061A0E"
+        },
+        {
+          "slug": "semantic-star",
+          "name": "Estrella Reseña / Alerta",
+          "color": "#F59E0B"
+        },
+        {
+          "slug": "semantic-danger",
+          "name": "Estado Error",
+          "color": "#DC2626"
+        }
+      ],
+      "gradients": [
+        {
+          "slug": "shield-depth",
+          "name": "Escudo Azul Profundo",
+          "gradient": "linear-gradient(145deg, #1E3C53 0%, #102D4B 50%, #06203B 100%)"
+        },
+        {
+          "slug": "led-studio-glow",
+          "name": "Reflejo Cabina LED",
+          "gradient": "radial-gradient(ellipse 70% 45% at 50% 0%, rgba(43, 155, 255, 0.16) 0%, rgba(30, 60, 83, 0.12) 42%, rgba(9, 13, 18, 0) 75%)"
+        },
+        {
+          "slug": "chrome-bevel",
+          "name": "Bisel Cromo Metálico",
+          "gradient": "linear-gradient(135deg, #EDF0ED 0%, #B5BCBE 38%, #DBDADC 65%, #8794A3 100%)"
+        },
+        {
+          "slug": "hero-scrim",
+          "name": "Velo Hero Cabina",
+          "gradient": "linear-gradient(180deg, rgba(9, 13, 18, 0.72) 0%, rgba(9, 13, 18, 0.56) 50%, rgba(9, 13, 18, 0.86) 100%)"
+        }
+      ]
+    },
+    "typography": {
+      "defaultFontSizes": false,
+      "customFontSize": false,
+      "fluid": true,
+      "dropCap": false,
+      "fontFamilies": [
+        {
+          "slug": "display",
+          "name": "Plus Jakarta Sans (Display)",
+          "fontFamily": "'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif",
+          "fontFace": [
+            {
+              "fontFamily": "Plus Jakarta Sans",
+              "fontWeight": "600",
+              "fontStyle": "normal",
+              "fontDisplay": "swap",
+              "src": [
+                "file:./assets/fonts/plus-jakarta-sans-600.woff2"
+              ]
+            },
+            {
+              "fontFamily": "Plus Jakarta Sans",
+              "fontWeight": "700",
+              "fontStyle": "normal",
+              "fontDisplay": "swap",
+              "src": [
+                "file:./assets/fonts/plus-jakarta-sans-700.woff2"
+              ]
+            },
+            {
+              "fontFamily": "Plus Jakarta Sans",
+              "fontWeight": "800",
+              "fontStyle": "normal",
+              "fontDisplay": "swap",
+              "src": [
+                "file:./assets/fonts/plus-jakarta-sans-800.woff2"
+              ]
+            }
+          ]
+        },
+        {
+          "slug": "body",
+          "name": "Inter (UI y Cuerpo)",
+          "fontFamily": "'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif",
+          "fontFace": [
+            {
+              "fontFamily": "Inter",
+              "fontWeight": "400",
+              "fontStyle": "normal",
+              "fontDisplay": "swap",
+              "src": [
+                "file:./assets/fonts/inter-400.woff2"
+              ]
+            },
+            {
+              "fontFamily": "Inter",
+              "fontWeight": "500",
+              "fontStyle": "normal",
+              "fontDisplay": "swap",
+              "src": [
+                "file:./assets/fonts/inter-500.woff2"
+              ]
+            },
+            {
+              "fontFamily": "Inter",
+              "fontWeight": "600",
+              "fontStyle": "normal",
+              "fontDisplay": "swap",
+              "src": [
+                "file:./assets/fonts/inter-600.woff2"
+              ]
+            }
+          ]
+        },
+        {
+          "slug": "mono",
+          "name": "JetBrains Mono (Técnico / Tabular)",
+          "fontFamily": "'JetBrains Mono', ui-monospace, SFMono-Regular, monospace",
+          "fontFace": [
+            {
+              "fontFamily": "JetBrains Mono",
+              "fontWeight": "500",
+              "fontStyle": "normal",
+              "fontDisplay": "swap",
+              "src": [
+                "file:./assets/fonts/jetbrains-mono-500.woff2"
+              ]
+            },
+            {
+              "fontFamily": "JetBrains Mono",
+              "fontWeight": "600",
+              "fontStyle": "normal",
+              "fontDisplay": "swap",
+              "src": [
+                "file:./assets/fonts/jetbrains-mono-600.woff2"
+              ]
+            }
+          ]
+        }
+      ],
+      "fontSizes": [
+        {
+          "slug": "xs",
+          "name": "Kicker Mono (12px)",
+          "size": "0.75rem",
+          "fluid": false
+        },
+        {
+          "slug": "sm",
+          "name": "Pequeño UI (14px)",
+          "size": "0.875rem",
+          "fluid": false
+        },
+        {
+          "slug": "body",
+          "name": "Cuerpo Base (16px)",
+          "size": "1rem",
+          "fluid": false
+        },
+        {
+          "slug": "lead",
+          "name": "Entradilla (17-19px)",
+          "size": "1.1875rem",
+          "fluid": {
+            "min": "1.0625rem",
+            "max": "1.1875rem"
+          }
+        },
+        {
+          "slug": "h3",
+          "name": "Subtítulo H3 (19-24px)",
+          "size": "1.5rem",
+          "fluid": {
+            "min": "1.1875rem",
+            "max": "1.5rem"
+          }
+        },
+        {
+          "slug": "h2",
+          "name": "Sección H2 (24-36px)",
+          "size": "2.25rem",
+          "fluid": {
+            "min": "1.5rem",
+            "max": "2.25rem"
+          }
+        },
+        {
+          "slug": "h1",
+          "name": "Cabecera H1 (30-48px)",
+          "size": "3rem",
+          "fluid": {
+            "min": "1.875rem",
+            "max": "3rem"
+          }
+        },
+        {
+          "slug": "display",
+          "name": "Hero Display (36-64px)",
+          "size": "4rem",
+          "fluid": {
+            "min": "2.25rem",
+            "max": "4rem"
+          }
+        }
+      ]
+    },
+    "spacing": {
+      "defaultSpacingSizes": false,
+      "units": ["px", "rem", "%", "vw"],
+      "spacingSizes": [
+        { "slug": "10", "name": "XS (4px)", "size": "0.25rem" },
+        { "slug": "20", "name": "SM (8px)", "size": "0.5rem" },
+        { "slug": "30", "name": "MD (16px)", "size": "1rem" },
+        { "slug": "40", "name": "LG (24px)", "size": "1.5rem" },
+        { "slug": "50", "name": "XL (32px)", "size": "2rem" },
+        { "slug": "60", "name": "2XL (48px)", "size": "3rem" },
+        { "slug": "70", "name": "Sección (56-96px)", "size": "clamp(3.5rem, 2.5rem + 3.8vw, 6rem)" }
+      ]
+    },
+    "shadow": {
+      "defaultPresets": false,
+      "presets": [
+        {
+          "slug": "light-sm",
+          "name": "Elevación Light Suave",
+          "shadow": "0 1px 2px rgba(11, 18, 32, 0.05)"
+        },
+        {
+          "slug": "light-md",
+          "name": "Elevación Light Tarjeta",
+          "shadow": "0 10px 30px -10px rgba(11, 18, 32, 0.08)"
+        },
+        {
+          "slug": "light-lg",
+          "name": "Elevación Light Modal",
+          "shadow": "0 24px 60px -18px rgba(11, 18, 32, 0.14)"
+        },
+        {
+          "slug": "dark-glow-accent",
+          "name": "Halo LED Azul (Dark-Studio)",
+          "shadow": "0 0 24px rgba(43, 155, 255, 0.28)"
+        },
+        {
+          "slug": "dark-chrome-inset",
+          "name": "Bisel Superior Cromo",
+          "shadow": "inset 0 1px 0 rgba(237, 240, 237, 0.14)"
+        }
+      ]
+    },
+    "custom": {
+      "brand": {
+        "name": "Santiago Detailing",
+        "slogan": "Porque los detalles importan",
+        "handle": "@santiagodetailingcl",
+        "address": "Sierra Bella 1552, Santiago, Chile",
+        "hours": "Lunes a sábado, 10:00 a 19:00 hrs",
+        "whatsapp": "+56 9 4268 7175"
+      },
+      "heroOverlayOpacity": 0.68,
+      "headerHeight": "76px",
+      "radius": {
+        "xs": "6px",
+        "sm": "10px",
+        "md": "16px",
+        "lg": "24px",
+        "pill": "9999px"
+      },
+      "motion": {
+        "easeStandard": "cubic-bezier(0.22, 1, 0.36, 1)",
+        "durationFast": "150ms",
+        "durationBase": "240ms",
+        "durationSlow": "420ms"
+      },
+      "focusRing": {
+        "width": "2px",
+        "offset": "3px",
+        "colorLight": "#1D4ED8",
+        "colorDark": "#2B9BFF"
+      }
+    }
+  },
+  "styles": {
+    "color": {
+      "background": "var(--wp--preset--color--surface-light)",
+      "text": "var(--wp--preset--color--ink-secondary)"
+    },
+    "typography": {
+      "fontFamily": "var(--wp--preset--font-family--body)",
+      "fontSize": "var(--wp--preset--font-size--body)",
+      "lineHeight": "1.6"
+    },
+    "elements": {
+      "heading": {
+        "color": {
+          "text": "var(--wp--preset--color--ink-primary)"
+        },
+        "typography": {
+          "fontFamily": "var(--wp--preset--font-family--display)",
+          "fontWeight": "700",
+          "letterSpacing": "-0.025em",
+          "lineHeight": "1.15"
+        }
+      },
+      "h1": {
+        "typography": {
+          "fontSize": "var(--wp--preset--font-size--h1)"
+        }
+      },
+      "h2": {
+        "typography": {
+          "fontSize": "var(--wp--preset--font-size--h2)"
+        }
+      },
+      "h3": {
+        "typography": {
+          "fontSize": "var(--wp--preset--font-size--h3)"
+        }
+      },
+      "link": {
+        "color": {
+          "text": "var(--wp--preset--color--accent-cobalt)"
+        },
+        ":hover": {
+          "color": {
+            "text": "var(--wp--preset--color--accent-cobalt-hover)"
+          }
+        }
+      },
+      "button": {
+        "color": {
+          "background": "var(--wp--preset--color--accent-cobalt)",
+          "text": "var(--wp--preset--color--surface-light)"
+        },
+        "border": {
+          "radius": "var(--wp--custom--radius--sm)"
+        },
+        "typography": {
+          "fontFamily": "var(--wp--preset--font-family--display)",
+          "fontWeight": "600",
+          "fontSize": "var(--wp--preset--font-size--sm)"
+        },
+        "spacing": {
+          "padding": {
+            "top": "0.85rem",
+            "bottom": "0.85rem",
+            "left": "1.5rem",
+            "right": "1.5rem"
+          }
+        },
+        ":hover": {
+          "color": {
+            "background": "var(--wp--preset--color--accent-cobalt-hover)",
+            "text": "var(--wp--preset--color--surface-light)"
+          }
+        }
+      }
+    }
+  }
+}

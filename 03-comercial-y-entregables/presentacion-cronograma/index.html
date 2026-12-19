@@ -1,0 +1,434 @@
+<!doctype html><html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Santiago Detailing — Cronograma de trabajo (Dic 2026 – Ene 2027)</title>
+<link href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet">
+<style>/* Santiago Detailing — Deck cronograma. Tokens de marca (04-marca-y-media/linea-grafica/tokens.css) */
+:root{
+  --canvas:#090D12; --surface:#10161F; --elev:#17202C; --navy:#102D4B; --navy9:#06203B; --steel:#526F7F;
+  --chrome:#EDF0ED; --chrome2:#B5BCBE; --cta:#2B9BFF; --wa:#25D366; --warn:#F59E0B;
+  --paper:#F6F7F5; --white:#FFF; --ink:#111820; --body:#39434D; --muted:#66717C; --line:#E2E6E8; --line2:#C4CDD4;
+}
+@page web{ size:297mm 210mm; margin:0; }
+@page movil{ size:108mm 192mm; margin:0; }
+.web .slide{ page:web; --W:297mm; --H:210mm; --P:13mm 16mm 16mm; --h1:36pt; --h2:25pt; --tx:12pt; --sm:9.5pt; }
+.movil .slide{ page:movil; --W:108mm; --H:192mm; --P:8mm 7mm 11mm; --h1:21pt; --h2:15.5pt; --tx:8.6pt; --sm:6.8pt; }
+
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:#D9DEE2;color:var(--body);font-family:'Plus Jakarta Sans',sans-serif;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+.slide{width:var(--W);height:var(--H);padding:var(--P);margin:0 auto 6mm;position:relative;overflow:hidden;background:var(--paper);display:flex;flex-direction:column;font-size:var(--tx);line-height:1.55}
+.body{flex:1;display:flex;flex-direction:column;min-height:0}
+.stop{display:flex;justify-content:space-between;padding-bottom:2.5mm;border-bottom:1.5px solid var(--ink);margin-bottom:4mm}
+.sec,.clabel,.no,dt,.kw,.motivo,.cal-t,.h,.lg,.hit .d small,.fase .no{font-family:'JetBrains Mono',monospace;font-weight:500;letter-spacing:.16em;text-transform:uppercase}
+.sec{font-size:var(--sm);color:var(--steel)}
+.foot{position:absolute;left:0;right:0;bottom:0;margin:0 16mm 6mm;display:flex;justify-content:space-between;border-top:1px solid var(--line);padding-top:2mm;font-size:var(--sm);color:var(--muted)}
+.movil .foot{margin:0 7mm 4mm}
+h1,h2,h3,.big,.n,.hit .d,.t-disp{font-family:'Chakra Petch',sans-serif;color:var(--ink)}
+h1{font-size:var(--h1);line-height:1.08;font-weight:700}
+h2{font-size:var(--h2);line-height:1.12;font-weight:700;margin-bottom:4mm}
+h1 em,h2 em{font-style:normal;color:var(--cta)}
+.slide:not(.dark) h2 em{color:#1A6FC0}
+h3{font-size:calc(var(--tx)*1.25);font-weight:600;margin-bottom:1.5mm}
+.clabel{font-size:var(--sm);color:var(--steel);margin-bottom:2.5mm}
+strong{color:var(--ink);font-weight:600}
+ul{list-style:none}
+li{padding:1.8mm 0;border-bottom:1px solid var(--line)}
+li:last-child{border-bottom:none}
+li::before{content:"— ";color:var(--cta);font-weight:700}
+.note{font-size:var(--sm);color:var(--muted);margin-top:3mm}
+.note strong{color:#1A6FC0}
+.lede{font-size:calc(var(--tx)*1.15)}
+.mt{margin-top:4mm}
+.cols2{display:grid;grid-template-columns:1fr 1fr;gap:9mm;align-items:start}
+.movil .cols2{grid-template-columns:1fr;gap:3mm}
+.fig{border:1px solid var(--line);background:var(--white);padding:1.5mm;border-radius:2.5mm}
+.fig img{display:block;width:100%;height:58mm;object-fit:cover;border-radius:1.5mm}
+.movil .fig img{height:34mm}
+.fig figcaption{font-size:var(--sm);color:var(--muted);padding:1.2mm .5mm 0}
+.figrow{display:grid;grid-template-columns:1fr 1fr;gap:3mm}
+.figrow1 .fig img{height:95mm}
+.movil .figrow1 .fig img{height:42mm}
+.ic{width:1.3em;height:1.3em;vertical-align:-.3em;margin-right:1.5mm;color:var(--cta)}
+
+/* Dark */
+.slide.dark{background:radial-gradient(120% 90% at 85% 0%,#102D4B 0%,var(--canvas) 60%);color:var(--chrome2)}
+.dark h1,.dark h2,.dark h3,.dark strong,.dark .t-disp{color:var(--chrome)}
+.dark .stop{border-bottom-color:rgba(237,240,237,.3)}
+.dark .clabel,.dark .sec{color:#8FB4D9}
+.dark .foot{border-top-color:rgba(255,255,255,.15);color:#8794A3}
+.dark .note{color:#8794A3}
+.dark .paso{border-bottom-color:rgba(255,255,255,.14)}
+.dark .fig{background:rgba(255,255,255,.04);border-color:rgba(255,255,255,.15)}
+
+/* Cover */
+.cover .logos{display:flex;justify-content:space-between;align-items:center;margin-bottom:8mm}
+.cover .logos img{background:#fff;border-radius:2mm;padding:2mm 3mm;height:15mm}
+.cover .logos img.o2{height:11mm}
+.movil .cover .logos img{height:10mm}.movil .cover .logos img.o2{height:8mm}
+.cv-grid{display:grid;grid-template-columns:1.1fr 1fr;gap:10mm;align-items:center;flex:1}
+.movil .cv-grid{grid-template-columns:1fr;gap:5mm;align-items:start}
+.cover .fig.hero img{height:110mm}
+.movil .cover .fig.hero img{height:58mm}
+.rule{width:18mm;height:2px;background:var(--cta);margin:5mm 0}
+.sub{font-size:calc(var(--tx)*1.2)}
+.motivo{margin-top:5mm;font-size:var(--sm);color:#8FB4D9}
+
+/* Fases */
+.fases{display:grid;grid-template-columns:repeat(4,1fr);gap:5mm}
+.movil .fases{grid-template-columns:1fr 1fr;gap:3mm}
+.fase{border-top:2px solid var(--cta);padding-top:3mm;background:var(--white);padding:3mm;border-radius:0 0 2mm 2mm}
+.fase .no{font-size:var(--sm);color:var(--steel)}
+.fase h3{margin:1.5mm 0}
+.bar{display:flex;margin-top:auto;margin-bottom:8mm;border-radius:2mm;overflow:hidden;font-size:var(--sm);font-weight:600;color:#fff}
+.bar span{padding:2.5mm 3mm}
+.bar span:nth-child(1){background:#06203B}.bar span:nth-child(2){background:#1E3C53}.bar span:nth-child(3){background:#3D5369}.bar span:nth-child(4){background:#2B9BFF;color:#090D12}
+.movil .bar{display:none}
+
+/* Calendario */
+.cal{background:var(--white);border:1px solid var(--line);border-radius:3mm;padding:3mm;flex:1;display:flex;flex-direction:column;min-height:0}
+.cal-t{font-size:var(--sm);color:var(--steel);margin-bottom:2mm}
+.grid{display:grid;grid-template-columns:repeat(7,1fr);grid-template-rows:auto;grid-auto-rows:1fr;gap:1.2mm;flex:1}
+.grid .h{font-size:var(--sm);color:var(--muted);text-align:center;align-self:end;padding-bottom:1mm}
+.c{border:1px solid var(--line);border-radius:1.5mm;padding:1.2mm 1.5mm;display:flex;flex-direction:column;gap:.8mm;background:#FBFCFC;min-height:0;overflow:hidden}
+.c .n{font-family:'Chakra Petch';font-weight:600;color:var(--ink);font-size:calc(var(--tx)*1.05);line-height:1}
+.c .e{font-size:calc(var(--sm)*.95);line-height:1.2;font-weight:600}
+.movil .c{padding:.6mm .7mm}.movil .c .e{font-size:5.2pt;letter-spacing:-.01em}
+.c.out{opacity:.25}
+.c.we{background:#F1F3F4}
+.c.av{background:#E6F2FF;border-color:#2B9BFF}.c.av .e{color:#1A6FC0}
+.c.key{background:var(--navy);border-color:var(--navy)}.c.key .n,.c.key .e{color:#fff}
+.c.pay{background:#DDF8E7;border-color:var(--wa)}.c.pay .e{color:#137A3A}
+.c.done{background:#123C2D;border-color:#25D366}.c.done .n,.c.done .e{color:#fff}
+.c.hol{background:#FFF3DC;border-color:var(--warn)}.c.hol .e{color:#9A5B00}
+.c.today{outline:2px dashed var(--cta);outline-offset:-2px}
+.legend{display:flex;flex-wrap:wrap;gap:2mm 4.5mm;margin-top:2.5mm;margin-bottom:7mm;font-size:var(--sm)}
+.lg::before{content:"";display:inline-block;width:3mm;height:3mm;border-radius:.8mm;margin-right:1.5mm;vertical-align:-.4mm;border:1px solid}
+.lg.done::before{background:#123C2D;border-color:#25D366}.lg.pay::before{background:#DDF8E7;border-color:var(--wa)}.lg.av::before{background:#E6F2FF;border-color:var(--cta)}
+.lg.key::before{background:var(--navy);border-color:var(--navy)}.lg.hol::before{background:#FFF3DC;border-color:var(--warn)}
+.lg.today::before{border:1.5px dashed var(--cta)}
+
+/* Hitos */
+.hits{display:grid;grid-template-columns:1fr 1fr;column-gap:9mm}
+.movil .hits{grid-template-columns:1fr}
+.hit{display:flex;gap:4mm;padding:1.6mm 0 1.6mm 2.5mm;border-bottom:1px solid var(--line);border-left:2px solid var(--line2);align-items:baseline}
+.hit.done{border-left-color:#137A3A;background:rgba(37,211,102,.06)}.hit.pay{border-left-color:var(--wa)}.hit.key{border-left-color:var(--cta)}
+.hit .d{font-weight:700;font-size:calc(var(--tx)*1.12);min-width:22mm;line-height:1.1;color:#1A6FC0}
+.movil .hit .d{min-width:22mm;width:22mm}
+.web .hit .d{width:31mm}
+.hit .d small{display:block;font-size:calc(var(--sm)*.84);color:var(--steel)}
+.hit.done .d{color:#137A3A}
+.movil .hit{padding:1mm 0 1mm 2mm}
+
+/* Estilo */
+.sw{display:grid;grid-template-columns:repeat(7,1fr);gap:2mm}
+.movil .sw{grid-template-columns:repeat(4,1fr)}
+.sw div{height:30mm;border-radius:2mm;padding:2mm;color:var(--chrome);font-family:'JetBrains Mono';font-size:var(--sm);display:flex;flex-direction:column;justify-content:flex-end;border:1px solid rgba(255,255,255,.12)}
+.movil .sw div{height:15mm}
+.sw b{font-family:'Plus Jakarta Sans';font-weight:700}
+.t-disp{font-size:calc(var(--h2)*1.1);font-weight:700}
+.t-body{margin-top:2mm;font-weight:500;color:var(--chrome)}
+.comp{display:flex;flex-wrap:wrap;gap:2.5mm;margin-top:2mm}
+.btn{background:var(--cta);color:#090D12;font-weight:700;padding:2.5mm 4.5mm;border-radius:2mm}
+.btn.ghost{background:transparent;border:1px solid var(--chrome2);color:var(--chrome)}
+.chip{border:1px solid rgba(255,255,255,.2);border-radius:5mm;padding:1.5mm 3.5mm;color:var(--chrome)}
+
+/* Automatización */
+.kws{margin:4mm 0}
+.kw{display:inline-block;font-weight:700;color:#1A6FC0;border:1px solid var(--line2);background:var(--white);padding:2mm 4mm;border-radius:2mm;margin:0 2mm 2mm 0}
+.flow{display:flex;align-items:center;gap:3mm;margin-top:4mm}
+.flow div{flex:1;background:var(--navy);color:#fff;font-weight:600;text-align:center;padding:5mm 3mm;border-radius:2.5mm}
+.flow div:last-child{background:var(--wa);color:#090D12}
+.flow i{font-style:normal;color:var(--cta);font-weight:700;font-size:1.4em}
+.movil .flow{display:grid;grid-template-columns:1fr auto 1fr;gap:1.5mm;margin-top:2mm}
+.movil .flow div{padding:2mm 1.5mm;font-size:7.2pt}
+.movil .flow i{text-align:center;font-size:1em;align-self:center;transform:none}
+.movil .flow i:nth-of-type(2){display:none}
+.movil .kws{margin:2mm 0}
+.movil .kw{padding:1.2mm 2.5mm;margin:0 1.2mm 1.2mm 0;font-size:6.2pt}
+
+/* Stats / inversión / pasos */
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:6mm}
+.movil .stats{gap:2mm}
+.stat{border-top:2px solid var(--cta);padding-top:2.5mm}
+.stat .n{font-size:calc(var(--h2)*1.15);font-weight:700;color:#1A6FC0;line-height:1.1}
+.movil .stat .n{font-size:13pt}
+.big{font-size:calc(var(--h1)*1.2);font-weight:700;line-height:1}
+.big small{font-family:'Plus Jakarta Sans';font-size:var(--tx);color:var(--muted);font-weight:500}
+.box.navy{background:var(--navy);color:#C9D4DF;border-radius:3mm;padding:5mm 6mm}
+.box.navy .clabel,.box.navy dt{color:#8FB4D9}
+dl div{padding:1.8mm 0;border-bottom:1px solid rgba(255,255,255,.15)}
+dl div:last-child{border-bottom:none}
+dt{font-size:var(--sm)}
+dd{color:#fff;font-weight:600;font-size:calc(var(--tx)*1.1)}
+.pasos{display:grid;grid-template-columns:repeat(3,1fr);gap:7mm;margin-top:4mm}
+.movil .pasos{grid-template-columns:1fr;gap:1mm}
+.paso{display:flex;gap:4mm;padding:3mm 0;border-top:2px solid var(--cta)}
+.paso .n{font-size:calc(var(--h1)*1.1);font-weight:700;color:var(--cta);line-height:1}
+
+/* Extras v2: status pill + tabla compacta + 3 niveles WA */
+.pill{display:inline-flex;align-items:center;gap:1.5mm;font-family:'JetBrains Mono',monospace;font-size:calc(var(--sm)*.92);letter-spacing:.1em;text-transform:uppercase;padding:1.2mm 3mm;border-radius:99mm;background:rgba(37,211,102,.16);border:1px solid var(--wa);color:#7BF0A5;margin-bottom:3mm;width:fit-content}
+.lvls{display:grid;grid-template-columns:repeat(3,1fr);gap:4mm;margin-top:3.5mm}
+.movil .lvls{grid-template-columns:1fr;gap:2mm;margin-top:2.5mm}
+.lvl{background:var(--white);border:1px solid var(--line);border-top:2.5px solid var(--steel);border-radius:0 0 2mm 2mm;padding:3mm}
+.movil .lvl{padding:2.2mm 2.6mm}
+.lvl.mid{border-top-color:var(--cta)}
+.lvl.adv{border-top-color:var(--warn)}
+.lvl .tag{font-family:'JetBrains Mono',monospace;font-size:calc(var(--sm)*.84);letter-spacing:.12em;text-transform:uppercase;color:var(--steel);display:block;margin-bottom:1mm}
+.lvl.mid .tag{color:#1A6FC0}.lvl.adv .tag{color:#9A5B00}
+.lvl h3{font-size:calc(var(--tx)*1.1);margin-bottom:1mm}
+.movil .lvl h3{font-size:8.6pt;margin-bottom:.6mm}
+.lvl p{font-size:calc(var(--tx)*.92);line-height:1.4}
+.movil .lvl p{font-size:7.6pt;line-height:1.35}
+.cols3{display:grid;grid-template-columns:repeat(3,1fr);gap:5mm}
+.movil .cols3{grid-template-columns:1fr;gap:2mm}
+.card{background:var(--white);border:1px solid var(--line);border-top:2px solid var(--cta);border-radius:0 0 2mm 2mm;padding:3.2mm}
+.movil .card{padding:2mm 2.6mm}
+.card.warn{border-top-color:var(--warn)}
+.card h3{font-size:calc(var(--tx)*1.12);margin-bottom:1.5mm}
+.movil .card h3{font-size:8.8pt;margin-bottom:.8mm}
+.card li{padding:1.1mm 0;font-size:calc(var(--tx)*.92)}
+.movil .card li{padding:.65mm 0;font-size:7.4pt;line-height:1.32}
+.dark .card{background:rgba(255,255,255,.04);border-color:rgba(255,255,255,.15);border-top-color:var(--cta)}
+.dark .card h3{color:var(--chrome)}
+.check-badge{color:var(--wa);font-weight:700}
+
+@media print{ body{background:none} .slide{margin:0;break-after:page} }
+@media screen and (max-width:700px){ body.web{zoom:.4} }
+</style></head><body class="web"><section class="slide dark cover"><div class="body">
+<div class="logos"><img class="sd" src="../presentacion-o2digital/assets/logo-santiago.png" alt="Santiago Detailing"><img class="o2" src="../presentacion-o2digital/assets/logo-o2digital.svg" alt="O2Digital"></div>
+<div class="cv-grid">
+ <div>
+  <div class="pill">● Proyecto en marcha · Abono 1 recibido (15 dic)</div>
+  <div class="clabel">Hoja de ruta y cronograma · Dic 2026 – Ene 2027</div>
+  <h1>Del taller impecable<br>a la marca <em>que se encuentra</em>.</h1>
+  <div class="rule"></div>
+  <p class="sub">Qué construimos, cómo se va a ver y <strong>qué día recibe cada avance</strong>. Todo el plan acordado en un solo documento.</p>
+  <p class="motivo">Inicio: Mar 15 dic · Web online: Jue 14 ene · 1er reporte: Vie 29 ene</p>
+ </div>
+ <figure class="fig hero"><img src="../presentacion-o2digital/assets/hero.jpg" alt="Cabina LED Santiago Detailing"></figure>
+</div></div><div class="foot"><span>Cronograma Dic 2026 – Ene 2027 · Inicio 15 dic</span><span class="no">01 / 16</span></div></section>
+<section class="slide"><div class="stop"><span class="sec">Diagnóstico</span><span class="sec">Santiago Detailing × O2Digital</span></div><div class="body">
+<div class="clabel">Punto de partida · Día 4 del proyecto (19 dic)</div>
+<h2>El taller ya hace bien el trabajo.<br><em>Ahora lo ordenamos en un sistema.</em></h2>
+<div class="cols2">
+ <div><h3>Situación actual</h3><ul>
+  <li>Resultados de nivel premium en cabina LED, pero <strong>sin web propia</strong> en producción.</li>
+  <li>Instagram sin sistema visual único ni ritmo editorial continuo.</li>
+  <li>Consultas manuales en DM y WhatsApp sin etiquetas ni atribución.</li>
+  <li>Perfil de Google y reseñas locales sin aprovechar sistemáticamente.</li></ul></div>
+ <div><h3>Al cierre de enero 2027</h3><ul>
+  <li><strong>Web WordPress autoadministrable</strong> (estilo v7 Dual-Surface) conectada a WhatsApp.</li>
+  <li>Marca unificada + <strong>16 piezas/mes</strong> (IG + TikTok nativo) y 4 posts GBP.</li>
+  <li>WhatsApp Business ordenado + automatización compatible DM→WA.</li>
+  <li><strong>Ficha Google activa</strong>, QR de reseñas y 1er reporte con línea base real.</li></ul></div>
+</div>
+<p class="note"><strong>Regla de transparencia:</strong> respetamos el escudo original y no publicamos precios CLP del taller sin confirmación escrita del dueño.</p></div><div class="foot"><span>Cronograma Dic 2026 – Ene 2027 · Inicio 15 dic</span><span class="no">02 / 16</span></div></section>
+<section class="slide"><div class="stop"><span class="sec">Fases y operación</span><span class="sec">Santiago Detailing × O2Digital</span></div><div class="body">
+<div class="clabel">Arquitectura del plan</div>
+<h2>Implementación primero, <em>operación mensual después</em>.</h2>
+<div class="fases">
+ <div class="fase"><span class="no">FASE 01 · 15–30 DIC</span><h3>Presencia y diseño</h3><p>Kickoff, diagnóstico, dominio/hosting a su nombre, línea Dual-Surface y prototipo web V1.</p></div>
+ <div class="fase"><span class="no">FASE 02 · 04–14 ENE</span><h3>Web WordPress</h3><p>Migración v7 a WordPress sin Elementor, SEO local, GA4, Ficha Google y lanzamiento oficial.</p></div>
+ <div class="fase"><span class="no">FASE 03 · 15–22 ENE</span><h3>Redes y WhatsApp</h3><p>WhatsApp Business ordenado, programación mensual IG/TT y flujo DM→WA según permisos Meta.</p></div>
+ <div class="fase"><span class="no">FASE 04 · 25 ENE+</span><h3>Crecimiento continuo</h3><p>4 landings SEO por servicio, reseñas QR, reporte mensual y test opcional Meta Ads desde Mes 2+.</p></div>
+</div>
+<div class="bar">
+ <span style="width:27%">Etapa 1 · Construcción (15 dic – 14 ene)</span>
+ <span style="width:23%">Puesta en marcha</span>
+ <span style="width:25%">Operación mensual</span>
+ <span style="width:25%">Escala orgánica</span>
+</div>
+<p class="note">Ciclo mensual ordenado del <strong>día 15 al 14</strong>: Mes 1 (15 dic – 14 ene) construye la base; desde el 15 ene corre la operación recurrente.</p></div><div class="foot"><span>Cronograma Dic 2026 – Ene 2027 · Inicio 15 dic</span><span class="no">03 / 16</span></div></section>
+<section class="slide calslide"><div class="stop"><span class="sec">Calendario</span><span class="sec">Santiago Detailing × O2Digital</span></div><div class="body"><div class="clabel">Calendario · Diciembre 2026</div><h2>Diciembre: <em>arranque pagado y prototipo V1</em>.</h2>
+<div class="cal"><div class="cal-t">Diciembre 2026</div><div class="grid"><div class="h">Lun</div><div class="h">Mar</div><div class="h">Mié</div><div class="h">Jue</div><div class="h">Vie</div><div class="h">Sáb</div><div class="h">Dom</div><div class="c out"><span class="n">30</span></div><div class="c"><span class="n">1</span></div><div class="c"><span class="n">2</span></div><div class="c"><span class="n">3</span></div><div class="c"><span class="n">4</span></div><div class="c we"><span class="n">5</span></div><div class="c we"><span class="n">6</span></div><div class="c"><span class="n">7</span></div><div class="c"><span class="n">8</span></div><div class="c"><span class="n">9</span></div><div class="c"><span class="n">10</span></div><div class="c"><span class="n">11</span></div><div class="c we"><span class="n">12</span></div><div class="c we"><span class="n">13</span></div><div class="c"><span class="n">14</span></div><div class="c done"><span class="n">15</span><span class="e">Abono $100k ✓</span></div><div class="c"><span class="n">16</span></div><div class="c"><span class="n">17</span></div><div class="c"><span class="n">18</span></div><div class="c we today"><span class="n">19</span></div><div class="c we"><span class="n">20</span></div><div class="c key"><span class="n">21</span><span class="e">Kickoff operativo</span></div><div class="c"><span class="n">22</span></div><div class="c av"><span class="n">23</span><span class="e">Avance 1</span></div><div class="c"><span class="n">24</span></div><div class="c hol"><span class="n">25</span><span class="e">Navidad</span></div><div class="c we"><span class="n">26</span></div><div class="c we"><span class="n">27</span></div><div class="c key"><span class="n">28</span><span class="e">Prototipo web V1</span></div><div class="c"><span class="n">29</span></div><div class="c av"><span class="n">30</span><span class="e">Avance 2</span></div><div class="c"><span class="n">31</span></div><div class="c out"><span class="n">1</span></div><div class="c out"><span class="n">2</span></div><div class="c out"><span class="n">3</span></div></div></div><div class="legend">
+  <span class="lg done">Realizado (15 dic)</span>
+  <span class="lg pay">Saldo / Hito</span>
+  <span class="lg av">Avance semanal</span>
+  <span class="lg key">Entrega clave</span>
+  <span class="lg hol">Feriado</span>
+  <span class="lg today">Hoy (19 dic)</span>
+</div></div><div class="foot"><span>Cronograma Dic 2026 – Ene 2027 · Inicio 15 dic</span><span class="no">04 / 16</span></div></section>
+<section class="slide calslide"><div class="stop"><span class="sec">Calendario</span><span class="sec">Santiago Detailing × O2Digital</span></div><div class="body"><div class="clabel">Calendario · Enero 2027</div><h2>Enero: <em>web publicada y sistema operando</em>.</h2>
+<div class="cal"><div class="cal-t">Enero 2027</div><div class="grid"><div class="h">Lun</div><div class="h">Mar</div><div class="h">Mié</div><div class="h">Jue</div><div class="h">Vie</div><div class="h">Sáb</div><div class="h">Dom</div><div class="c out"><span class="n">28</span></div><div class="c out"><span class="n">29</span></div><div class="c out"><span class="n">30</span></div><div class="c out"><span class="n">31</span></div><div class="c hol"><span class="n">1</span><span class="e">Año Nuevo</span></div><div class="c we"><span class="n">2</span></div><div class="c we"><span class="n">3</span></div><div class="c key"><span class="n">4</span><span class="e">Inicio WordPress</span></div><div class="c"><span class="n">5</span></div><div class="c"><span class="n">6</span></div><div class="c av"><span class="n">7</span><span class="e">Avance 3 · Marca</span></div><div class="c"><span class="n">8</span></div><div class="c we"><span class="n">9</span></div><div class="c we"><span class="n">10</span></div><div class="c key"><span class="n">11</span><span class="e">GBP + SEO + GA4</span></div><div class="c av"><span class="n">12</span><span class="e">Revisión final</span></div><div class="c"><span class="n">13</span></div><div class="c pay"><span class="n">14</span><span class="e">Web + Saldo $100k</span></div><div class="c key"><span class="n">15</span><span class="e">Mes 2 · WA Biz</span></div><div class="c we"><span class="n">16</span></div><div class="c we"><span class="n">17</span></div><div class="c"><span class="n">18</span></div><div class="c"><span class="n">19</span></div><div class="c"><span class="n">20</span></div><div class="c av"><span class="n">21</span><span class="e">Avance 5 · DM→WA</span></div><div class="c"><span class="n">22</span></div><div class="c we"><span class="n">23</span></div><div class="c we"><span class="n">24</span></div><div class="c"><span class="n">25</span></div><div class="c"><span class="n">26</span></div><div class="c"><span class="n">27</span></div><div class="c av"><span class="n">28</span><span class="e">Avance 6 · SEO</span></div><div class="c key"><span class="n">29</span><span class="e">1er reporte</span></div><div class="c we"><span class="n">30</span></div><div class="c we"><span class="n">31</span></div></div></div><div class="legend">
+  <span class="lg done">Realizado (15 dic)</span>
+  <span class="lg pay">Saldo / Hito</span>
+  <span class="lg av">Avance semanal</span>
+  <span class="lg key">Entrega clave</span>
+  <span class="lg hol">Feriado</span>
+  <span class="lg today">Hoy (19 dic)</span>
+</div></div><div class="foot"><span>Cronograma Dic 2026 – Ene 2027 · Inicio 15 dic</span><span class="no">05 / 16</span></div></section>
+<section class="slide"><div class="stop"><span class="sec">Cronograma</span><span class="sec">Santiago Detailing × O2Digital</span></div><div class="body">
+<div class="clabel">Entregas fecha a fecha</div>
+<h2>Qué recibe y <em>cuándo se entrega</em>.</h2>
+<div class="hits">
+ <div class="hit done"><div class="d">15 dic<small>Mar · Día 0 ✓</small></div><p><strong>Abono $100.000 recibido.</strong> Inicio oficial del proyecto (50% Mes 1).</p></div>
+ <div class="hit key"><div class="d">21 dic<small>Lun · Día 6</small></div><p><strong>Kickoff operativo:</strong> accesos IG/Google, dominio/hosting y checklist fotos HD.</p></div>
+ <div class="hit"><div class="d">23 dic<small>Mié · Avance 1</small></div><p>Diagnóstico, mapa web y primera dirección visual <em>(adelantado por Navidad)</em>.</p></div>
+ <div class="hit key"><div class="d">28 dic<small>Lun · Entrega 1</small></div><p><strong>Prototipo web V1 navegable</strong> en enlace de vista previa (probar en celular).</p></div>
+ <div class="hit"><div class="d">30 dic<small>Mié · Avance 2</small></div><p>Revisión de ajustes del prototipo <em>(adelantado por Año Nuevo)</em>.</p></div>
+ <div class="hit"><div class="d">04–07 ene<small>Avance 3</small></div><p>Migración a WordPress (staging) + <strong>Manual de Línea Gráfica (PDF)</strong>.</p></div>
+ <div class="hit key"><div class="d">11–12 ene<small>Pre-lanzamiento</small></div><p>SEO local, GA4, Ficha Google, QR reseñas y revisión técnica final.</p></div>
+ <div class="hit pay"><div class="d">14 ene<small>Jue · Cierre M1</small></div><p><strong>Web WordPress publicada online</strong> + accesos · <strong>Saldo $100.000 CLP</strong>.</p></div>
+ <div class="hit key"><div class="d">15–21 ene<small>Mes 2 · Avance 5</small></div><p>WhatsApp Business ordenado, parrilla IG/TT activa y flujo DM→WA.</p></div>
+ <div class="hit key"><div class="d">28–29 ene<small>Avance 6 · Cierre</small></div><p>Avance landings SEO + <strong>1er reporte mensual</strong> y plan de febrero.</p></div>
+</div>
+<p class="note"><strong>Dependencias:</strong> feriados 25 dic y 1 ene respetados. Si un material o aprobación (≤48 h) se atrasa, la fecha siguiente se desplaza los mismos días.</p></div><div class="foot"><span>Cronograma Dic 2026 – Ene 2027 · Inicio 15 dic</span><span class="no">06 / 16</span></div></section>
+<section class="slide"><div class="stop"><span class="sec">Propuesta web</span><span class="sec">Santiago Detailing × O2Digital</span></div><div class="body">
+<div class="clabel"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M3 5h18v12H3z"/><path d="M8 21h8M12 17v4"/></svg>Lo mejor de las propuestas · Sitio web (v7 + v8 → WordPress)</div>
+<h2>Una web que <em>vende el resultado</em>, no una plantilla.</h2>
+<div class="cols2">
+ <div><ul>
+  <li><strong>Hero con video real</strong> de la cabina LED en Sierra Bella 1552 (v7).</li>
+  <li><strong>Reseñas reales de Google Maps</strong> preparadas para Google Places API.</li>
+  <li><strong>Comparador antes / después</strong> táctil y accesible desde celular (v7 + v8).</li>
+  <li><strong>Servicios agrupados por objetivo:</strong> proteger, recuperar, renovar (v8).</li>
+  <li><strong>WordPress propio y liviano:</strong> sin Elementor ni bloat, editable por el dueño.</li></ul></div>
+ <div class="figrow1"><figure class="fig"><img src="../presentacion-o2digital/assets/ceramic.jpg" alt="Sellado cerámico"><figcaption>Cerámico — sección "Proteger tu inversión"</figcaption></figure></div>
+</div></div><div class="foot"><span>Cronograma Dic 2026 – Ene 2027 · Inicio 15 dic</span><span class="no">07 / 16</span></div></section>
+<section class="slide"><div class="stop"><span class="sec">Propuesta web</span><span class="sec">Santiago Detailing × O2Digital</span></div><div class="body">
+<div class="clabel"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5h16v11H8l-4 4z"/></svg>Lo mejor de las propuestas · Conversión</div>
+<h2>Cada visita termina <em>en WhatsApp</em>.</h2>
+<div class="cols2">
+ <div><ul>
+  <li><strong>"¿Por qué cabina LED cerrada?"</strong> — comparativa vs lavado express y domicilio.</li>
+  <li><strong>Proceso técnico en 4 etapas</strong> visible y fácil de entender.</li>
+  <li><strong>Cotizador rápido de 3 pasos</strong> que arma el mensaje y abre WhatsApp (sin precios inventados).</li>
+  <li><strong>Banda de Reels</strong> @santiagodetailingcl + mapa Sierra Bella 1552.</li>
+  <li><strong>Atribución GA4:</strong> cada botón WhatsApp registra de qué sección vino la consulta.</li></ul></div>
+ <div class="figrow">
+  <figure class="fig"><img src="../presentacion-o2digital/assets/interior.jpg" alt="Detailing interior"><figcaption>Interior OEM</figcaption></figure>
+  <figure class="fig"><img src="../presentacion-o2digital/assets/polish.jpg" alt="Corrección de pintura"><figcaption>Pulido LED</figcaption></figure>
+ </div>
+</div></div><div class="foot"><span>Cronograma Dic 2026 – Ene 2027 · Inicio 15 dic</span><span class="no">08 / 16</span></div></section>
+<section class="slide dark"><div class="stop"><span class="sec">Estilo</span><span class="sec">Santiago Detailing × O2Digital</span></div><div class="body">
+<div class="clabel">Sistema visual oficial · Brand Book v2 / theme.json v3</div>
+<h2>Dual-Surface: <em>Editorial Light + Dark-Studio</em>.</h2>
+<div class="sw">
+ <div style="background:#090D12"><b>Canvas</b>#090D12</div>
+ <div style="background:#10161F"><b>Surface</b>#10161F</div>
+ <div style="background:#102D4B"><b>Navy</b>#102D4B</div>
+ <div style="background:#526F7F"><b>Steel</b>#526F7F</div>
+ <div style="background:#B5BCBE;color:#090D12"><b>Cromo</b>#B5BCBE</div>
+ <div style="background:#2B9BFF;color:#090D12"><b>Acción</b>#2B9BFF</div>
+ <div style="background:#25D366;color:#090D12"><b>WhatsApp</b>#25D366</div>
+</div>
+<div class="cols2 mt">
+ <div><h3>Tipografía</h3>
+  <p class="t-disp">Chakra Petch</p>
+  <p>Títulos técnicos inspirados en el escudo <strong>SD</strong> (sin rediseñar el logo).</p>
+  <p class="t-body">Plus Jakarta Sans · JetBrains Mono para datos y etiquetas.</p>
+ </div>
+ <div><h3>Aplicación</h3>
+  <p style="margin-bottom:2mm">Web principal en superficie clara para lectura cómoda; hero, Reels y RRSS en Dark-Studio para resaltar el brillo de la carrocería.</p>
+  <div class="comp"><span class="btn">Cotizar por WhatsApp</span><span class="btn ghost">Ver trabajos</span><span class="chip">Cabina LED</span></div>
+ </div>
+</div></div><div class="foot"><span>Cronograma Dic 2026 – Ene 2027 · Inicio 15 dic</span><span class="no">09 / 16</span></div></section>
+<section class="slide"><div class="stop"><span class="sec">Redes</span><span class="sec">Santiago Detailing × O2Digital</span></div><div class="body">
+<div class="clabel"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M4 20l4-1 11-11-3-3L5 16z"/></svg>Estrategia orgánica · Instagram + TikTok + Google</div>
+<h2>16 piezas al mes, <em>evidencia real de cabina</em>.</h2>
+<div class="cols2">
+ <div><ul>
+  <li><strong>Mix mensual (4/sem):</strong> 5 antes/después, 4 educación técnica, 4 proceso en cabina y 3 servicios/local.</li>
+  <li><strong>Cross-post nativo a TikTok</strong> (9:16 sin marca de agua) + 4 posts mensuales en Google Business.</li>
+  <li><strong>Stories 4–5 días/semana</strong> con encuesta, proceso real y link directo a WhatsApp.</li>
+  <li>Aporte del taller: <strong>3–5 clips/fotos por semana</strong> (enviados los viernes en HD/Documento).</li></ul></div>
+ <div class="figrow">
+  <figure class="fig"><img src="../presentacion-o2digital/assets/pieza3.png" alt="Pieza wrapping sin precio"><figcaption>Pieza tipo — Wrapping</figcaption></figure>
+  <figure class="fig"><img src="../presentacion-o2digital/assets/hero.jpg" alt="Ambiente Dark-Studio"><figcaption>Estándar Dark-Studio</figcaption></figure>
+ </div>
+</div>
+<p class="note">Alcance editorial incluye <strong>1 ronda de correcciones consolidadas</strong> por lote mensual. Grabaciones presenciales ilimitadas no están incluidas.</p></div><div class="foot"><span>Cronograma Dic 2026 – Ene 2027 · Inicio 15 dic</span><span class="no">10 / 16</span></div></section>
+<section class="slide"><div class="stop"><span class="sec">Automatización</span><span class="sec">Santiago Detailing × O2Digital</span></div><div class="body">
+<div class="clabel"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5h16v11H8l-4 4z"/></svg>Conexión WhatsApp (+56 9 4268 7175) y automatización</div>
+<h2>De la red social a la agenda, <em>con reglas claras</em>.</h2>
+<div class="kws"><span class="kw">INTERIOR</span><span class="kw">CERAMICO</span><span class="kw">WRAP</span><span class="kw">COTIZAR</span><span class="kw">AGENDAR</span></div>
+<div class="flow"><div>IG / Google / Web</div><i>→</i><div>Respuesta / DM</div><i>→</i><div>WhatsApp Business</div><i>→</i><div>Agenda en taller</div></div>
+<div class="lvls">
+ <div class="lvl"><span class="tag">Nivel 1 · Incluido</span><h3>Conexión básica</h3><p>Botones visibles, mensajes prellenados por servicio, enlace único y respuestas rápidas (/hola, /precio, /resena).</p></div>
+ <div class="lvl mid"><span class="tag">Nivel 2 · Incluido</span><h3>Orden comercial</h3><p>Etiquetas de embudo (Nuevo, Cotizando, Agendado, Reseña, Mantención) + programación mensual de contenido.</p></div>
+ <div class="lvl adv"><span class="tag">Nivel 3 · Validación</span><h3>Automatización API</h3><p>Flujos DM→WA / WhatsApp API sujetos a permisos de Meta, tipo de cuenta y posibles costos de proveedor externo.</p></div>
+</div></div><div class="foot"><span>Cronograma Dic 2026 – Ene 2027 · Inicio 15 dic</span><span class="no">11 / 16</span></div></section>
+<section class="slide"><div class="stop"><span class="sec">Crecimiento</span><span class="sec">Santiago Detailing × O2Digital</span></div><div class="body">
+<div class="clabel"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s-7-6.2-7-11a7 7 0 0114 0c0 4.8-7 11-7 11z"/><circle cx="12" cy="10" r="2.5"/></svg>Google Business Profile y SEO Local</div>
+<h2>Capturar búsquedas en <em>Sierra Bella 1552, Santiago</em>.</h2>
+<div class="cols2">
+ <div><ul>
+  <li><strong>Ficha Google Business 100% completa:</strong> NAP exacto, horario Lun–Sáb 10:00–19:00, servicios y ≥15 fotos reales HD.</li>
+  <li><strong>QR físico de reseñas</strong> en mesón + mensaje automático 2–4 h post-entrega.</li>
+  <li><strong>4 publicaciones mensuales</strong> en Google conectadas al cotizador web.</li></ul></div>
+ <div><ul>
+  <li><strong>4 landings SEO individuales</strong> (Mes 2): cerámico, interior, wrapping y mantención.</li>
+  <li><strong>Schema AutoRepair + FAQPage</strong> y metadatos Open Graph para compartir en WhatsApp.</li>
+  <li><strong>Google Analytics 4 + Search Console</strong> midiendo clics reales a WhatsApp.</li></ul></div>
+</div>
+<p class="note"><strong>Transparencia SEO:</strong> el posicionamiento orgánico se construye mes a mes; no se garantiza el #1 ni posiciones fijas en Google.</p></div><div class="foot"><span>Cronograma Dic 2026 – Ene 2027 · Inicio 15 dic</span><span class="no">12 / 16</span></div></section>
+<section class="slide"><div class="stop"><span class="sec">Resultados</span><span class="sec">Santiago Detailing × O2Digital</span></div><div class="body">
+<div class="clabel"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/></svg>Medición y escenario base orgánico</div>
+<h2>Mes 1 levanta la línea base. <em>Después decidimos con datos.</em></h2>
+<div class="stats">
+ <div class="stat"><div class="n">20 → 58</div><p>Conversaciones WA/mes (Mes 1 → Mes 3)*</p></div>
+ <div class="stat"><div class="n">+5 → +9</div><p>Reseñas Google nuevas/mes (Mes 1 → Mes 3)*</p></div>
+ <div class="stat"><div class="n">1 / mes</div><p>Reporte de 1 página + reunión de 15–20 min</p></div>
+</div>
+<div class="hits mt">
+ <div class="hit"><div class="d">Mes 1<small>15 dic – 14 ene</small></div><p>Fundación completa: web WordPress, GBP, marca, tracking GA4 y 1ª línea base real.</p></div>
+ <div class="hit"><div class="d">Mes 2<small>15 ene – 14 feb</small></div><p>4 landings SEO por servicio, parrilla en régimen y evaluación de test Meta Ads opcional.</p></div>
+ <div class="hit"><div class="d">Mes 3<small>Feb – Mar</small></div><p>Casos de estudio reales, guías locales y optimización de los formatos que traen más agenda.</p></div>
+</div>
+<p class="note">*Escenario base referencial de <code>PROYECCIONES-6-MESES.md</code> (100% orgánico, sin pauta). No constituye garantía contractual de ventas ni ingresos.</p></div><div class="foot"><span>Cronograma Dic 2026 – Ene 2027 · Inicio 15 dic</span><span class="no">13 / 16</span></div></section>
+<section class="slide"><div class="stop"><span class="sec">Alcance</span><span class="sec">Santiago Detailing × O2Digital</span></div><div class="body">
+<div class="clabel">Protección del alcance · Claridad para ambas partes</div>
+<h2>Qué incluye, qué aporta el taller y <em>qué va aparte</em>.</h2>
+<div class="cols3">
+ <div class="card"><h3>Incluye el plan</h3><ul>
+  <li>Línea gráfica digital y manual PDF.</li>
+  <li>Prototipo HTML + migración WordPress v7.</li>
+  <li>Cotizador a WhatsApp, SEO base y GA4.</li>
+  <li>16 piezas IG/TT + 4 GBP + Stories.</li>
+  <li>Mantenimiento, respaldos y reporte mensual.</li></ul></div>
+ <div class="card"><h3>Aporta el taller</h3><ul>
+  <li>Dominio .cl y hosting a su nombre.</li>
+  <li>3–5 fotos/videos HD reales por semana.</li>
+  <li>Accesos IG, Meta Business y Google.</li>
+  <li>Lista oficial de servicios (y precios si desea mostrarlos).</li>
+  <li>Aprobaciones consolidadas en ≤48 h.</li></ul></div>
+ <div class="card warn"><h3>No incluido</h3><ul>
+  <li>Pago de dominio, hosting y correos.</li>
+  <li>Pauta pagada (Meta Ads / Google Ads).</li>
+  <li>Grabaciones presenciales ilimitadas.</li>
+  <li>Costos de WhatsApp API o SaaS externos.</li>
+  <li>Nuevas funciones mayores (ecommerce, agenda online).</li></ul></div>
+</div></div><div class="foot"><span>Cronograma Dic 2026 – Ene 2027 · Inicio 15 dic</span><span class="no">14 / 16</span></div></section>
+<section class="slide"><div class="stop"><span class="sec">Inversión</span><span class="sec">Santiago Detailing × O2Digital</span></div><div class="body">
+<div class="clabel">Inversión y ciclo de cobro (día 15 al 14)</div>
+<h2>Un plan mensual claro, <em>con entregables por pago</em>.</h2>
+<div class="cols2">
+ <div>
+  <div class="big">$200.000<small> CLP / mes</small></div>
+  <ul class="mt">
+   <li><span class="check-badge">✓ PAGADO (15 dic):</span> <strong>Abono $100.000</strong> (50% Mes 1) — activa el proyecto.</li>
+   <li><strong>Saldo Mes 1 (14 ene):</strong> $100.000 al entregar la web WordPress publicada.</li>
+   <li><strong>Mes 2 (desde 15 ene):</strong> $200.000 / mes en operación continua.</li>
+   <li>Sin permanencia · aviso de 30 días · factura electrónica · garantía ajustes Mes 1.</li>
+  </ul>
+ </div>
+ <div class="box navy"><div class="clabel">Pagos directos a proveedores (a su nombre)</div>
+  <dl>
+   <div><dt>Dominio santiagodetailing.cl</dt><dd>≈ $10–15k / año (NIC Chile)</dd></div>
+   <div><dt>Hosting PHP 8.2 + SSL</dt><dd>≈ $5–10k / mes</dd></div>
+   <div><dt>Meta Ads (opcional, Mes 2+)</dt><dd>$150–250k sugerido · directo a Meta</dd></div>
+   <div><dt>APIs / SaaS avanzados (opcional)</dt><dd>Solo si se aprueban aparte</dd></div>
+  </dl>
+ </div>
+</div></div><div class="foot"><span>Cronograma Dic 2026 – Ene 2027 · Inicio 15 dic</span><span class="no">15 / 16</span></div></section>
+<section class="slide dark"><div class="stop"><span class="sec">Cierre</span><span class="sec">Santiago Detailing × O2Digital</span></div><div class="body">
+<div class="clabel">Próximos pasos inmediatos · Semana del 21 de diciembre</div>
+<h2>Ya estamos en marcha. <em>Esto sigue ahora.</em></h2>
+<div class="pasos">
+ <div class="paso"><span class="n">1</span><div><h3>Lun 21 dic · Kickoff</h3><p>Confirmar accesos IG/Google, logo alta resolución y plan de dominio/hosting.</p></div></div>
+ <div class="paso"><span class="n">2</span><div><h3>Mié 23 dic · Avance 1</h3><p>Entrega de diagnóstico, mapa del sitio y primera dirección visual.</p></div></div>
+ <div class="paso"><span class="n">3</span><div><h3>Lun 28 dic · Prototipo V1</h3><p>Enlace navegable para probar en celular antes de migrar a WordPress.</p></div></div>
+</div>
+<div class="card mt" style="border-top-color:var(--wa)">
+ <h3>Checklist rápido del taller (para no frenar fechas)</h3>
+ <p style="font-size:calc(var(--tx)*.95)">1) Logo en alta resolución o editable · 2) Fotos y videos HD reales en cabina LED (enviados como Documento/Drive) · 3) Confirmar si se mantienen todos los servicios en modo “cotizar por WhatsApp” · 4) Accesos a Instagram/Meta Business y Google Business Profile.</p>
+</div>
+<p class="note">O2Digital — Soluciones Digitales · Santiago Detailing · Sierra Bella 1552 · +56 9 4268 7175 · Vigencia operativa ciclo Dic 2026 – Ene 2027.</p></div><div class="foot"><span>Cronograma Dic 2026 – Ene 2027 · Inicio 15 dic</span><span class="no">16 / 16</span></div></section></body></html>

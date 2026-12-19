@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Santiago Detailing | Estética Automotriz de Precisión</title>
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400;600&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+    
+    <!-- Bootstrap & Icons -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <style>
+        :root {
+            --bg-color: #FDFDFD;
+            --surface-color: #F4F4F4;
+            --text-main: #1A1A1A;
+            --text-secondary: #595959;
+            --accent: #2B9BFF;
+            --border: #E5E5E5;
+            --font-display: 'Cormorant Garamond', serif;
+            --font-sans: 'Inter', sans-serif;
+        }
+
+        body { background-color: var(--bg-color); color: var(--text-main); font-family: var(--font-sans); }
+
+        /* Typography */
+        h1, h2, h3, h4 { font-family: var(--font-display); font-weight: 400; }
+        .text-accent { color: var(--accent); }
+
+        /* UI Components */
+        .navbar { background: rgba(253, 253, 253, 0.95); backdrop-filter: blur(10px); }
+        .btn-cta { background: var(--text-main); color: #fff; padding: 12px 30px; border-radius: 0; text-transform: uppercase; font-size: 0.8rem; letter-spacing: 0.15em; transition: 0.3s; }
+        .btn-cta:hover { background: var(--accent); color: #fff; }
+
+        /* Sections */
+        section { padding: 100px 0; }
+        .reveal { opacity: 0; transform: translateY(20px); transition: 0.8s cubic-bezier(0.2, 0.8, 0.2, 1); }
+        .reveal.active { opacity: 1; transform: translateY(0); }
+
+        /* Hero */
+        .hero { height: 90vh; position: relative; display: flex; align-items: center; background: var(--surface-color); overflow: hidden; }
+        .hero-video { position: absolute; width: 100%; height: 100%; object-fit: cover; opacity: 0.3; }
+
+        /* Cards */
+        .service-card { border: 1px solid var(--border); transition: 0.3s; }
+        .service-card:hover { border-color: var(--accent); }
+    </style>
+</head>
+<body>
+
+    <nav class="navbar navbar-expand-lg fixed-top border-bottom">
+        <div class="container">
+            <a class="navbar-brand" href="#"><img src="../04-marca-y-media/linea-grafica/assets/logo-web.png" style="height: 35px;" alt="Logo"></a>
+            <div class="ms-auto"><a href="https://wa.me/56942687175" class="btn btn-cta">Agendar Consulta</a></div>
+        </div>
+    </nav>
+
+    <header class="hero">
+        <video autoplay muted loop playsinline class="hero-video" poster="../05-respaldos-y-codigo/santiago-shine-studio-main/src/assets/hero.jpg">
+            <source src="../05-respaldos-y-codigo/propuesta-web/assets/hero-studio.mp4" type="video/mp4">
+        </video>
+        <div class="container text-center reveal active">
+            <h1 class="display-1 mb-4">La Precisión en el Detalle</h1>
+            <p class="lead mb-5 text-secondary">Estética automotriz de alto nivel en Santiago.</p>
+            <a href="#servicios" class="btn btn-cta">Explorar Servicios</a>
+        </div>
+    </header>
+
+    <section id="diferenciales">
+        <div class="container reveal">
+            <div class="row text-center g-4">
+                <div class="col-md-4"><h3>Diagnóstico Técnico</h3><p>Medición precisa de laca.</p></div>
+                <div class="col-md-4"><h3>Box LED de Estudio</h3><p>Iluminación de inspección.</p></div>
+                <div class="col-md-4"><h3>Química Premium</h3><p>Tecnología de laboratorio.</p></div>
+            </div>
+        </div>
+    </section>
+
+    <section id="servicios" class="bg-light">
+        <div class="container reveal">
+            <h2 class="text-center mb-5">Servicios Seleccionados</h2>
+            <div class="row g-4">
+                <div class="col-md-4">
+                    <div class="service-card p-4">
+                        <img src="../05-respaldos-y-codigo/santiago-shine-studio-main/src/assets/interior.jpg" class="img-fluid mb-3" alt="Interior">
+                        <h4>Detailing Interior</h4>
+                        <p class="text-secondary">Desde $99.000</p>
+                        <a href="https://wa.me/56942687175?text=Cotizar%20Detailing%20Interior" class="btn btn-outline-dark btn-sm">Cotizar</a>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="service-card p-4">
+                        <img src="../05-respaldos-y-codigo/santiago-shine-studio-main/src/assets/ceramic.jpg" class="img-fluid mb-3" alt="Cerámico">
+                        <h4>Sellado Cerámico</h4>
+                        <p class="text-secondary">Evaluación en cabina</p>
+                        <a href="https://wa.me/56942687175?text=Cotizar%20Sellado%20Cerámico" class="btn btn-outline-dark btn-sm">Cotizar</a>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="service-card p-4">
+                        <img src="../05-respaldos-y-codigo/santiago-shine-studio-main/src/assets/polish.jpg" class="img-fluid mb-3" alt="Pulido">
+                        <h4>Corrección Laca</h4>
+                        <p class="text-secondary">Cotización a medida</p>
+                        <a href="https://wa.me/56942687175?text=Cotizar%20Corrección%20Laca" class="btn btn-outline-dark btn-sm">Cotizar</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="text-center p-5 border-top">
+        <p>&copy; 2026 Santiago Detailing. Sierra Bella 1552.</p>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script>
+        const observer = new IntersectionObserver((e) => e.forEach(entry => { if(entry.isIntersecting) entry.target.classList.add('active'); }));
+        document.querySelectorAll('.reveal').forEach(el => observer.observe(el));
+    </script>
+</body>
+</html>

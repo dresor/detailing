@@ -1,0 +1,698 @@
+<!DOCTYPE html>
+<html lang="es-CL">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Santiago Detailing | Estudio técnico de detailing automotriz</title>
+  <meta name="description" content="Detailing interior, sellado cerámico 9H, wrapping y mantención en Sierra Bella 1552, Santiago. Cotiza con una foto de tu auto por WhatsApp." />
+  <meta property="og:title" content="Santiago Detailing — Porque los detalles importan" />
+  <meta property="og:description" content="Cuidado automotriz con un proceso técnico en 4 etapas. Visítanos en Sierra Bella 1552, Santiago, o cotiza por WhatsApp." />
+  <meta property="og:type" content="website" />
+  <meta property="og:locale" content="es_CL" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <link rel="icon" href="../05-respaldos-y-codigo/zip/santiago-brillo-detailing-main/public/favicon.svg" type="image/svg+xml" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <!-- Bootstrap 5.3 Base -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" />
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "AutoWash",
+    "name": "Santiago Detailing",
+    "description": "Estudio técnico de detailing automotriz en Santiago. Detailing interior, sellado cerámico 9H, wrapping y mantención periódica.",
+    "telephone": "+56942687175",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "Sierra Bella 1552",
+      "addressLocality": "Santiago",
+      "addressCountry": "CL"
+    },
+    "openingHoursSpecification": [{
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday"],
+      "opens": "10:00",
+      "closes": "19:00"
+    }],
+    "sameAs": ["https://www.instagram.com/santiagodetailingcl/"],
+    "hasMap": "https://www.google.com/maps/search/?api=1&query=Sierra+Bella+1552%2C+Santiago%2C+Chile"
+  }
+  </script>
+  <style>
+    :root {
+      --background: #ffffff;
+      --foreground: #0f172a;
+      --primary: oklch(0.208 0.042 265.755);
+      --primary-foreground: #ffffff;
+      --secondary: oklch(0.984 0.003 247.858);
+      --muted-foreground: #64748b;
+      --border: #e2e8f0;
+      --brand: oklch(0.379 0.146 265.522);
+      --font-sans: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+    }
+
+    html { scroll-behavior: smooth; scroll-padding-top: 105px; }
+    body {
+      font-family: var(--font-sans);
+      background: var(--background);
+      color: var(--foreground);
+      -webkit-font-smoothing: antialiased;
+      margin: 0;
+    }
+    /* Scroll progress bar */
+    .scroll-progress {
+      position: fixed; top: 0; left: 0; height: 4px; width: 0%;
+      background: linear-gradient(90deg, var(--brand), #3b82f6);
+      z-index: 60; transition: width 80ms linear;
+      box-shadow: 0 1px 6px rgba(37, 99, 235, 0.35);
+    }
+    /* Modern scroll reveal */
+    .reveal-up {
+      opacity: 0; transform: translateY(28px);
+      transition: opacity 700ms cubic-bezier(0.22, 1, 0.36, 1), transform 700ms cubic-bezier(0.22, 1, 0.36, 1);
+    }
+    .reveal-up.is-visible { opacity: 1; transform: translateY(0); }
+    .reveal-delay-1 { transition-delay: 80ms; }
+    .reveal-delay-2 { transition-delay: 160ms; }
+    .reveal-delay-3 { transition-delay: 240ms; }
+    @media (prefers-reduced-motion: reduce) {
+      .reveal-up { opacity: 1; transform: none; transition: none; }
+      .scroll-progress { display: none; }
+    }
+    a, button { transition: color 180ms, background-color 180ms, border-color 180ms; }
+    a { text-decoration: none; color: inherit; }
+    a:focus-visible, button:focus-visible { outline: 2px solid var(--brand); outline-offset: 5px; }
+
+    .sd-container { width: min(1152px, calc(100% - 96px)); margin-inline: auto; }
+
+    /* Header */
+    .site-header {
+      position: sticky; top: 0; z-index: 30;
+      background: var(--background); border-bottom: 1px solid var(--border);
+    }
+    .header-inner { height: 92px; display: flex; align-items: center; justify-content: space-between; }
+    .wordmark { display: inline-flex; font-size: 21px; font-weight: 700; line-height: 1; letter-spacing: -0.8px; color: var(--foreground); }
+    .wordmark-detail { display: block; margin-top: 5px; font-size: 12px; letter-spacing: 4.1px; font-weight: 500; }
+    .desktop-nav { display: flex; gap: 34px; padding-left: 80px; font-size: 13px; font-weight: 500; }
+    .desktop-nav a:hover, .text-link:hover, .instagram-link:hover { color: var(--brand); }
+
+    .button-primary {
+      display: inline-flex; justify-content: center; align-items: center; gap: 11px;
+      background: var(--primary); color: var(--primary-foreground);
+      border: 1px solid var(--primary); padding: 17px 21px; border-radius: 3px;
+      font-size: 13px; font-weight: 600; white-space: nowrap;
+    }
+    .button-primary:hover { background: var(--brand); border-color: var(--brand); color: #ffffff; }
+    .header-cta { padding: 13px 17px; font-size: 12px; }
+
+    /* Top announcement banner */
+    .top-banner {
+      background: var(--primary); color: var(--primary-foreground);
+      font-size: 11px; font-weight: 500; letter-spacing: 0.4px;
+      padding: 9px 16px; text-align: center;
+      display: flex; align-items: center; justify-content: center; gap: 10px; flex-wrap: wrap;
+    }
+    .top-banner strong { color: #93c5fd; font-weight: 600; }
+    /* Hero with real video/image background (mobile-first) */
+    .hero-wrap {
+      position: relative; overflow: hidden;
+      background: #0f172a;
+      --hero-overlay-opacity: 0.72;
+    }
+    .hero-bg-video {
+      position: absolute; inset: 0; width: 100%; height: 100%;
+      object-fit: cover; opacity: 1; pointer-events: none; z-index: 0;
+      will-change: transform;
+    }
+    .hero-video-overlay {
+      position: absolute; inset: 0; z-index: 1; pointer-events: none;
+      background: rgba(255, 255, 255, var(--hero-overlay-opacity));
+    }
+    .hero-wrap > .sd-container { position: relative; z-index: 2; }
+    .hero-banner {
+      display: inline-flex; align-items: center; gap: 10px;
+      padding: 7px 14px; margin-bottom: 18px;
+      background: rgba(255,255,255,0.92); border: 1px solid var(--border);
+      backdrop-filter: blur(6px);
+      font-size: 11px; font-weight: 600; color: var(--foreground);
+    }
+    .hero-banner-dot {
+      width: 7px; height: 7px; border-radius: 50%; background: var(--brand);
+      animation: pulseDot 2s infinite;
+    }
+    @keyframes pulseDot {
+      0%, 100% { transform: scale(1); opacity: 1; }
+      50% { transform: scale(1.4); opacity: 0.6; }
+    }
+    .brand-logo-img { height: 42px; width: auto; object-fit: contain; }
+    .hero {
+      display: grid; grid-template-columns: 1fr; gap: 32px;
+      padding-top: 72px; padding-bottom: 68px; align-items: center;
+      min-height: 520px;
+    }
+    .eyebrow {
+      color: var(--brand); font-size: 10px; letter-spacing: 1.65px; text-transform: uppercase;
+      font-weight: 600; display: flex; align-items: center; gap: 11px; line-height: 1.6; margin: 0 0 22px;
+    }
+    .eyebrow-line { display: inline-block; width: 22px; height: 1px; background: var(--brand); }
+    h1 { font-size: clamp(40px, 4.5vw, 58px); line-height: 1.09; font-weight: 600; letter-spacing: -2.5px; margin: 0; }
+    .heading-dot { color: var(--brand); }
+    .hero-description { font-size: 14px; line-height: 1.85; color: #1e293b; margin: 24px 0 27px; max-width: 465px; }
+    .hero-actions { display: flex; align-items: center; gap: 24px; flex-wrap: wrap; }
+    .text-link { font-size: 12px; display: inline-flex; align-items: center; gap: 11px; font-weight: 600; }
+    .hero-trust { display: flex; align-items: flex-start; gap: 8px; margin-top: 25px; color: #334155; }
+    .hero-trust svg { margin-top: 2px; flex-shrink: 0; }
+    .hero-trust p { font-size: 10px; line-height: 1.8; margin: 0; }
+    .hero-trust p span { margin-inline: 4px; }
+
+    .hero-visual { margin: 0; align-self: stretch; position: relative; min-height: 500px; background: var(--secondary); }
+    .hero-visual img { width: 100%; height: 100%; position: absolute; object-fit: cover; object-position: center 53%; }
+    .hero-visual figcaption {
+      position: absolute; bottom: 0; left: 0; right: 0; background: var(--background);
+      padding: 17px 0 0; display: flex; justify-content: space-between;
+      font-size: 8px; letter-spacing: 1.25px; color: var(--muted-foreground); font-weight: 500;
+    }
+    .hero-visual figcaption span:last-child { display: inline-flex; align-items: center; gap: 8px; }
+
+    /* Intro strip */
+    .intro-strip {
+      border-block: 1px solid var(--border); padding-block: 24px;
+      display: flex; align-items: center; justify-content: space-between;
+    }
+    .intro-strip > span { font-size: 10px; letter-spacing: 1.7px; font-weight: 600; }
+    .intro-strip p { font-size: 12px; color: var(--muted-foreground); margin: 0; }
+
+    /* Google Reviews Widget (Places API style) */
+    .google-reviews-section { padding-block: 56px; border-bottom: 1px solid var(--border); background: var(--background); }
+    .google-header-bar {
+      display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between;
+      gap: 20px; padding: 20px 24px; border: 1px solid var(--border); background: var(--secondary);
+      margin-bottom: 24px; border-radius: 4px;
+    }
+    .google-score-wrap { display: flex; align-items: center; gap: 16px; }
+    .google-g-badge {
+      width: 40px; height: 40px; border-radius: 50%; background: #ffffff;
+      border: 1px solid var(--border); display: flex; align-items: center; justify-content: center;
+      flex-shrink: 0;
+    }
+    .google-score-num { font-size: 28px; font-weight: 700; line-height: 1; letter-spacing: -0.5px; }
+    .google-stars { color: #fbbc04; font-size: 16px; letter-spacing: 2px; line-height: 1; }
+    .google-meta { font-size: 11px; color: var(--muted-foreground); margin-top: 4px; }
+    .reviews-grid { display: grid; grid-template-columns: 1fr; gap: 16px; }
+    @media (min-width: 768px) { .reviews-grid { grid-template-columns: repeat(3, 1fr); } }
+    .review-card {
+      border: 1px solid var(--border); padding: 20px; border-radius: 4px;
+      background: #ffffff; display: flex; flex-direction: column; gap: 12px;
+    }
+    .review-author { display: flex; align-items: center; gap: 12px; }
+    .review-avatar {
+      width: 36px; height: 36px; border-radius: 50%; background: var(--primary); color: #ffffff;
+      font-size: 13px; font-weight: 600; display: flex; align-items: center; justify-content: center; flex-shrink: 0;
+    }
+    .review-name { font-size: 13px; font-weight: 600; margin: 0; }
+    .review-date { font-size: 10px; color: var(--muted-foreground); margin: 2px 0 0; }
+    .review-text { font-size: 12px; line-height: 1.65; color: var(--muted-foreground); margin: 0; }
+
+    /* Sections */
+    .sd-section { padding-block: 72px; }
+    .section-heading { display: flex; align-items: flex-end; justify-content: space-between; gap: 24px; margin-bottom: 34px; }
+    .section-heading .eyebrow { margin-bottom: 12px; }
+    h2 { font-size: 32px; line-height: 1.2; letter-spacing: -1.2px; font-weight: 600; margin: 0; }
+    .section-heading > p { font-size: 12px; line-height: 1.8; color: var(--muted-foreground); margin: 0 0 2px; }
+
+    /* Services */
+    .service-grid { display: grid; grid-template-columns: repeat(4, 1fr); border: 1px solid var(--border); }
+    .service-card {
+      padding: 27px 24px 23px; display: flex; flex-direction: column; min-width: 0;
+      border-right: 1px solid var(--border); transition: background-color 180ms;
+    }
+    .service-card:last-child { border-right: 0; }
+    .service-thumb {
+      width: 100%; aspect-ratio: 16 / 10; object-fit: cover;
+      margin-bottom: 18px; border: 1px solid var(--border);
+      transition: transform 350ms ease;
+    }
+    .service-card:hover .service-thumb { transform: scale(1.02); }
+    .card-top { display: flex; justify-content: space-between; align-items: center; color: var(--brand); margin-bottom: 26px; }
+    .card-top span { font-size: 10px; color: var(--muted-foreground); font-variant-numeric: tabular-nums; }
+    h3 { font-size: 17px; letter-spacing: -0.4px; line-height: 1.4; font-weight: 600; margin: 0; }
+    .service-description { font-size: 12px; color: var(--muted-foreground); line-height: 1.85; margin: 12px 0 20px; min-height: 66px; }
+    .service-card ul { list-style: none; margin: 0 0 27px; padding: 0; display: flex; flex-direction: column; gap: 12px; }
+    .service-card li { display: flex; align-items: flex-start; gap: 7px; font-size: 10px; line-height: 1.6; }
+    .service-card li svg { flex-shrink: 0; color: var(--brand); margin-top: 2px; }
+    .service-link {
+      display: flex; align-items: center; justify-content: space-between;
+      border-top: 1px solid var(--border); padding-top: 20px;
+      font-size: 11px; line-height: 1.7; font-weight: 600; margin-top: auto;
+    }
+    .service-link:hover { color: var(--brand); }
+    .services-note { text-align: center; margin: 22px 0 0; font-size: 10px; color: var(--muted-foreground); }
+
+    /* Process */
+    .process-section { background: var(--secondary); border-block: 1px solid var(--border); }
+    .process-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 32px; margin-top: 45px; }
+    .step-number { display: flex; align-items: center; gap: 18px; color: var(--brand); font-size: 30px; letter-spacing: -1px; font-weight: 400; margin-bottom: 22px; }
+    .step-number span { height: 1px; background: var(--border); flex: 1; }
+    .process-step h3 { max-width: 225px; font-size: 16px; }
+    .process-step p { color: var(--muted-foreground); font-size: 12px; line-height: 1.85; margin: 12px 0 0; }
+
+    /* Location */
+    .location-section { display: grid; grid-template-columns: 1fr 1.12fr; gap: 80px; padding-block: 80px; }
+    .location-copy .eyebrow { margin-bottom: 15px; }
+    .location-copy h2 { font-size: 38px; }
+    .location-intro { font-size: 12px; line-height: 1.8; color: var(--muted-foreground); margin: 20px 0 27px; }
+    .contact-details { display: flex; flex-direction: column; gap: 21px; margin-bottom: 29px; }
+    .contact-details > div { display: flex; gap: 15px; }
+    .contact-details svg { color: var(--brand); margin-top: 2px; flex-shrink: 0; }
+    .contact-details p { margin: 0; font-size: 12px; line-height: 1.65; }
+    .contact-details p span { display: block; font-size: 10px; color: var(--muted-foreground); margin-bottom: 3px; }
+    .map-panel { border: 1px solid var(--border); display: flex; flex-direction: column; min-height: 430px; background: var(--secondary); }
+    .map-panel iframe { width: 100%; flex: 1; min-height: 370px; border: 0; filter: grayscale(1); }
+    .map-panel > a { padding: 20px; display: flex; align-items: center; justify-content: space-between; gap: 12px; font-size: 10px; background: var(--background); }
+    .map-panel > a > span { display: flex; align-items: center; gap: 8px; }
+    .map-panel > a > span:last-child { color: var(--brand); }
+
+    /* Footer */
+    .site-footer { border-top: 1px solid var(--border); background: var(--secondary); }
+    .footer-top { padding-block: 40px; display: flex; align-items: center; justify-content: space-between; gap: 24px; }
+    .footer-top > div:first-child > p { color: var(--muted-foreground); font-size: 10px; margin: 14px 0 0; }
+    .footer-address { font-size: 11px; line-height: 1.8; color: var(--muted-foreground); }
+    .footer-address p { margin: 0; }
+    .footer-address p:first-child { color: var(--foreground); font-weight: 600; }
+    .instagram-link { display: flex; align-items: center; gap: 9px; font-size: 11px; }
+    .footer-bottom {
+      display: flex; justify-content: space-between; gap: 16px; padding-block: 21px;
+      border-top: 1px solid var(--border); color: var(--muted-foreground); font-size: 9px;
+    }
+
+    /* Floating WhatsApp CTA */
+    .whatsapp-fab {
+      position: fixed; right: 20px; bottom: 20px; z-index: 50;
+      display: inline-flex; align-items: center; gap: 10px;
+      background: #25d366; color: #ffffff;
+      padding: 14px; border-radius: 999px;
+      box-shadow: 0 8px 24px rgba(15, 23, 42, 0.22);
+      font-size: 13px; font-weight: 600;
+      transition: transform 180ms ease, background-color 180ms ease;
+    }
+    .whatsapp-fab:hover { background: #1ebe5d; color: #ffffff; transform: translateY(-2px); }
+    .whatsapp-fab-label { display: none; }
+    @media (min-width: 768px) {
+      .whatsapp-fab { padding: 12px 18px; right: 28px; bottom: 28px; }
+      .whatsapp-fab-label { display: inline; }
+    }
+
+    @media (max-width: 1050px) {
+      .sd-container { width: calc(100% - 64px); }
+      .hero { gap: 32px; }
+      h1 { font-size: 46px; }
+      .service-grid { grid-template-columns: repeat(2, 1fr); }
+      .service-card:nth-child(2) { border-right: 0; }
+      .service-card:nth-child(-n+2) { border-bottom: 1px solid var(--border); }
+      .service-description { min-height: 0; }
+      .location-section { gap: 35px; }
+      .desktop-nav { padding-left: 0; }
+    }
+    @media (max-width: 767px) {
+      .sd-container { width: calc(100% - 40px); }
+      .header-inner { height: 75px; }
+      .hero { grid-template-columns: 1fr; gap: 32px; padding-top: 37px; padding-bottom: 32px; }
+      h1 { font-size: 40px; letter-spacing: -1.8px; }
+      .hero-visual { min-height: 380px; }
+      .intro-strip { flex-direction: column; align-items: flex-start; gap: 12px; }
+      .section-heading { display: block; margin-bottom: 26px; }
+      .service-grid { grid-template-columns: 1fr; }
+      .service-card { border-right: 0; border-bottom: 1px solid var(--border); }
+      .service-card:last-child { border-bottom: 0; }
+      .process-grid { grid-template-columns: repeat(2, 1fr); gap: 24px; }
+      .location-section { grid-template-columns: 1fr; gap: 35px; padding-block: 48px; }
+      .footer-top { flex-direction: column; align-items: flex-start; }
+      .footer-bottom { flex-direction: column; }
+    }
+  </style>
+</head>
+<body>
+  <div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
+  <header class="site-header">
+    <div class="sd-container header-inner">
+      <a href="#" class="wordmark align-items-center gap-2" aria-label="Santiago Detailing, inicio">
+        <img src="../04-marca-y-media/linea-grafica/assets/logo-web.png" alt="Logo Santiago Detailing" class="brand-logo-img" />
+        <span>SANTIAGO<span class="wordmark-detail">DETAILING</span></span>
+      </a>
+      <nav class="desktop-nav d-none d-md-flex" aria-label="Navegación principal">
+        <a href="#servicios">Servicios</a>
+        <a href="#proceso">Proceso</a>
+        <a href="#ubicacion">Ubicación</a>
+      </nav>
+      <a class="button-primary header-cta d-none d-md-inline-flex" href="https://wa.me/56942687175?text=Hola%2C%20quiero%20cotizar%20un%20servicio%20de%20detailing%20para%20mi%20auto" target="_blank" rel="noopener noreferrer">
+        Agendar por WhatsApp
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17 17 7M7 7h10v10"/></svg>
+      </a>
+      <button class="btn d-md-none p-1 border-0" type="button" data-bs-toggle="collapse" data-bs-target="#mobileNav" aria-label="Abrir menú">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 12h16M4 6h16M4 18h16"/></svg>
+      </button>
+    </div>
+    <div class="collapse d-md-none border-top" id="mobileNav">
+      <nav class="d-flex flex-column gap-3 p-4" aria-label="Navegación móvil">
+        <a href="#servicios">Servicios</a>
+        <a href="#proceso">Proceso</a>
+        <a href="#ubicacion">Ubicación</a>
+        <a class="button-primary align-self-start" href="https://wa.me/56942687175?text=Hola%2C%20quiero%20cotizar%20un%20servicio%20de%20detailing%20para%20mi%20auto" target="_blank" rel="noopener noreferrer">
+          Cotizar por WhatsApp
+        </a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="contenido">
+    <div class="top-banner">
+      <span><strong>ESTUDIO TÉCNICO</strong> · Sierra Bella 1552, Santiago</span>
+      <span>•</span>
+      <span>Agenda abierta Lun–Sáb 10:00–19:00 hrs · Evaluación sin costo por WhatsApp</span>
+    </div>
+    <div class="hero-wrap">
+      <video class="hero-bg-video" autoplay muted loop playsinline poster="../05-respaldos-y-codigo/propuesta-web/assets/hero-poster.png" aria-hidden="true">
+        <source src="../04-marca-y-media/6157785-hd_1920_1080_30fps.mp4" type="video/mp4" />
+      </video>
+      <div class="hero-video-overlay" aria-hidden="true"></div>
+      <section class="hero sd-container">
+        <div class="hero-copy reveal-up">
+          <div class="hero-banner">
+            <span class="hero-banner-dot"></span>
+            <span>Estudio Técnico · Sierra Bella 1552, Santiago</span>
+          </div>
+          <p class="eyebrow"><span class="eyebrow-line"></span>Porque los detalles importan</p>
+        <h1>Estudio técnico de detailing automotriz en Santiago<span class="heading-dot">.</span></h1>
+        <p class="hero-description">Detailing interior y exterior, sellado cerámico 9H, wrapping y mantención con proceso en 4 etapas. Cotiza con una foto de tu auto por WhatsApp.</p>
+        <div class="hero-actions">
+          <a class="button-primary" href="https://wa.me/56942687175?text=Hola%2C%20quiero%20cotizar%20un%20servicio%20de%20detailing%20para%20mi%20auto" target="_blank" rel="noopener noreferrer">
+            Cotizar por WhatsApp
+            <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17 17 7M7 7h10v10"/></svg>
+          </a>
+          <a href="#servicios" class="text-link">
+            Explorar servicios
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 5v14M19 12l-7 7-7-7"/></svg>
+          </a>
+        </div>
+        <div class="hero-trust">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg>
+          <p>Atención Lun a Sáb 10:00–19:00 <span>·</span> Sierra Bella 1552, Santiago</p>
+        </div>
+      </div>
+    </section>
+    </div>
+
+    <div class="intro-strip sd-container">
+      <span>PRECISIÓN. PROTECCIÓN. CUIDADO.</span>
+      <p>El tratamiento que tu auto necesita. La atención que cada detalle merece.</p>
+    </div>
+
+    <section class="google-reviews-section" id="resenas" aria-label="Reseñas de clientes en Google">
+      <div class="sd-container reveal-up">
+        <div class="google-header-bar">
+          <div class="google-score-wrap">
+            <div class="google-g-badge" aria-hidden="true">
+              <svg width="20" height="20" viewBox="0 0 24 24">
+                <path fill="#4285F4" d="M23.745 12.27c0-.7-.06-1.4-.19-2.07H12v4.51h6.6c-.29 1.52-1.14 2.82-2.4 3.68v3.05h3.88c2.27-2.09 3.665-5.17 3.665-9.17Z"/>
+                <path fill="#34A853" d="M12 24c3.24 0 5.95-1.08 7.93-2.91l-3.88-3.05c-1.08.72-2.45 1.16-4.05 1.16-3.12 0-5.77-2.11-6.72-4.96H1.29v3.14C3.26 21.3 7.31 24 12 24Z"/>
+                <path fill="#FBBC05" d="M5.28 14.24c-.24-.72-.38-1.49-.38-2.24s.14-1.52.38-2.24V6.62H1.29C.47 8.24 0 10.06 0 12s.47 3.76 1.29 5.38l3.99-3.14Z"/>
+                <path fill="#EA4335" d="M12 4.75c1.77 0 3.35.61 4.6 1.8l3.42-3.42C17.95 1.19 15.24 0 12 0 7.31 0 3.26 2.7 1.29 6.62l3.99 3.14c.95-2.85 3.6-4.96 6.72-4.96Z"/>
+              </svg>
+            </div>
+            <div>
+              <div class="d-flex align-items-center gap-2">
+                <span class="google-score-num">4.9</span>
+                <span class="google-stars" aria-label="4.9 de 5 estrellas">★★★★★</span>
+              </div>
+              <div class="google-meta">Calificación en Google Maps · Basado en reseñas verificadas</div>
+            </div>
+          </div>
+          <a href="https://www.google.com/maps/search/?api=1&query=Sierra+Bella+1552%2C+Santiago%2C+Chile" target="_blank" rel="noopener noreferrer" class="button-primary header-cta">
+            Ver reseñas en Google
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17 17 7M7 7h10v10"/></svg>
+          </a>
+        </div>
+
+        <div class="reviews-grid">
+          <article class="review-card reveal-up">
+            <div class="review-author">
+              <div class="review-avatar">CM</div>
+              <div>
+                <p class="review-name">Cristóbal M.</p>
+                <p class="review-date">Hace 2 semanas · Google</p>
+              </div>
+            </div>
+            <div class="google-stars">★★★★★</div>
+            <p class="review-text">Excelente trabajo en el sellado cerámico. El auto quedó con un brillo increíble y la atención en Sierra Bella fue súper transparente desde la evaluación.</p>
+          </article>
+
+          <article class="review-card reveal-up reveal-delay-1">
+            <div class="review-author">
+              <div class="review-avatar">VR</div>
+              <div>
+                <p class="review-name">Valentina R.</p>
+                <p class="review-date">Hace 1 mes · Google</p>
+              </div>
+            </div>
+            <div class="google-stars">★★★★★</div>
+            <p class="review-text">Llevé mi SUV para detailing interior completo y literalmente quedó como nueva. Muy prolijos con las terminaciones y cumplieron el horario acordado.</p>
+          </article>
+
+          <article class="review-card reveal-up reveal-delay-2">
+            <div class="review-author">
+              <div class="review-avatar">FA</div>
+              <div>
+                <p class="review-name">Felipe A.</p>
+                <p class="review-date">Hace 1 mes · Google</p>
+              </div>
+            </div>
+            <div class="google-stars">★★★★★</div>
+            <p class="review-text">100% recomendados. Cotizas directo por WhatsApp con fotos, te explican el proceso paso a paso y el resultado final supera las expectativas.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="sd-section sd-container" id="servicios">
+      <div class="section-heading">
+        <div>
+          <p class="eyebrow">01 / Nuestros servicios</p>
+          <h2>Cuidado integral para tu auto.</h2>
+        </div>
+        <p>Un servicio para cada necesidad.<br />Una misma exigencia en cada detalle.</p>
+      </div>
+      <div class="service-grid">
+        <article class="service-card">
+          <img src="../04-marca-y-media/redes-sociales/piezas/fotos-hd/interior.jpg" alt="Detailing Interior Santiago Detailing" class="service-thumb" loading="lazy" />
+          <div class="card-top">
+            <svg width="27" height="27" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.25"><path d="m12 3-1.9 5.8a2 2 0 0 1-1.3 1.3L3 12l5.8 1.9a2 2 0 0 1 1.3 1.3L12 21l1.9-5.8a2 2 0 0 1 1.3-1.3L21 12l-5.8-1.9a2 2 0 0 1-1.3-1.3Z"/></svg>
+            <span>01</span>
+          </div>
+          <h3>Detailing Interior</h3>
+          <p class="service-description">Un interior renovado, limpio y cuidado en cada superficie.</p>
+          <ul>
+            <li><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 6 9 17l-5-5"/></svg>Limpieza profunda</li>
+            <li><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 6 9 17l-5-5"/></svg>Desinfección de superficies</li>
+            <li><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 6 9 17l-5-5"/></svg>Acondicionamiento interior</li>
+          </ul>
+          <a href="https://wa.me/56942687175?text=Hola%2C%20quiero%20cotizar%20el%20servicio%20de%20Detailing%20Interior%20para%20mi%20auto.%20Les%20enviar%C3%A9%20una%20foto." target="_blank" rel="noopener noreferrer" class="service-link">
+            <span>Cotiza con una foto<br />por WhatsApp</span>
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17 17 7M7 7h10v10"/></svg>
+          </a>
+        </article>
+
+        <article class="service-card reveal-delay-1">
+          <img src="../04-marca-y-media/redes-sociales/piezas/fotos-hd/exterior-ceramico.jpg" alt="Sellado Cerámico 9H Santiago Detailing" class="service-thumb" loading="lazy" />
+          <div class="card-top">
+            <svg width="27" height="27" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.25"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="m9 12 2 2 4-4"/></svg>
+            <span>02</span>
+          </div>
+          <h3>Sellado Cerámico 9H</h3>
+          <p class="service-description">Protección avanzada para conservar el acabado de tu pintura.</p>
+          <ul>
+            <li><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 6 9 17l-5-5"/></svg>Protección de pintura</li>
+            <li><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 6 9 17l-5-5"/></svg>Brillo espejo</li>
+            <li><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 6 9 17l-5-5"/></svg>Efecto hidrofóbico</li>
+          </ul>
+          <a href="https://wa.me/56942687175?text=Hola%2C%20quiero%20cotizar%20el%20servicio%20de%20Sellado%20Cer%C3%A1mico%209H%20para%20mi%20auto.%20Les%20enviar%C3%A9%20una%20foto." target="_blank" rel="noopener noreferrer" class="service-link">
+            <span>Cotiza con una foto<br />por WhatsApp</span>
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17 17 7M7 7h10v10"/></svg>
+          </a>
+        </article>
+
+        <article class="service-card reveal-delay-2">
+          <img src="../04-marca-y-media/redes-sociales/piezas/fotos-hd/wrapping.jpg" alt="Wrapping Automotriz Santiago Detailing" class="service-thumb" loading="lazy" />
+          <div class="card-top">
+            <svg width="27" height="27" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.25"><path d="m12 2 10 5-10 5L2 7l10-5Z"/><path d="m2 12 10 5 10-5"/><path d="m2 17 10 5 10-5"/></svg>
+            <span>03</span>
+          </div>
+          <h3>Wrapping Automotriz</h3>
+          <p class="service-description">Una nueva identidad para tu auto, sin perder su esencia.</p>
+          <ul>
+            <li><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 6 9 17l-5-5"/></svg>Cambio de color</li>
+            <li><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 6 9 17l-5-5"/></svg>Protección PPF / vinilo</li>
+            <li><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 6 9 17l-5-5"/></svg>Terminaciones de precisión</li>
+          </ul>
+          <a href="https://wa.me/56942687175?text=Hola%2C%20quiero%20cotizar%20el%20servicio%20de%20Wrapping%20Automotriz%20para%20mi%20auto.%20Les%20enviar%C3%A9%20una%20foto." target="_blank" rel="noopener noreferrer" class="service-link">
+            <span>Cotiza con una foto<br />por WhatsApp</span>
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17 17 7M7 7h10v10"/></svg>
+          </a>
+        </article>
+
+        <article class="service-card reveal-delay-3">
+          <img src="../04-marca-y-media/redes-sociales/piezas/fotos-hd/mantencion-motor.jpg" alt="Mantención Periódica Santiago Detailing" class="service-thumb" loading="lazy" />
+          <div class="card-top">
+            <svg width="27" height="27" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.25"><path d="M19 17h2c.6 0 1-.4 1-1v-3c0-.9-.7-1.7-1.5-1.9C18.7 10.6 16 10 16 10s-1.3-1.4-2.2-2.3c-.5-.4-1.1-.7-1.8-.7H5c-.6 0-1.1.4-1.4.9l-1.4 2.9A3.7 3.7 0 0 0 2 12v4c0 .6.4 1 1 1h2"/><circle cx="7" cy="17" r="2"/><circle cx="17" cy="17" r="2"/></svg>
+            <span>04</span>
+          </div>
+          <h3>Mantención Periódica</h3>
+          <p class="service-description">Cuidado continuo para mantener el resultado de tu tratamiento.</p>
+          <ul>
+            <li><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 6 9 17l-5-5"/></svg>Lavado técnico seguro</li>
+            <li><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 6 9 17l-5-5"/></svg>Cuidado de vehículos tratados</li>
+            <li><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 6 9 17l-5-5"/></svg>Mantención del acabado</li>
+          </ul>
+          <a href="https://wa.me/56942687175?text=Hola%2C%20quiero%20cotizar%20el%20servicio%20de%20Mantenci%C3%B3n%20Peri%C3%B3dica%20para%20mi%20auto.%20Les%20enviar%C3%A9%20una%20foto." target="_blank" rel="noopener noreferrer" class="service-link">
+            <span>Cotiza con una foto<br />por WhatsApp</span>
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17 17 7M7 7h10v10"/></svg>
+          </a>
+        </article>
+      </div>
+      <p class="services-note">Cada vehículo es distinto. Evaluamos su estado para recomendar el tratamiento adecuado.</p>
+    </section>
+
+    <section class="process-section sd-section" id="proceso">
+      <div class="sd-container">
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow">02 / Proceso técnico</p>
+            <h2>El resultado empieza en el proceso.</h2>
+          </div>
+          <p>Sin atajos. Con criterio técnico<br />y atención en cada etapa.</p>
+        </div>
+        <div class="process-grid">
+          <article class="process-step">
+            <span class="step-number">01<span></span></span>
+            <h3>Diagnóstico con luz especializada</h3>
+            <p>Evaluamos el estado de la pintura y detectamos imperfecciones antes de intervenir.</p>
+          </article>
+          <article class="process-step">
+            <span class="step-number">02<span></span></span>
+            <h3>Medición de espesor de laca</h3>
+            <p>Medimos la superficie para definir una intervención segura y adecuada para tu auto.</p>
+          </article>
+          <article class="process-step">
+            <span class="step-number">03<span></span></span>
+            <h3>Corrección y preparación de superficie</h3>
+            <p>Trabajamos cada detalle para preparar una base limpia, uniforme y libre de defectos.</p>
+          </article>
+          <article class="process-step">
+            <span class="step-number">04<span></span></span>
+            <h3>Aplicación y curado controlado</h3>
+            <p>Aplicamos el tratamiento y respetamos su proceso de curado para cuidar el resultado.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="location-section sd-container" id="ubicacion">
+      <div class="location-copy">
+        <p class="eyebrow">03 / Ven a conocernos</p>
+        <h2>Tu próximo detalle,<br />en Santiago.</h2>
+        <p class="location-intro">Conversemos sobre el cuidado de tu auto.<br />Agenda tu visita o envíanos una foto por WhatsApp.</p>
+        <div class="contact-details">
+          <div>
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg>
+            <p><span>Ubicación</span>Sierra Bella 1552, Santiago</p>
+          </div>
+          <div>
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg>
+            <p><span>Horario de atención</span>Lunes a Sábado: 10:00 a 19:00 hrs</p>
+          </div>
+          <div>
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M7.9 20A9 9 0 1 0 4 16.1L2 22Z"/></svg>
+            <p><span>WhatsApp directo</span><a href="https://wa.me/56942687175?text=Hola%2C%20quiero%20cotizar%20un%20servicio%20de%20detailing%20para%20mi%20auto" target="_blank" rel="noopener noreferrer">+56 9 4268 7175</a></p>
+          </div>
+        </div>
+        <a class="button-primary" href="https://wa.me/56942687175?text=Hola%2C%20quiero%20cotizar%20un%20servicio%20de%20detailing%20para%20mi%20auto" target="_blank" rel="noopener noreferrer">
+          Cotizar por WhatsApp
+          <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17 17 7M7 7h10v10"/></svg>
+        </a>
+      </div>
+      <div class="map-panel">
+        <iframe title="Ubicación de Santiago Detailing en Sierra Bella 1552, Santiago" src="https://maps.google.com/maps?q=Sierra%20Bella%201552%2C%20Santiago%2C%20Chile&t=&z=15&ie=UTF8&iwloc=&output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe>
+        <a href="https://www.google.com/maps/search/?api=1&query=Sierra+Bella+1552%2C+Santiago%2C+Chile" target="_blank" rel="noopener noreferrer">
+          <span>Sierra Bella 1552, Santiago</span>
+          <span>Abrir en Google Maps</span>
+        </a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="sd-container">
+      <div class="footer-top">
+        <div>
+          <a href="#" class="wordmark align-items-center gap-2">
+            <img src="../04-marca-y-media/linea-grafica/assets/logo-web.png" alt="Logo Santiago Detailing" class="brand-logo-img" />
+            <span>SANTIAGO<span class="wordmark-detail">DETAILING</span></span>
+          </a>
+          <p>Porque los detalles importan.</p>
+        </div>
+        <div class="footer-address">
+          <p>Santiago Detailing</p>
+          <p>Sierra Bella 1552, Santiago, Chile</p>
+          <a href="https://wa.me/56942687175?text=Hola%2C%20quiero%20cotizar%20un%20servicio%20de%20detailing%20para%20mi%20auto" target="_blank" rel="noopener noreferrer">+56 9 4268 7175</a>
+        </div>
+        <a class="instagram-link" href="https://www.instagram.com/santiagodetailingcl/" target="_blank" rel="noopener noreferrer">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect width="20" height="20" x="2" y="2" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" x2="17.51" y1="6.5" y2="6.5"/></svg>
+          @santiagodetailingcl
+        </a>
+      </div>
+      <div class="footer-bottom">
+        <span>© 2026 Santiago Detailing. Todos los derechos reservados.</span>
+        <span>Hecho para cuidar lo que te mueve.</span>
+      </div>
+    </div>
+  </footer>
+
+  <a href="https://wa.me/56942687175?text=Hola%2C%20quiero%20cotizar%20un%20servicio%20de%20detailing%20para%20mi%20auto" target="_blank" rel="noopener noreferrer" class="whatsapp-fab" aria-label="Cotizar por WhatsApp">
+    <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7.9 20A9 9 0 1 0 4 16.1L2 22Z"/></svg>
+    <span class="whatsapp-fab-label">Cotizar por WhatsApp</span>
+  </a>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script>
+    (function () {
+      var bar = document.getElementById('scrollProgress');
+      var bgVideo = document.querySelector('.hero-bg-video');
+      window.addEventListener('scroll', function () {
+        var h = document.documentElement;
+        var y = window.scrollY || h.scrollTop;
+        var pct = (y / (h.scrollHeight - h.clientHeight)) * 100;
+        if (bar) bar.style.width = Math.min(100, Math.max(0, pct)) + '%';
+        if (bgVideo && y < 800) {
+          bgVideo.style.transform = 'translateY(' + (y * 0.18).toFixed(1) + 'px) scale(1.04)';
+        }
+      }, { passive: true });
+
+      var els = document.querySelectorAll('.reveal-up');
+      if ('IntersectionObserver' in window) {
+        els.forEach(function (el) { el.classList.add('reveal-up'); });
+        var io = new IntersectionObserver(function (entries) {
+          entries.forEach(function (e) {
+            if (e.isIntersecting) {
+              e.target.classList.add('is-visible');
+              io.unobserve(e.target);
+            }
+          });
+        }, { threshold: 0.05, rootMargin: '0px 0px -30px 0px' });
+        els.forEach(function (el) { io.observe(el); });
+      } else {
+        els.forEach(function (el) { el.classList.add('is-visible'); });
+      }
+    })();
+  </script>
+</body>
+</html>

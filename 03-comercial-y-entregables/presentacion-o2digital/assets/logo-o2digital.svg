@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 120" fill="none">
+  <circle cx="50" cy="66" r="36" stroke="currentColor" stroke-width="10"/>
+  <line x1="75.5" y1="40.5" x2="88" y2="28" stroke="#737582" stroke-width="3" stroke-linecap="round"/>
+  <circle cx="94" cy="22" r="14" fill="#737582"/>
+  <text x="130" y="78" font-family="Space Grotesk, sans-serif" font-weight="700" font-size="54" fill="currentColor" letter-spacing="-2">O2</text>
+  <text x="222" y="76" font-family="Space Grotesk, sans-serif" font-weight="400" font-size="22" fill="#737582" letter-spacing="7">digital</text>
+</svg>

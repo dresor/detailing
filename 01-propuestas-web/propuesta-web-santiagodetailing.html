@@ -1,0 +1,511 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Santiago Detailing — Estudio de Estética Automotriz Premium</title>
+    <meta name="description" content="Detailing profesional en Santiago desde $99.000. Sellado cerámico 9H, wrapping, limpieza de tapiz y corrección de pintura con precisión de laboratorio.">
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+    
+    <!-- Bootstrap 5 CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    
+    <!-- Font Awesome (for icons) -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <style>
+        :root {
+            /* Colores extraídos de tokens.css */
+            --sd-bg-canvas: #090D12;
+            --sd-bg-surface: #10161F;
+            --sd-bg-elevated: #17202C;
+            --sd-accent-primary: #2B9BFF;
+            --sd-accent-primary-hover: #56B4FF;
+            --sd-chrome-highlight: #EDF0ED;
+            --sd-chrome-core: #B5BCBE;
+            --sd-chrome-muted: #8794A3;
+            --sd-whatsapp: #25D366;
+            
+            --sd-font-display: 'Chakra Petch', sans-serif;
+            --sd-font-sans: 'Plus Jakarta Sans', sans-serif;
+            --sd-font-mono: 'JetBrains Mono', monospace;
+
+            --sd-transition: all 0.3s cubic-bezier(0.22, 1, 0.36, 1);
+        }
+
+        body {
+            background-color: var(--sd-bg-canvas);
+            color: var(--sd-chrome-core);
+            font-family: var(--sd-font-sans);
+            overflow-x: hidden;
+        }
+
+        h1, h2, h3, h4, .display-font {
+            font-family: var(--sd-font-display);
+            color: var(--sd-chrome-highlight);
+            text-transform: uppercase;
+            letter-spacing: -0.02em;
+        }
+
+        .text-accent { color: var(--sd-accent-primary) !important; }
+        
+        /* Navbar */
+        .navbar {
+            background: rgba(9, 13, 18, 0.85);
+            backdrop-filter: blur(12px);
+            border-bottom: 1px solid rgba(255,255,255,0.05);
+            padding: 1rem 0;
+        }
+        .navbar-brand img { height: 45px; }
+        .nav-link {
+            color: var(--sd-chrome-core) !important;
+            font-weight: 500;
+            margin: 0 10px;
+            transition: var(--sd-transition);
+        }
+        .nav-link:hover { color: var(--sd-accent-primary) !important; }
+
+        /* Buttons */
+        .btn-primary {
+            background-color: var(--sd-accent-primary);
+            border: none;
+            color: #090D12;
+            font-family: var(--sd-font-display);
+            font-weight: 700;
+            padding: 0.8rem 1.8rem;
+            border-radius: 6px;
+            transition: var(--sd-transition);
+        }
+        .btn-primary:hover {
+            background-color: var(--sd-accent-primary-hover);
+            transform: translateY(-2px);
+            box-shadow: 0 0 20px rgba(43, 155, 255, 0.4);
+        }
+        .btn-whatsapp {
+            background-color: var(--sd-whatsapp);
+            color: #fff !important;
+            border: none;
+            font-family: var(--sd-font-display);
+            font-weight: 700;
+            border-radius: 6px;
+        }
+        .btn-whatsapp:hover {
+            background-color: #1EBE5A;
+            box-shadow: 0 0 20px rgba(37, 211, 102, 0.4);
+        }
+
+        /* Hero Section */
+        .hero {
+            position: relative;
+            min-height: 90vh;
+            display: flex;
+            align-items: center;
+            background: linear-gradient(90deg, rgba(9, 13, 18, 0.95) 30%, rgba(9, 13, 18, 0.6) 100%), 
+                        url('../05-respaldos-y-codigo/santiago-shine-studio-main/src/assets/hero.jpg');
+            background-size: cover;
+            background-position: center;
+            padding: 100px 0;
+        }
+        .hero-badge {
+            display: inline-block;
+            padding: 5px 15px;
+            background: rgba(43, 155, 255, 0.1);
+            border: 1px solid var(--sd-accent-primary);
+            color: var(--sd-accent-primary);
+            font-family: var(--sd-font-mono);
+            font-size: 0.8rem;
+            border-radius: 4px;
+            margin-bottom: 1.5rem;
+        }
+
+        /* Sections */
+        section { padding: 100px 0; }
+        .section-title { margin-bottom: 50px; }
+        .section-title h2 { font-size: 2.5rem; }
+        .section-title p { color: var(--sd-chrome-muted); max-width: 600px; }
+
+        /* Cards */
+        .sd-card {
+            background: var(--sd-bg-surface);
+            border: 1px solid rgba(255,255,255,0.05);
+            border-radius: 12px;
+            padding: 30px;
+            transition: var(--sd-transition);
+            height: 100%;
+        }
+        .sd-card:hover {
+            border-color: var(--sd-accent-primary);
+            background: var(--sd-bg-elevated);
+            transform: translateY(-5px);
+        }
+        .sd-card .icon {
+            font-size: 2.5rem;
+            color: var(--sd-accent-primary);
+            margin-bottom: 20px;
+        }
+
+        /* Services Grid */
+        .service-img {
+            height: 200px;
+            background-size: cover;
+            background-position: center;
+            border-radius: 8px;
+            margin-bottom: 20px;
+        }
+
+        /* Steps */
+        .step-item { position: relative; padding-left: 50px; margin-bottom: 30px; }
+        .step-number {
+            position: absolute;
+            left: 0;
+            top: 0;
+            width: 35px;
+            height: 35px;
+            background: var(--sd-accent-primary);
+            color: #000;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-weight: 700;
+            font-family: var(--sd-font-display);
+        }
+
+        /* FAQ Accordion */
+        .accordion-item {
+            background-color: var(--sd-bg-surface);
+            border: 1px solid rgba(255,255,255,0.05);
+            margin-bottom: 10px;
+            border-radius: 8px !important;
+            overflow: hidden;
+        }
+        .accordion-button {
+            background-color: var(--sd-bg-surface);
+            color: var(--sd-chrome-highlight);
+            font-family: var(--sd-font-display);
+            box-shadow: none !important;
+        }
+        .accordion-button:not(.collapsed) {
+            background-color: var(--sd-bg-elevated);
+            color: var(--sd-accent-primary);
+        }
+        .accordion-body {
+            background-color: var(--sd-bg-surface);
+            color: var(--sd-chrome-core);
+        }
+
+        /* Footer */
+        footer {
+            background: #05070a;
+            padding: 80px 0 30px;
+            border-top: 1px solid rgba(255,255,255,0.05);
+        }
+        .footer-logo img { height: 60px; margin-bottom: 25px; }
+
+        /* Floating WA */
+        .wa-float {
+            position: fixed;
+            bottom: 30px;
+            right: 30px;
+            z-index: 100;
+            width: 60px;
+            height: 60px;
+            background: var(--sd-whatsapp);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 30px;
+            color: white;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.5);
+            transition: var(--sd-transition);
+        }
+        .wa-float:hover { transform: scale(1.1); color: white; }
+
+        @media (max-width: 768px) {
+            .hero { text-align: center; justify-content: center; }
+            .hero h1 { font-size: 2.5rem; }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Navbar -->
+    <nav class="navbar navbar-expand-lg sticky-top">
+        <div class="container">
+            <a class="navbar-brand" href="#">
+                <img src="../04-marca-y-media/linea-grafica/assets/logo-web.png" alt="Santiago Detailing">
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <i class="fa-solid fa-bars text-white"></i>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto align-items-center">
+                    <li class="nav-item"><a class="nav-link" href="#servicios">Servicios</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#proceso">Nuestro Proceso</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#faq">Preguntas</a></li>
+                    <li class="nav-item ms-lg-3">
+                        <a href="https://wa.me/56942687175?text=Hola,%20vengo%20de%20la%20web%20y%20quiero%20agendar%20una%20cita." class="btn btn-primary">AGENDAR AHORA</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero -->
+    <header class="hero">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-7">
+                    <div class="hero-badge">SANTIAGO DETAILING</div>
+                    <h1 class="display-3 mb-3">Porque los <span class="text-accent">detalles</span> importan.</h1>
+                    <p class="lead mb-5 text-white">Recupera el brillo y la protección de tu vehículo con nuestro estudio de detailing técnico. Interior desde $99.000 con acabado de laboratorio.</p>
+                    <div class="d-flex flex-column flex-sm-row gap-3">
+                        <a href="https://wa.me/56942687175?text=Hola,%20quiero%20cotizar%20un%20servicio%20para%20mi%20auto." class="btn btn-primary btn-lg px-5">COTIZAR MI AUTO</a>
+                        <a href="#servicios" class="btn btn-outline-light btn-lg px-5" style="font-family: var(--sd-font-display); font-weight: 700;">VER SERVICIOS</a>
+                    </div>
+                    <div class="mt-5 d-flex align-items-center gap-4">
+                        <div>
+                            <div class="h4 mb-0 text-accent">500+</div>
+                            <small class="text-muted">Autos Protegidos</small>
+                        </div>
+                        <div class="border-start border-secondary ps-4">
+                            <div class="h4 mb-0 text-accent">4.9/5</div>
+                            <small class="text-muted">En Google Maps</small>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Diferenciales -->
+    <section id="diferenciales">
+        <div class="container">
+            <div class="section-title text-center mx-auto">
+                <h2>¿Por qué elegir <span class="text-accent">Santiago Detailing</span>?</h2>
+                <p class="mx-auto">No somos un lavadero común. Somos un centro de estética automotriz especializado en proteger tu inversión.</p>
+            </div>
+            <div class="row g-4">
+                <div class="col-md-4">
+                    <div class="sd-card">
+                        <div class="icon"><i class="fa-solid fa-microscope"></i></div>
+                        <h4>Precisión Técnica</h4>
+                        <p>Medimos el espesor de la laca antes de pulir. Cuidamos tu pintura con estándares de laboratorio.</p>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="sd-card">
+                        <div class="icon"><i class="fa-solid fa-shield-halved"></i></div>
+                        <h4>Protección Real</h4>
+                        <p>Utilizamos sellados cerámicos 9H de alta gama para una protección contra rayos UV y químicos por años.</p>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="sd-card">
+                        <div class="icon"><i class="fa-solid fa-car-on"></i></div>
+                        <h4>Box LED Profesional</h4>
+                        <p>Iluminación hexagonal diseñada para detectar la más mínima imperfección en la carrocería.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Servicios -->
+    <section id="servicios" class="bg-dark-subtle" style="background-color: #0c1118 !important;">
+        <div class="container">
+            <div class="section-title text-center mx-auto">
+                <h2>Nuestros <span class="text-accent">Servicios</span></h2>
+                <p class="mx-auto">Soluciones integrales para que tu auto luzca como recién salido del concesionario.</p>
+            </div>
+            <div class="row g-4">
+                <div class="col-lg-4">
+                    <div class="sd-card">
+                        <div class="service-img" style="background-image: url('../05-respaldos-y-codigo/santiago-shine-studio-main/src/assets/interior.jpg');"></div>
+                        <div class="d-flex justify-content-between align-items-center mb-3">
+                            <h4 class="mb-0">Detailing Interior</h4>
+                            <span class="badge bg-primary text-dark">Desde $99.000</span>
+                        </div>
+                        <p class="small">Limpieza profunda de tapiz, hidratación de cueros y plásticos con protección UV.</p>
+                        <hr class="border-secondary">
+                        <a href="https://wa.me/56942687175?text=Hola,%20quiero%20cotizar%20el%20Detailing%20Interior." class="btn btn-whatsapp w-100"><i class="fa-brands fa-whatsapp me-2"></i>COTIZAR INTERIOR</a>
+                    </div>
+                </div>
+                <div class="col-lg-4">
+                    <div class="sd-card">
+                        <div class="service-img" style="background-image: url('../05-respaldos-y-codigo/santiago-shine-studio-main/src/assets/ceramic.jpg');"></div>
+                        <h4 class="mb-3">Sellado Cerámico 9H</h4>
+                        <p class="small">Brillo extremo y repelencia al agua/suciedad. Protege tu pintura de rayones leves y oxidación.</p>
+                        <hr class="border-secondary">
+                        <a href="https://wa.me/56942687175?text=Hola,%20quiero%20cotizar%20un%20Sellado%20Cerámico." class="btn btn-whatsapp w-100"><i class="fa-brands fa-whatsapp me-2"></i>SOLICITAR INFO</a>
+                    </div>
+                </div>
+                <div class="col-lg-4">
+                    <div class="sd-card">
+                        <div class="service-img" style="background-image: url('../05-respaldos-y-codigo/santiago-shine-studio-main/src/assets/polish.jpg');"></div>
+                        <h4 class="mb-3">Corrección de Pintura</h4>
+                        <p class="small">Eliminación de microrrayas (swirls) y recuperación de la profundidad del color original.</p>
+                        <hr class="border-secondary">
+                        <a href="https://wa.me/56942687175?text=Hola,%20quiero%20cotizar%20la%20Corrección%20de%20Pintura." class="btn btn-whatsapp w-100"><i class="fa-brands fa-whatsapp me-2"></i>CONSULTAR PRECIO</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Proceso -->
+    <section id="proceso">
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-lg-5 mb-5 mb-lg-0">
+                    <h2 class="mb-4">Nuestro Proceso de <span class="text-accent">Laboratorio</span></h2>
+                    <p class="mb-5">No improvisamos. Cada vehículo sigue una metodología estricta para garantizar resultados superiores.</p>
+                    <div class="step-item">
+                        <div class="step-number">01</div>
+                        <h5>Diagnóstico Inicial</h5>
+                        <p class="small">Evaluamos el estado de la pintura con luces de inspección y medidores de espesor.</p>
+                    </div>
+                    <div class="step-item">
+                        <div class="step-number">02</div>
+                        <h5>Descontaminado</h5>
+                        <p class="small">Eliminamos partículas ferrosas y contaminantes que el lavado normal no quita.</p>
+                    </div>
+                    <div class="step-item">
+                        <div class="step-number">03</div>
+                        <h5>Tratamiento Técnico</h5>
+                        <p class="small">Ejecutamos el pulido o sellado según el plan acordado con precisión milimétrica.</p>
+                    </div>
+                    <div class="step-item">
+                        <div class="step-number">04</div>
+                        <h5>Entrega y Garantía</h5>
+                        <p class="small">Revisión final bajo luz LED y entrega de consejos para el mantenimiento posterior.</p>
+                    </div>
+                </div>
+                <div class="col-lg-6 offset-lg-1">
+                    <img src="../05-respaldos-y-codigo/santiago-shine-studio-main/src/assets/hero.jpg" class="img-fluid rounded shadow-lg" alt="Estudio de Detailing">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ -->
+    <section id="faq" class="bg-dark-subtle" style="background-color: #0c1118 !important;">
+        <div class="container">
+            <div class="section-title text-center mx-auto">
+                <h2>Preguntas <span class="text-accent">Frecuentes</span></h2>
+                <p class="mx-auto">Resolvemos tus dudas antes de que nos confíes tu vehículo.</p>
+            </div>
+            <div class="row justify-content-center">
+                <div class="col-lg-8">
+                    <div class="accordion" id="faqAccordion">
+                        <div class="accordion-item">
+                            <h2 class="accordion-header">
+                                <button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#q1">
+                                    ¿Cuánto tiempo demora un sellado cerámico?
+                                </button>
+                            </h2>
+                            <div id="q1" class="accordion-collapse collapse show" data-bs-parent="#faqAccordion">
+                                <div class="accordion-body">
+                                    Dependiendo del estado del vehículo, el proceso suele tomar entre 1 a 2 días hábiles, considerando el tiempo de curado inicial.
+                                </div>
+                            </div>
+                        </div>
+                        <div class="accordion-item">
+                            <h2 class="accordion-header">
+                                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#q2">
+                                    ¿Tienen garantía los trabajos?
+                                </button>
+                            </h2>
+                            <div id="q2" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+                                <div class="accordion-body">
+                                    Sí, todos nuestros sellados cuentan con garantía de aplicación y durabilidad, siempre que se sigan las recomendaciones de lavado.
+                                </div>
+                            </div>
+                        </div>
+                        <div class="accordion-item">
+                            <h2 class="accordion-header">
+                                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#q3">
+                                    ¿Dónde están ubicados?
+                                </button>
+                            </h2>
+                            <div id="q3" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+                                <div class="accordion-body">
+                                    Nuestro taller se encuentra en Sierra Bella 1552, Santiago. Atendemos de Lunes a Sábado.
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Final -->
+    <section id="cta" class="text-center">
+        <div class="container">
+            <h2 class="display-5 mb-4">¿Listo para ver tu auto <span class="text-accent">brillar</span>?</h2>
+            <p class="lead mb-5">Envíanos una foto por WhatsApp y recibe una cotización en minutos.</p>
+            <a href="https://wa.me/56942687175?text=Hola,%20quiero%20cotizar%20mi%20auto%20con%20una%20foto." class="btn btn-primary btn-lg px-5">COTIZAR AHORA</a>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-4 mb-5 mb-lg-0">
+                    <div class="footer-logo">
+                        <img src="../04-marca-y-media/linea-grafica/assets/logo-web.png" alt="Santiago Detailing">
+                    </div>
+                    <p>Estudio especializado en la estética y protección automotriz premium en Santiago de Chile.</p>
+                    <div class="d-flex gap-3 fs-4">
+                        <a href="https://instagram.com/santiagodetailingcl" target="_blank" rel="noopener" class="text-white" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+                        <a href="https://wa.me/56942687175?text=Hola,%20vengo%20de%20la%20web." target="_blank" rel="noopener" class="text-white" aria-label="WhatsApp"><i class="fa-brands fa-whatsapp"></i></a>
+                    </div>
+                </div>
+                <div class="col-lg-2 offset-lg-1 mb-5 mb-lg-0">
+                    <h5 class="text-white mb-4 display-font">Links</h5>
+                    <ul class="list-unstyled">
+                        <li class="mb-2"><a href="#servicios" class="text-muted text-decoration-none">Servicios</a></li>
+                        <li class="mb-2"><a href="#proceso" class="text-muted text-decoration-none">Proceso</a></li>
+                        <li class="mb-2"><a href="#faq" class="text-muted text-decoration-none">FAQ</a></li>
+                    </ul>
+                </div>
+                <div class="col-lg-5">
+                    <h5 class="text-white mb-4 display-font">Contacto</h5>
+                    <ul class="list-unstyled">
+                        <li class="mb-3 d-flex align-items-center">
+                            <i class="fa-solid fa-location-dot text-accent me-3 fs-5"></i>
+                            <span>Sierra Bella 1552, Santiago, Chile</span>
+                        </li>
+                        <li class="mb-3 d-flex align-items-center">
+                            <i class="fa-brands fa-whatsapp text-accent me-3 fs-5"></i>
+                            <span>+56 9 4268 7175</span>
+                        </li>
+                        <li class="mb-3 d-flex align-items-center">
+                            <i class="fa-solid fa-clock text-accent me-3 fs-5"></i>
+                            <span>Lun - Sáb: 10:00 - 19:00</span>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+            <div class="pt-5 mt-5 border-top border-secondary text-center">
+                <p class="small text-muted mb-0">&copy; 2026 Santiago Detailing. Diseñado por O2Digital.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- WhatsApp Floating -->
+    <a href="https://wa.me/56942687175" class="wa-float" target="_blank">
+        <i class="fa-brands fa-whatsapp"></i>
+    </a>
+
+    <!-- Bootstrap 5 JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

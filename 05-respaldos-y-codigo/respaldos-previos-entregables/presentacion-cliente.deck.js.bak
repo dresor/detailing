@@ -1,0 +1,228 @@
+/* ==========================================================================
+   SANTIAGO DETAILING — CONTROLADOR DE PRESENTACIÓN INTERACTIVA (12 SLIDES)
+   ========================================================================== */
+
+(() => {
+  'use strict';
+
+  const slides = Array.from(document.querySelectorAll('.slide'));
+  const total = slides.length;
+  if (!total) return;
+
+  const progressBar = document.getElementById('deck-progress-bar');
+  const prevBtn = document.getElementById('btn-prev');
+  const nextBtn = document.getElementById('btn-next');
+  const slideSelect = document.getElementById('slide-select');
+  const gridBtn = document.getElementById('btn-grid');
+  const fullscreenBtn = document.getElementById('btn-fullscreen');
+  const printBtn = document.getElementById('btn-print');
+  const overviewModal = document.getElementById('overview-modal');
+  const overviewGrid = document.getElementById('overview-grid');
+  const closeOverviewBtn = document.getElementById('btn-close-overview');
+
+  let currentIndex = 0;
+
+  function pad(num) {
+    return String(num).padStart(2, '0');
+  }
+
+  function populateNavigation() {
+    if (slideSelect) {
+      slideSelect.innerHTML = '';
+    }
+    if (overviewGrid) {
+      overviewGrid.innerHTML = '';
+    }
+
+    slides.forEach((slide, idx) => {
+      const title = slide.dataset.title || `Diapositiva ${idx + 1}`;
+      const numLabel = `${pad(idx + 1)} / ${pad(total)}`;
+
+      if (slideSelect) {
+        const option = document.createElement('option');
+        option.value = String(idx);
+        option.textContent = `${pad(idx + 1)}. ${title}`;
+        slideSelect.appendChild(option);
+      }
+
+      if (overviewGrid) {
+        const item = document.createElement('button');
+        item.type = 'button';
+        item.className = 'overview-item';
+        item.dataset.index = String(idx);
+        item.innerHTML = `
+          <span class="overview-item-num">${numLabel}</span>
+          <span class="overview-item-title">${title}</span>
+        `;
+        item.addEventListener('click', () => {
+          goToSlide(idx);
+          toggleOverview(false);
+        });
+        overviewGrid.appendChild(item);
+      }
+    });
+  }
+
+  function goToSlide(index, updateHash = true) {
+    const clamped = Math.max(0, Math.min(total - 1, index));
+    currentIndex = clamped;
+
+    slides.forEach((slide, idx) => {
+      slide.classList.toggle('is-active', idx === currentIndex);
+      slide.classList.toggle('is-prev', idx < currentIndex);
+      slide.setAttribute('aria-hidden', idx === currentIndex ? 'false' : 'true');
+    });
+
+    if (progressBar) {
+      progressBar.style.width = `${((currentIndex + 1) / total) * 100}%`;
+    }
+
+    if (prevBtn) prevBtn.disabled = currentIndex === 0;
+    if (nextBtn) nextBtn.disabled = currentIndex === total - 1;
+    if (slideSelect) slideSelect.value = String(currentIndex);
+
+    if (overviewGrid) {
+      Array.from(overviewGrid.children).forEach((el, idx) => {
+        el.classList.toggle('is-current', idx === currentIndex);
+      });
+    }
+
+    if (updateHash) {
+      const hash = `#slide-${currentIndex + 1}`;
+      if (window.location.hash !== hash) {
+        window.history.replaceState(null, '', hash);
+      }
+    }
+  }
+
+  function toggleOverview(forceState) {
+    if (!overviewModal) return;
+    const isOpen =
+      typeof forceState === 'boolean'
+        ? forceState
+        : !overviewModal.classList.contains('is-open');
+    overviewModal.classList.toggle('is-open', isOpen);
+    overviewModal.setAttribute('aria-hidden', isOpen ? 'false' : 'true');
+  }
+
+  function toggleFullscreen() {
+    if (!document.fullscreenElement) {
+      document.documentElement.requestFullscreen?.().catch(() => {});
+    } else {
+      document.exitFullscreen?.().catch(() => {});
+    }
+  }
+
+  function parseInitialHash() {
+    const match = window.location.hash.match(/^#slide-(\d+)$/);
+    if (match) {
+      const idx = parseInt(match[1], 10) - 1;
+      if (!Number.isNaN(idx) && idx >= 0 && idx < total) {
+        return idx;
+      }
+    }
+    return 0;
+  }
+
+  // Event listeners
+  prevBtn?.addEventListener('click', () => goToSlide(currentIndex - 1));
+  nextBtn?.addEventListener('click', () => goToSlide(currentIndex + 1));
+
+  slideSelect?.addEventListener('change', (e) => {
+    goToSlide(parseInt(e.target.value, 10));
+  });
+
+  gridBtn?.addEventListener('click', () => toggleOverview());
+  closeOverviewBtn?.addEventListener('click', () => toggleOverview(false));
+  fullscreenBtn?.addEventListener('click', toggleFullscreen);
+  printBtn?.addEventListener('click', () => window.print());
+
+  overviewModal?.addEventListener('click', (e) => {
+    if (e.target === overviewModal) toggleOverview(false);
+  });
+
+  document.addEventListener('keydown', (e) => {
+    const tag = (e.target && e.target.tagName) || '';
+    if (tag === 'INPUT' || tag === 'TEXTAREA' || tag === 'SELECT') return;
+
+    if (overviewModal?.classList.contains('is-open')) {
+      if (e.key === 'Escape' || e.key.toLowerCase() === 'g') {
+        e.preventDefault();
+        toggleOverview(false);
+      }
+      return;
+    }
+
+    switch (e.key) {
+      case 'ArrowRight':
+      case 'ArrowDown':
+      case 'PageDown':
+      case ' ':
+        e.preventDefault();
+        goToSlide(currentIndex + 1);
+        break;
+      case 'ArrowLeft':
+      case 'ArrowUp':
+      case 'PageUp':
+        e.preventDefault();
+        goToSlide(currentIndex - 1);
+        break;
+      case 'Home':
+        e.preventDefault();
+        goToSlide(0);
+        break;
+      case 'End':
+        e.preventDefault();
+        goToSlide(total - 1);
+        break;
+      case 'f':
+      case 'F':
+        e.preventDefault();
+        toggleFullscreen();
+        break;
+      case 'g':
+      case 'G':
+        e.preventDefault();
+        toggleOverview(true);
+        break;
+      default:
+        break;
+    }
+  });
+
+  // Touch swipe navigation
+  let touchStartX = 0;
+  let touchStartY = 0;
+
+  document.addEventListener(
+    'touchstart',
+    (e) => {
+      if (e.touches.length !== 1) return;
+      touchStartX = e.touches[0].clientX;
+      touchStartY = e.touches[0].clientY;
+    },
+    { passive: true }
+  );
+
+  document.addEventListener(
+    'touchend',
+    (e) => {
+      if (e.changedTouches.length !== 1) return;
+      const dx = e.changedTouches[0].clientX - touchStartX;
+      const dy = e.changedTouches[0].clientY - touchStartY;
+      if (Math.abs(dx) > 55 && Math.abs(dx) > Math.abs(dy) * 1.4) {
+        if (dx < 0) goToSlide(currentIndex + 1);
+        else goToSlide(currentIndex - 1);
+      }
+    },
+    { passive: true }
+  );
+
+  window.addEventListener('hashchange', () => {
+    goToSlide(parseInitialHash(), false);
+  });
+
+  // Init
+  populateNavigation();
+  goToSlide(parseInitialHash(), false);
+})();

@@ -1,0 +1,212 @@
+/* ==========================================================================
+   SANTIAGO DETAILING — DESIGN TOKENS (WEB)
+   Eslogan: "Porque los detalles importan"
+   Sistema: Dark-Studio Automotriz anclado al logo oficial (@santiagodetailingcl)
+   Google Fonts sugerido:
+   https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap
+   ========================================================================== */
+
+:root {
+  /* ------------------------------------------------------------------------
+     1. PALETA DE COLOR — SUPERFICIES DARK-STUDIO (60% de uso)
+     Derivadas del subtono azul escudo y grafito pizarra del logo oficial.
+     Evita #000000 puro para maximizar profundidad "gloss-on-matte".
+     ------------------------------------------------------------------------ */
+  --sd-bg-canvas: #090D12;          /* Fondo base del sitio */
+  --sd-bg-surface: #10161F;         /* Tarjetas, paneles y secciones alternas */
+  --sd-bg-elevated: #17202C;        /* Tarjetas elevadas, modales, estados hover */
+  --sd-bg-subtle: #222E3D;          /* Controles secundarios, divisores activos */
+  --sd-bg-logo-slate: #363B40;      /* Pizarra original del mockup del logo */
+
+  /* ------------------------------------------------------------------------
+     2. PALETA DE COLOR — AZUL ESCUDO (IDENTIDAD DE MARCA · 30% junto a cromo)
+     Muestreada 100% desde las facetas del escudo en logo.pdf
+     ------------------------------------------------------------------------ */
+  --sd-brand-navy-950: #06203B;     /* Azul marino sombra profunda (ancla escudo) */
+  --sd-brand-navy-900: #102D4B;     /* Azul marino oscuro (banners / headers) */
+  --sd-brand-navy-800: #1E3C53;     /* Azul marino principal (faceta escudo) */
+  --sd-brand-steel-600: #3D5369;    /* Azul acero medio (bordes y badges técnicos) */
+  --sd-brand-steel-500: #526F7F;    /* Azul acero reflejo (UI / acentos sobrios) */
+
+  /* ------------------------------------------------------------------------
+     3. PALETA DE COLOR — PLATA / CROMO METÁLICO (TEXTOS Y BISELES)
+     Muestreada desde la cordillera, silueta coupé, monograma SD y wordmark
+     ------------------------------------------------------------------------ */
+  --sd-chrome-highlight: #EDF0ED;   /* Destello especular — Texto primario (16.97:1) */
+  --sd-chrome-bright: #DBDADC;      /* Cromo brillante — Subtítulos e íconos activos */
+  --sd-chrome-core: #B5BCBE;        /* Plata metálico núcleo — Cuerpo de texto (10.11:1) */
+  --sd-chrome-brushed: #ABADA9;     /* Plata cepillado — Texto secundario (8.61:1) */
+  --sd-chrome-muted: #8794A3;       /* Gris frío técnico — Metadatos/placeholders (6.30:1) */
+
+  /* ------------------------------------------------------------------------
+     4. ACENTOS DE CONVERSIÓN (10% de uso) — CONTRASTE WCAG AA/AAA VERIFICADO
+     ------------------------------------------------------------------------ */
+  --sd-accent-primary: #2B9BFF;       /* Azul eléctrico CTA (6.71:1 sobre canvas) */
+  --sd-accent-primary-hover: #56B4FF; /* Hover CTA (8.69:1 con texto oscuro) */
+  --sd-accent-primary-active: #1A7FE0;/* Estado presionado */
+  --sd-accent-primary-soft: rgba(43, 155, 255, 0.14);
+  --sd-accent-on-primary: #090D12;    /* Texto sobre botón azul eléctrico (6.71:1) */
+
+  --sd-whatsapp: #25D366;             /* Verde oficial WhatsApp */
+  --sd-whatsapp-hover: #1EBE5A;       /* Hover WhatsApp */
+  --sd-whatsapp-soft: rgba(37, 211, 102, 0.14);
+  --sd-whatsapp-on: #061A0E;          /* Texto oscuro sobre WhatsApp (9.11:1 AAA) */
+
+  /* ------------------------------------------------------------------------
+     5. ESTADOS SEMÁNTICOS
+     ------------------------------------------------------------------------ */
+  --sd-success: #22C55E;
+  --sd-success-bg: rgba(34, 197, 94, 0.12);
+  --sd-warning: #F59E0B;
+  --sd-warning-bg: rgba(245, 158, 11, 0.12);
+  --sd-danger: #EF4444;
+  --sd-danger-bg: rgba(239, 68, 68, 0.12);
+  --sd-info: #38BDF8;
+  --sd-info-bg: rgba(56, 189, 248, 0.12);
+
+  /* ------------------------------------------------------------------------
+     6. ALIAS SEMÁNTICOS DE TEXTO Y BORDES (1px)
+     ------------------------------------------------------------------------ */
+  --sd-text-primary: var(--sd-chrome-highlight);
+  --sd-text-body: var(--sd-chrome-core);
+  --sd-text-secondary: var(--sd-chrome-brushed);
+  --sd-text-muted: var(--sd-chrome-muted);
+  --sd-text-accent: var(--sd-accent-primary);
+
+  --sd-border-subtle: rgba(237, 240, 237, 0.08);
+  --sd-border-default: rgba(181, 188, 190, 0.16);
+  --sd-border-strong: rgba(219, 218, 220, 0.28);
+  --sd-border-brand: rgba(82, 111, 127, 0.45);
+  --sd-border-accent: rgba(43, 155, 255, 0.45);
+  --sd-border-width: 1px;
+
+  /* ------------------------------------------------------------------------
+     7. GRADIENTES METÁLICOS (CROMO BISELADO) Y REFLEJOS LED DE ESTUDIO
+     ------------------------------------------------------------------------ */
+  --sd-gradient-chrome: linear-gradient(
+    135deg,
+    #EDF0ED 0%,
+    #B5BCBE 38%,
+    #DBDADC 65%,
+    #8794A3 100%
+  );
+  --sd-gradient-chrome-sheen: linear-gradient(
+    90deg,
+    rgba(237, 240, 237, 0) 0%,
+    rgba(237, 240, 237, 0.22) 50%,
+    rgba(237, 240, 237, 0) 100%
+  );
+  --sd-gradient-shield: linear-gradient(
+    145deg,
+    #1E3C53 0%,
+    #102D4B 50%,
+    #06203B 100%
+  );
+  --sd-gradient-led-studio: radial-gradient(
+    ellipse 70% 45% at 50% 0%,
+    rgba(43, 155, 255, 0.16) 0%,
+    rgba(30, 60, 83, 0.12) 42%,
+    rgba(9, 13, 18, 0) 75%
+  );
+  --sd-gradient-led-beam: linear-gradient(
+    180deg,
+    rgba(237, 240, 237, 0.06) 0%,
+    rgba(237, 240, 237, 0) 100%
+  );
+  --sd-gradient-hero-overlay: linear-gradient(
+    90deg,
+    rgba(9, 13, 18, 0.94) 0%,
+    rgba(9, 13, 18, 0.72) 52%,
+    rgba(9, 13, 18, 0.35) 100%
+  );
+  --sd-glass-bg: rgba(16, 22, 31, 0.72);
+  --sd-glass-blur: 14px;
+
+  /* ------------------------------------------------------------------------
+     8. TIPOGRAFÍA — GOOGLE FONTS Y ESCALA FLUIDA (clamp)
+     ------------------------------------------------------------------------ */
+  --sd-font-display: 'Chakra Petch', 'Segoe UI', sans-serif;
+  --sd-font-sans: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+  --sd-font-mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, monospace;
+
+  --sd-text-display: clamp(2.5rem, 1.8rem + 3.2vw, 4.5rem);     /* 40px -> 72px */
+  --sd-text-h1: clamp(2rem, 1.45rem + 2.4vw, 3.5rem);           /* 32px -> 56px */
+  --sd-text-h2: clamp(1.625rem, 1.3rem + 1.5vw, 2.5rem);        /* 26px -> 40px */
+  --sd-text-h3: clamp(1.25rem, 1.1rem + 0.75vw, 1.625rem);      /* 20px -> 26px */
+  --sd-text-h4: clamp(1.0625rem, 1rem + 0.35vw, 1.25rem);       /* 17px -> 20px */
+  --sd-text-body-lg: clamp(1.0625rem, 1rem + 0.25vw, 1.1875rem);/* 17px -> 19px */
+  --sd-text-body: 1rem;                                         /* 16px */
+  --sd-text-sm: 0.875rem;                                       /* 14px */
+  --sd-text-xs: 0.75rem;                                        /* 12px */
+
+  --sd-leading-tight: 1.08;
+  --sd-leading-snug: 1.25;
+  --sd-leading-normal: 1.55;
+  --sd-leading-relaxed: 1.7;
+
+  --sd-tracking-tight: -0.02em;
+  --sd-tracking-normal: 0em;
+  --sd-tracking-wide: 0.06em;
+  --sd-tracking-kicker: 0.14em;
+
+  --sd-weight-regular: 400;
+  --sd-weight-medium: 500;
+  --sd-weight-semibold: 600;
+  --sd-weight-bold: 700;
+
+  /* ------------------------------------------------------------------------
+     9. ESPACIADO Y LAYOUT (Base 4px / 8px)
+     ------------------------------------------------------------------------ */
+  --sd-space-1: 0.25rem;   /* 4px */
+  --sd-space-2: 0.5rem;    /* 8px */
+  --sd-space-3: 0.75rem;   /* 12px */
+  --sd-space-4: 1rem;      /* 16px */
+  --sd-space-5: 1.25rem;   /* 20px */
+  --sd-space-6: 1.5rem;    /* 24px */
+  --sd-space-8: 2rem;      /* 32px */
+  --sd-space-10: 2.5rem;   /* 40px */
+  --sd-space-12: 3rem;     /* 48px */
+  --sd-space-16: 4rem;     /* 64px */
+  --sd-space-20: 5rem;     /* 80px */
+  --sd-space-24: 6rem;     /* 96px */
+
+  --sd-section-y: clamp(3.5rem, 2.5rem + 4vw, 6.5rem);
+  --sd-container-max: 1280px;
+  --sd-container-gutter: clamp(1rem, 3vw, 2rem);
+
+  /* ------------------------------------------------------------------------
+     10. BORDER-RADIUS (Geometría automotriz precisa, sin exceso redondeado)
+     ------------------------------------------------------------------------ */
+  --sd-radius-xs: 4px;
+  --sd-radius-sm: 6px;
+  --sd-radius-md: 10px;
+  --sd-radius-lg: 14px;
+  --sd-radius-xl: 20px;
+  --sd-radius-pill: 9999px;
+
+  /* ------------------------------------------------------------------------
+     11. SOMBRAS Y GLOWS LED DE ESTUDIO
+     ------------------------------------------------------------------------ */
+  --sd-shadow-sm: 0 2px 8px rgba(0, 0, 0, 0.35);
+  --sd-shadow-md: 0 10px 28px rgba(0, 0, 0, 0.48);
+  --sd-shadow-lg: 0 20px 48px rgba(0, 0, 0, 0.62);
+  --sd-glow-accent: 0 0 24px rgba(43, 155, 255, 0.28);
+  --sd-glow-accent-strong: 0 0 36px rgba(43, 155, 255, 0.42);
+  --sd-glow-whatsapp: 0 0 24px rgba(37, 211, 102, 0.30);
+  --sd-glow-chrome-inset: inset 0 1px 0 rgba(237, 240, 237, 0.14);
+
+  /* ------------------------------------------------------------------------
+     12. TRANSICIONES Y Z-INDEX
+     ------------------------------------------------------------------------ */
+  --sd-ease-standard: cubic-bezier(0.22, 1, 0.36, 1);
+  --sd-ease-snappy: cubic-bezier(0.16, 1, 0.3, 1);
+  --sd-duration-fast: 150ms;
+  --sd-duration-base: 240ms;
+  --sd-duration-slow: 420ms;
+
+  --sd-z-base: 1;
+  --sd-z-sticky: 20;
+  --sd-z-nav: 40;
+  --sd-z-floating: 50;
+  --sd-z-modal: 60;
+}

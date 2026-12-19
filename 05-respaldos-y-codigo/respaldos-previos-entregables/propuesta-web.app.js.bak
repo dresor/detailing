@@ -1,0 +1,550 @@
+/* ==========================================================================
+   SANTIAGO DETAILING — INTERACCIONES ATELIER
+   Hero Background Video · Cotizador WhatsApp · Comparador Antes/Después
+   ========================================================================== */
+
+(() => {
+  'use strict';
+
+  const WHATSAPP_NUMBER = '56942687175';
+
+  /* ------------------------------------------------------------------------
+     1. CONTROL DE VIDEO DE FONDO DEL HERO + PREFERS-REDUCED-MOTION
+     ------------------------------------------------------------------------ */
+  function initHeroVideo() {
+    const video = document.getElementById('sdHeroVideo');
+    const toggleBtn = document.getElementById('sdVideoToggle');
+    if (!video || !toggleBtn) return;
+
+    const iconPause = toggleBtn.querySelector('.sd-icon-pause');
+    const iconPlay = toggleBtn.querySelector('.sd-icon-play');
+    const label = toggleBtn.querySelector('.sd-video-toggle-text');
+    const reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)');
+
+    function syncButtonState(isPaused) {
+      toggleBtn.setAttribute('aria-pressed', String(isPaused));
+      toggleBtn.setAttribute(
+        'aria-label',
+        isPaused ? 'Reproducir video de fondo' : 'Pausar video de fondo'
+      );
+      if (iconPause) iconPause.classList.toggle('d-none', isPaused);
+      if (iconPlay) iconPlay.classList.toggle('d-none', !isPaused);
+      if (label) label.textContent = isPaused ? 'Reproducir ambiente' : 'Pausar ambiente';
+    }
+
+    if (reducedMotion.matches) {
+      video.pause();
+      syncButtonState(true);
+    } else {
+      const playPromise = video.play();
+      if (playPromise && typeof playPromise.catch === 'function') {
+        playPromise.catch(() => {
+          syncButtonState(true);
+        });
+      }
+      syncButtonState(video.paused);
+    }
+
+    video.addEventListener('play', () => syncButtonState(false));
+    video.addEventListener('pause', () => syncButtonState(true));
+
+    toggleBtn.addEventListener('click', () => {
+      if (video.paused) {
+        video.play().catch(() => {});
+      } else {
+        video.pause();
+      }
+    });
+
+    if (typeof reducedMotion.addEventListener === 'function') {
+      reducedMotion.addEventListener('change', (event) => {
+        if (event.matches) {
+          video.pause();
+        }
+      });
+    }
+  }
+
+  /* ------------------------------------------------------------------------
+     2. COTIZADOR INTERACTIVO -> WHATSAPP
+     ------------------------------------------------------------------------ */
+  const VEHICLES = {
+    city: { label: 'City Car', interiorPrice: 99000, exteriorRange: 'Desde $65.000' },
+    sedan: { label: 'Sedán', interiorPrice: 114990, exteriorRange: 'Desde $75.000' },
+    suv: { label: 'SUV', interiorPrice: 129990, exteriorRange: 'Desde $85.000' },
+    camioneta: { label: 'Camioneta', interiorPrice: 139990, exteriorRange: 'Desde $95.000' }
+  };
+
+  const SERVICES = {
+    interior: {
+      title: 'Detailing Interior',
+      time: '4 a 6 horas',
+      checklist: [
+        'Lavado profundo de alfombra y pisos',
+        'Lavado y extracción en asientos',
+        'Limpieza de techo y tapices',
+        'Limpieza e hidratación de plásticos'
+      ]
+    },
+    exterior: {
+      title: 'Detailing Exterior',
+      time: '4 horas a 2 días (según sellado)',
+      checklist: [
+        'Lavado pro descontaminado',
+        'Limpieza detallada de motor',
+        'Opción sellado cerámico y sellado de vidrios',
+        'Pulido y restauración de focos'
+      ]
+    },
+    wrapping: {
+      title: 'Wrapping — Mismo auto. Nuevo estilo.',
+      time: '3 a 5 días hábiles',
+      checklist: [
+        'Cambio de color completo o por piezas',
+        'Acabados gloss, satinado o mate',
+        'Protección física de la pintura original',
+        'Terminaciones limpias en bordes y pliegues'
+      ]
+    },
+    mantencion: {
+      title: 'Mantención Automotriz',
+      time: '2 a 5 horas (según pauta)',
+      checklist: [
+        'Afinamiento preventivo',
+        'Cambio de aceite de motor y filtros',
+        'Mecánica básica general',
+        'Diagnóstico transparente en Sierra Bella 1552'
+      ]
+    }
+  };
+
+  function formatCLP(amount) {
+    return '$' + Math.round(amount).toLocaleString('es-CL');
+  }
+
+  function initQuoter() {
+    const vehicleBtns = document.querySelectorAll('[data-vehicle]');
+    const serviceBtns = document.querySelectorAll('[data-service]');
+    const addonWrap = document.getElementById('sdAddonWrap');
+    const addonCheckbox = document.getElementById('sdExteriorAddon');
+    const modelInput = document.getElementById('sdVehicleModel');
+
+    const elVehicle = document.getElementById('sdSummaryVehicle');
+    const elTitle = document.getElementById('sdSummaryTitle');
+    const elPrice = document.getElementById('sdSummaryPrice');
+    const elNote = document.getElementById('sdSummaryNote');
+    const elTime = document.getElementById('sdSummaryTime');
+    const elChecklist = document.getElementById('sdSummaryChecklist');
+    const elWaBtn = document.getElementById('sdQuoterWaBtn');
+
+    if (!elTitle || !elPrice || !elWaBtn) return;
+
+    const state = {
+      vehicle: 'city',
+      service: 'interior',
+      exteriorAddon: true,
+      model: ''
+    };
+
+    function render() {
+      const v = VEHICLES[state.vehicle] || VEHICLES.city;
+      const s = SERVICES[state.service] || SERVICES.interior;
+      const isInterior = state.service === 'interior';
+
+      if (addonWrap) {
+        addonWrap.classList.toggle('d-none', !isInterior);
+      }
+
+      elVehicle.textContent = v.label;
+      elTitle.textContent = s.title;
+      elTime.textContent = s.time;
+
+      let priceText = '';
+      let noteText = '';
+      const listItems = [...s.checklist];
+
+      if (state.service === 'interior') {
+        const base = v.interiorPrice;
+        const total = state.exteriorAddon ? base + 990 : base;
+        priceText = (state.vehicle === 'city' ? '' : 'Desde ') + formatCLP(total);
+
+        if (state.vehicle === 'city') {
+          noteText = state.exteriorAddon
+            ? 'Tarifa promo City car ($99.000) + lavado exterior ($990). Antes $139.990.'
+            : 'Tarifa promo City car (antes $139.990). Puedes sumar lavado exterior por $990.';
+        } else {
+          noteText = state.exteriorAddon
+            ? `Referencia ${v.label} (${formatCLP(base)}) + lavado exterior promocional ($990).`
+            : `Referencia estimada para ${v.label}. Puedes sumar lavado exterior por $990.`;
+        }
+
+        if (state.exteriorAddon) {
+          listItems.push('Lavado exterior promocional (+$990)');
+        }
+      } else if (state.service === 'exterior') {
+        priceText = v.exteriorRange;
+        noteText = 'Valor base para lavado pro y exterior. Sellado cerámico se cotiza según estado de pintura.';
+      } else if (state.service === 'wrapping') {
+        priceText = 'A medida';
+        noteText = 'Cotización según color, acabado de vinilo y metraje de tu vehículo.';
+      } else {
+        priceText = 'Según pauta';
+        noteText = 'Indícanos marca, modelo y kilometraje para cotizar aceite, filtros y mano de obra.';
+      }
+
+      elPrice.textContent = priceText;
+      elNote.textContent = noteText;
+
+      elChecklist.innerHTML = '';
+      listItems.forEach((item) => {
+        const li = document.createElement('li');
+        li.textContent = item;
+        elChecklist.appendChild(li);
+      });
+
+      const lines = [
+        'Hola Santiago Detailing, quiero cotizar:',
+        `- Servicio: ${s.title}`,
+        `- Categoría: ${v.label}`
+      ];
+      if (isInterior && state.exteriorAddon) {
+        lines.push('- Adicional: Lavado exterior promocional (+$990)');
+      }
+      if (state.model.trim()) {
+        lines.push(`- Vehículo: ${state.model.trim()}`);
+      }
+      lines.push(`- Referencia web: ${priceText}`);
+
+      elWaBtn.href = `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(lines.join('\n'))}`;
+    }
+
+    function setVehicle(key) {
+      if (!VEHICLES[key]) return;
+      state.vehicle = key;
+      vehicleBtns.forEach((btn) => {
+        const active = btn.dataset.vehicle === key;
+        btn.classList.toggle('is-active', active);
+        btn.setAttribute('aria-checked', String(active));
+      });
+      render();
+    }
+
+    function setService(key, enableAddon) {
+      if (!SERVICES[key]) return;
+      state.service = key;
+      if (typeof enableAddon === 'boolean' && addonCheckbox) {
+        state.exteriorAddon = enableAddon;
+        addonCheckbox.checked = enableAddon;
+      }
+      serviceBtns.forEach((btn) => {
+        const active = btn.dataset.service === key;
+        btn.classList.toggle('is-active', active);
+        btn.setAttribute('aria-checked', String(active));
+      });
+      render();
+    }
+
+    vehicleBtns.forEach((btn) => {
+      btn.addEventListener('click', () => setVehicle(btn.dataset.vehicle));
+    });
+
+    serviceBtns.forEach((btn) => {
+      btn.addEventListener('click', () => setService(btn.dataset.service));
+    });
+
+    if (addonCheckbox) {
+      addonCheckbox.addEventListener('change', () => {
+        state.exteriorAddon = addonCheckbox.checked;
+        render();
+      });
+    }
+
+    if (modelInput) {
+      modelInput.addEventListener('input', () => {
+        state.model = modelInput.value;
+        render();
+      });
+    }
+
+    // Enlaces directos desde Hero y Catálogo de Servicios
+    document.querySelectorAll('[data-select-service]').forEach((link) => {
+      link.addEventListener('click', () => {
+        const targetService = link.getAttribute('data-select-service');
+        const withAddon = link.getAttribute('data-select-addon') === 'true';
+        setService(targetService, withAddon ? true : undefined);
+      });
+    });
+
+    render();
+  }
+
+  /* ------------------------------------------------------------------------
+     3. COMPARADOR ANTES / DESPUÉS (ARRASTRABLE + TECLADO + 3 ESCENAS)
+     ------------------------------------------------------------------------ */
+  const COMPARE_CASES = {
+    interior: {
+      title: 'Detailing Interior Completo',
+      desc: 'Extracción de manchas en asientos, limpieza de techo y plásticos con acabado mate original.',
+      beforeSvg: `
+        <svg viewBox="0 0 1200 675" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg">
+          <defs>
+            <linearGradient id="ibBg" x1="0" y1="0" x2="1" y2="1">
+              <stop offset="0%" stop-color="#22201E"/>
+              <stop offset="100%" stop-color="#141312"/>
+            </linearGradient>
+          </defs>
+          <rect width="1200" height="675" fill="url(#ibBg)"/>
+          <path d="M120 675 L230 220 Q260 140 360 140 L840 140 Q940 140 970 220 L1080 675 Z" fill="#2B2825" stroke="#3D3833" stroke-width="3"/>
+          <path d="M290 675 L350 260 L850 260 L910 675 Z" fill="#24211E"/>
+          <ellipse cx="470" cy="430" rx="115" ry="62" fill="#3A3127" opacity="0.65"/>
+          <ellipse cx="730" cy="510" rx="90" ry="44" fill="#3F342A" opacity="0.55"/>
+          <ellipse cx="600" cy="315" rx="75" ry="30" fill="#463B30" opacity="0.45"/>
+          <g stroke="#595047" stroke-width="1.5" opacity="0.45">
+            <line x1="340" y1="360" x2="860" y2="360"/>
+            <line x1="320" y1="470" x2="880" y2="470"/>
+            <line x1="300" y1="580" x2="900" y2="580"/>
+          </g>
+          <text x="60" y="625" fill="#9E9388" font-family="JetBrains Mono, monospace" font-size="18">TAPIZ SATURADO · GRASA EN PLÁSTICOS · POLVO EN COSTURAS</text>
+        </svg>
+      `,
+      afterSvg: `
+        <svg viewBox="0 0 1200 675" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg">
+          <defs>
+            <linearGradient id="iaBg" x1="0" y1="0" x2="1" y2="1">
+              <stop offset="0%" stop-color="#0E1824"/>
+              <stop offset="100%" stop-color="#090D12"/>
+            </linearGradient>
+            <linearGradient id="iaSeat" x1="0" y1="0" x2="0" y2="1">
+              <stop offset="0%" stop-color="#1E2833"/>
+              <stop offset="100%" stop-color="#111720"/>
+            </linearGradient>
+          </defs>
+          <rect width="1200" height="675" fill="url(#iaBg)"/>
+          <path d="M120 675 L230 220 Q260 140 360 140 L840 140 Q940 140 970 220 L1080 675 Z" fill="url(#iaSeat)" stroke="#526F7F" stroke-width="3"/>
+          <path d="M290 675 L350 260 L850 260 L910 675 Z" fill="#151D27"/>
+          <g stroke="#2B9BFF" stroke-width="1.5" opacity="0.38">
+            <line x1="340" y1="360" x2="860" y2="360"/>
+            <line x1="320" y1="470" x2="880" y2="470"/>
+            <line x1="300" y1="580" x2="900" y2="580"/>
+          </g>
+          <path d="M235 220 Q600 115 965 220" fill="none" stroke="#EDF0ED" stroke-width="2" opacity="0.45"/>
+          <text x="640" y="625" fill="#B5BCBE" font-family="JetBrains Mono, monospace" font-size="18">EXTRACCIÓN PROFUNDA · ACABADO MATE OEM</text>
+        </svg>
+      `
+    },
+    ceramico: {
+      title: 'Detailing Exterior + Sellado Cerámico',
+      desc: 'Eliminación de micro-rayas (swirls), recuperación de profundidad de color y barrera hidrofóbica.',
+      beforeSvg: `
+        <svg viewBox="0 0 1200 675" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg">
+          <rect width="1200" height="675" fill="#1A1E24"/>
+          <path d="M0 490 Q420 260 1200 320 L1200 675 L0 675 Z" fill="#232830"/>
+          <g fill="none" stroke="#7A838E" stroke-width="1.2" opacity="0.42">
+            <circle cx="360" cy="420" r="68"/>
+            <circle cx="360" cy="420" r="46"/>
+            <circle cx="360" cy="420" r="24"/>
+            <circle cx="620" cy="390" r="82"/>
+            <circle cx="620" cy="390" r="54"/>
+            <circle cx="880" cy="445" r="64"/>
+            <path d="M180 390 L410 470 M460 350 L740 430 M260 510 L540 410"/>
+          </g>
+          <text x="60" y="625" fill="#9BA3AD" font-family="JetBrains Mono, monospace" font-size="18">SWIRLS DE LAVADO · BARNIZ OPACO · SIN PROTECCIÓN</text>
+        </svg>
+      `,
+      afterSvg: `
+        <svg viewBox="0 0 1200 675" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg">
+          <defs>
+            <linearGradient id="caPaint" x1="0" y1="0" x2="1" y2="1">
+              <stop offset="0%" stop-color="#06203B"/>
+              <stop offset="48%" stop-color="#102D4B"/>
+              <stop offset="100%" stop-color="#090D12"/>
+            </linearGradient>
+            <linearGradient id="caBeam" x1="0" y1="0" x2="1" y2="0">
+              <stop offset="0%" stop-color="#2B9BFF" stop-opacity="0"/>
+              <stop offset="50%" stop-color="#EDF0ED" stop-opacity="0.88"/>
+              <stop offset="100%" stop-color="#2B9BFF" stop-opacity="0"/>
+            </linearGradient>
+          </defs>
+          <rect width="1200" height="675" fill="#090D12"/>
+          <path d="M0 490 Q420 260 1200 320 L1200 675 L0 675 Z" fill="url(#caPaint)"/>
+          <path d="M40 470 Q430 272 1160 332" fill="none" stroke="url(#caBeam)" stroke-width="6"/>
+          <path d="M120 545 Q520 385 1120 435" fill="none" stroke="#2B9BFF" stroke-width="2" opacity="0.55"/>
+          <text x="640" y="625" fill="#EDF0ED" font-family="JetBrains Mono, monospace" font-size="18">REFLEJO ESPEJO · SELLADO CERÁMICO HIDROFÓBICO</text>
+        </svg>
+      `
+    },
+    wrapping: {
+      title: 'Wrapping — Mismo auto. Nuevo estilo.',
+      desc: 'Cambio de color completo con vinilo automotriz satinado, protegiendo la pintura de fábrica.',
+      beforeSvg: `
+        <svg viewBox="0 0 1200 675" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg">
+          <rect width="1200" height="675" fill="#181C20"/>
+          <path d="M120 470 L280 280 Q460 220 740 235 L980 330 L1090 470 Z" fill="#5B6168" stroke="#7A818A" stroke-width="3"/>
+          <path d="M320 300 L700 260 L840 340 L270 355 Z" fill="#232930"/>
+          <circle cx="330" cy="485" r="72" fill="#101419" stroke="#6E757D" stroke-width="8"/>
+          <circle cx="885" cy="485" r="72" fill="#101419" stroke="#6E757D" stroke-width="8"/>
+          <text x="60" y="625" fill="#A0A6AD" font-family="JetBrains Mono, monospace" font-size="18">PINTURA ORIGINAL DE FÁBRICA · SIN PERSONALIZACIÓN</text>
+        </svg>
+      `,
+      afterSvg: `
+        <svg viewBox="0 0 1200 675" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg">
+          <defs>
+            <linearGradient id="waBody" x1="0" y1="0" x2="1" y2="1">
+              <stop offset="0%" stop-color="#1E3C53"/>
+              <stop offset="52%" stop-color="#102D4B"/>
+              <stop offset="100%" stop-color="#06203B"/>
+            </linearGradient>
+          </defs>
+          <rect width="1200" height="675" fill="#090D12"/>
+          <path d="M120 470 L280 280 Q460 220 740 235 L980 330 L1090 470 Z" fill="url(#waBody)" stroke="#2B9BFF" stroke-width="3"/>
+          <path d="M320 300 L700 260 L840 340 L270 355 Z" fill="#0B131D"/>
+          <path d="M220 390 Q580 330 1010 395" fill="none" stroke="#EDF0ED" stroke-width="2.5" opacity="0.6"/>
+          <circle cx="330" cy="485" r="72" fill="#0D1218" stroke="#DBDADC" stroke-width="8"/>
+          <circle cx="885" cy="485" r="72" fill="#0D1218" stroke="#DBDADC" stroke-width="8"/>
+          <text x="620" y="625" fill="#EDF0ED" font-family="JetBrains Mono, monospace" font-size="18">VINILO SATINADO AZUL ESCUDO · REVERSIBLE</text>
+        </svg>
+      `
+    }
+  };
+
+  function initComparator() {
+    const stage = document.getElementById('sdCompareStage');
+    const handle = document.getElementById('sdCompareHandle');
+    const beforeEl = document.getElementById('sdCompareBefore');
+    const afterEl = document.getElementById('sdCompareAfter');
+    const titleEl = document.getElementById('sdCompareTitle');
+    const descEl = document.getElementById('sdCompareDesc');
+    const tabBtns = document.querySelectorAll('[data-case]');
+
+    if (!stage || !handle || !beforeEl || !afterEl) return;
+
+    let split = 50;
+    let dragging = false;
+
+    function applySplit(nextValue) {
+      split = Math.max(5, Math.min(95, Math.round(nextValue)));
+      stage.style.setProperty('--sd-split', `${split}%`);
+      handle.setAttribute('aria-valuenow', String(split));
+      handle.setAttribute('aria-valuetext', `${split} por ciento`);
+    }
+
+    function updateFromClientX(clientX) {
+      const rect = stage.getBoundingClientRect();
+      if (!rect.width) return;
+      const pct = ((clientX - rect.left) / rect.width) * 100;
+      applySplit(pct);
+    }
+
+    function loadCase(caseKey) {
+      const data = COMPARE_CASES[caseKey] || COMPARE_CASES.interior;
+      beforeEl.innerHTML = data.beforeSvg;
+      afterEl.innerHTML = data.afterSvg;
+      if (titleEl) titleEl.textContent = data.title;
+      if (descEl) descEl.textContent = data.desc;
+
+      tabBtns.forEach((btn) => {
+        const active = btn.dataset.case === caseKey;
+        btn.classList.toggle('is-active', active);
+        btn.setAttribute('aria-selected', String(active));
+      });
+    }
+
+    stage.addEventListener('pointerdown', (event) => {
+      dragging = true;
+      stage.setPointerCapture(event.pointerId);
+      updateFromClientX(event.clientX);
+    });
+
+    stage.addEventListener('pointermove', (event) => {
+      if (!dragging) return;
+      updateFromClientX(event.clientX);
+    });
+
+    function stopDrag(event) {
+      if (!dragging) return;
+      dragging = false;
+      if (stage.hasPointerCapture(event.pointerId)) {
+        stage.releasePointerCapture(event.pointerId);
+      }
+    }
+
+    stage.addEventListener('pointerup', stopDrag);
+    stage.addEventListener('pointercancel', stopDrag);
+
+    handle.addEventListener('keydown', (event) => {
+      if (event.key === 'ArrowLeft') {
+        event.preventDefault();
+        applySplit(split - 5);
+      } else if (event.key === 'ArrowRight') {
+        event.preventDefault();
+        applySplit(split + 5);
+      } else if (event.key === 'Home') {
+        event.preventDefault();
+        applySplit(5);
+      } else if (event.key === 'End') {
+        event.preventDefault();
+        applySplit(95);
+      }
+    });
+
+    tabBtns.forEach((btn) => {
+      btn.addEventListener('click', () => {
+        loadCase(btn.dataset.case);
+        applySplit(50);
+      });
+    });
+
+    loadCase('interior');
+    applySplit(50);
+  }
+
+  /* ------------------------------------------------------------------------
+     4. FORMULARIO RÁPIDO -> WHATSAPP
+     ------------------------------------------------------------------------ */
+  function initQuickContact() {
+    const form = document.getElementById('sdQuickContactForm');
+    const feedback = document.getElementById('sdFormFeedback');
+    if (!form) return;
+
+    form.addEventListener('submit', (event) => {
+      event.preventDefault();
+      const name = document.getElementById('sdContactName')?.value.trim() || '';
+      const car = document.getElementById('sdContactCar')?.value.trim() || '';
+      const msg = document.getElementById('sdContactMsg')?.value.trim() || '';
+
+      if (!name || !car || !msg) {
+        if (feedback) {
+          feedback.textContent = 'Completa tu nombre, vehículo y consulta para abrir WhatsApp.';
+        }
+        return;
+      }
+
+      if (feedback) feedback.textContent = '';
+
+      const text = [
+        `Hola Santiago Detailing, soy ${name}.`,
+        `Vehículo: ${car}`,
+        `Consulta: ${msg}`
+      ].join('\n');
+
+      window.open(
+        `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(text)}`,
+        '_blank',
+        'noopener,noreferrer'
+      );
+    });
+  }
+
+  /* ------------------------------------------------------------------------
+     5. INICIALIZACIÓN
+     ------------------------------------------------------------------------ */
+  document.addEventListener('DOMContentLoaded', () => {
+    const yearEl = document.getElementById('sdYear');
+    if (yearEl) yearEl.textContent = String(new Date().getFullYear());
+
+    initHeroVideo();
+    initQuoter();
+    initComparator();
+    initQuickContact();
+  });
+})();

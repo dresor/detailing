@@ -1,0 +1,966 @@
+<!DOCTYPE html>
+<html lang="es-CL">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Propuesta de Transformación Digital — Santiago Detailing</title>
+  <meta name="description" content="Presentación comercial ejecutiva para Santiago Detailing: Línea Gráfica Corporativa, Sitio Web (HTML → WordPress) y Redes Sociales Automatizadas.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../linea-grafica/tokens.css">
+  <link rel="stylesheet" href="deck.css">
+</head>
+<body>
+  <!-- Progress Bar -->
+  <div class="deck-progress" role="progressbar" aria-label="Progreso de presentación">
+    <div id="deck-progress-bar" class="deck-progress-bar"></div>
+  </div>
+
+  <!-- Main Stage -->
+  <main class="deck-app">
+    <div class="deck-stage" id="deck-stage">
+
+      <!-- ==================================================================
+           SLIDE 01 — PORTADA EJECUTIVA
+           ================================================================== -->
+      <section class="slide slide-cover is-active" data-title="Portada Ejecutiva" aria-label="Diapositiva 1: Portada Ejecutiva">
+        <div class="slide-grid-bg" aria-hidden="true"></div>
+
+        <header class="slide-header">
+          <div class="slide-brand">
+            <span class="slide-kicker">Propuesta Comercial Ejecutiva · Transformación Digital</span>
+          </div>
+          <span class="slide-index-pill">01 / 12</span>
+        </header>
+
+        <div class="cover-layout">
+          <div class="cover-content">
+            <span class="badge is-accent">Línea Gráfica · Web HTML → WordPress · RRSS Automatizadas</span>
+            <h1 class="cover-title">
+              Propuesta de <span class="chrome-grad">Transformación Digital</span>: Línea Gráfica, Sitio Web y Redes Sociales Automatizadas
+            </h1>
+            <p class="cover-subtitle">
+              Un sistema digital completo, coherente y administrable diseñado para posicionar el taller en Google e Instagram, profesionalizar la marca sin perder su identidad y convertir visitas en reservas por WhatsApp.
+            </p>
+            <div class="cover-client-box">
+              <div class="meta-item">
+                <span class="meta-label">Preparado para</span>
+                <span class="meta-value">Santiago Detailing (@santiagodetailingcl)</span>
+              </div>
+              <div class="cover-divider-v" aria-hidden="true"></div>
+              <div class="meta-item">
+                <span class="meta-label">Ubicación Taller</span>
+                <span class="meta-value">Sierra Bella 1552, Santiago</span>
+              </div>
+              <div class="cover-divider-v" aria-hidden="true"></div>
+              <div class="meta-item">
+                <span class="meta-label">Plan Integral</span>
+                <span class="meta-value">$200.000 CLP / mes</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="cover-visual">
+            <img src="../linea-grafica/assets/logo-web.png" alt="Logo oficial de Santiago Detailing">
+            <div class="cover-slogan">“Porque los detalles importan”</div>
+            <span class="badge">Especialistas en estética automotriz</span>
+          </div>
+        </div>
+
+        <footer class="slide-footer">
+          <span><strong>Santiago Detailing</strong> · Propuesta Comercial Ejecutiva</span>
+          <span>WhatsApp +56 9 4268 7175 · 10:00 a 19:00 hrs</span>
+          <span>01 / 12</span>
+        </footer>
+      </section>
+
+      <!-- ==================================================================
+           SLIDE 02 — DIAGNÓSTICO ACTUAL & OPORTUNIDAD
+           ================================================================== -->
+      <section class="slide" data-title="Diagnóstico Actual y Oportunidad" aria-label="Diapositiva 2: Diagnóstico Actual y Oportunidad">
+        <div class="slide-grid-bg" aria-hidden="true"></div>
+
+        <header class="slide-header">
+          <div class="slide-brand">
+            <img src="../linea-grafica/assets/logo-web.png" alt="Santiago Detailing">
+            <span class="slide-kicker">01 · Diagnóstico &amp; Oportunidad</span>
+          </div>
+          <span class="slide-index-pill">02 / 12</span>
+        </header>
+
+        <div class="slide-body">
+          <div class="slide-title-block">
+            <h2 class="slide-title">Diagnóstico Actual &amp; <span class="accent">Oportunidad de Crecimiento</span></h2>
+            <p class="slide-subtitle">Partimos valorando la base sólida que Santiago Detailing ya construyó en su taller, identificando las 3 brechas digitales que hoy limitan la captación de nuevos clientes.</p>
+          </div>
+
+          <div class="grid-2">
+            <article class="card card-elevated">
+              <div class="card-title">
+                <span class="icon-box is-success" aria-hidden="true">
+                  <svg viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5"/></svg>
+                </span>
+                Lo que ya funciona y conservamos
+              </div>
+              <ul class="check-list">
+                <li><span class="bullet-dot is-green"></span><span><strong>Logotipo oficial valorado:</strong> Su escudo actual gusta y genera reconocimiento; se mantiene <strong>íntegro al 100%</strong> (solo se optimiza en PNG transparente para web).</span></li>
+                <li><span class="bullet-dot is-green"></span><span><strong>Oferta clara de 4 servicios reales:</strong> Detailing Interior, Detailing Exterior, Wrapping y Mantención Automotriz en taller propio (<strong>Sierra Bella 1552</strong>).</span></li>
+                <li><span class="bullet-dot is-green"></span><span><strong>Promociones competitivas:</strong> Gancho comercial probado (<em>Desde $99.000 City car</em>) y atención directa por WhatsApp (<code>+56 9 4268 7175</code>).</span></li>
+              </ul>
+            </article>
+
+            <article class="card">
+              <div class="card-title">
+                <span class="icon-box" aria-hidden="true">
+                  <svg viewBox="0 0 24 24"><path d="M12 2v4m0 12v4M4.93 4.93l2.83 2.83m8.48 8.48 2.83 2.83M2 12h4m12 0h4M4.93 19.07l2.83-2.83m8.48-8.48 2.83-2.83"/></svg>
+                </span>
+                Oportunidades inmediatas detectadas
+              </div>
+              <ul class="check-list">
+                <li><span class="bullet-dot"></span><span><strong>Sin identidad web unificada:</strong> Falta un sistema visual estándar (colores, tipografía y plantillas) que proyecte el nivel boutique del taller.</span></li>
+                <li><span class="bullet-dot"></span><span><strong>Ausencia de sitio web propio:</strong> Hoy se pierden búsquedas de alta intención en Google (ej. <em>“detailing Santiago”</em>, <em>“wrapping automotriz”</em>).</span></li>
+                <li><span class="bullet-dot"></span><span><strong>Instagram sin automatización:</strong> Publicación manual y respuestas repetitivas en DM/comentarios que consumen tiempo operativo del dueño.</span></li>
+              </ul>
+            </article>
+          </div>
+
+          <div class="callout-strip">
+            <span><strong>Objetivo central:</strong> Elevar la presencia digital al mismo nivel de precisión que ya entregan en cada vehículo.</span>
+            <span class="badge is-accent">Sin cambiar su esencia</span>
+          </div>
+        </div>
+
+        <footer class="slide-footer">
+          <span><strong>Santiago Detailing</strong> · Diagnóstico &amp; Oportunidad</span>
+          <span>Sierra Bella 1552, Santiago</span>
+          <span>02 / 12</span>
+        </footer>
+      </section>
+
+      <!-- ==================================================================
+           SLIDE 03 — NUEVA LÍNEA GRÁFICA CORPORATIVA
+           ================================================================== -->
+      <section class="slide" data-title="Nueva Línea Gráfica Corporativa" aria-label="Diapositiva 3: Nueva Línea Gráfica Corporativa">
+        <div class="slide-grid-bg" aria-hidden="true"></div>
+
+        <header class="slide-header">
+          <div class="slide-brand">
+            <img src="../linea-grafica/assets/logo-web.png" alt="Santiago Detailing">
+            <span class="slide-kicker">02 · Identidad Visual Digital</span>
+          </div>
+          <span class="slide-index-pill">03 / 12</span>
+        </header>
+
+        <div class="slide-body">
+          <div class="slide-title-block">
+            <h2 class="slide-title">Nueva Línea Gráfica <span class="accent">Dark-Studio Automotriz</span></h2>
+            <p class="slide-subtitle">Derivada directamente del escudo actual: fondos oscuros de cabina LED (60%), Azul Escudo + Cromo Metálico (30%) y acentos de conversión WCAG AA/AAA (10%).</p>
+          </div>
+
+          <div class="grid-2-asym">
+            <div class="card">
+              <div class="card-title">
+                <span class="icon-box" aria-hidden="true">
+                  <svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 3v18M3 12h18"/></svg>
+                </span>
+                Paleta Oficial Derivada del Escudo
+              </div>
+
+              <div class="swatch-group">
+                <span class="swatch-group-label">Azul Escudo (Identidad) &amp; Dark Studio (Superficies)</span>
+                <div class="swatch-row">
+                  <div class="swatch">
+                    <div class="swatch-chip" style="background:#06203B;"></div>
+                    <div class="swatch-info"><span class="swatch-name">Azul Escudo</span><span class="swatch-hex">#06203B</span></div>
+                  </div>
+                  <div class="swatch">
+                    <div class="swatch-chip" style="background:#526F7F;"></div>
+                    <div class="swatch-info"><span class="swatch-name">Azul Acero</span><span class="swatch-hex">#526F7F</span></div>
+                  </div>
+                  <div class="swatch">
+                    <div class="swatch-chip" style="background:#090D12;"></div>
+                    <div class="swatch-info"><span class="swatch-name">Dark Studio</span><span class="swatch-hex">#090D12</span></div>
+                  </div>
+                </div>
+              </div>
+
+              <div class="swatch-group">
+                <span class="swatch-group-label">Cromo Metálico &amp; Acentos de Conversión</span>
+                <div class="swatch-row">
+                  <div class="swatch">
+                    <div class="swatch-chip" style="background:#DBDADC;"></div>
+                    <div class="swatch-info"><span class="swatch-name">Cromo Metálico</span><span class="swatch-hex">#DBDADC</span></div>
+                  </div>
+                  <div class="swatch">
+                    <div class="swatch-chip" style="background:#2B9BFF;"></div>
+                    <div class="swatch-info"><span class="swatch-name">CTA Eléctrico</span><span class="swatch-hex">#2B9BFF</span></div>
+                  </div>
+                  <div class="swatch">
+                    <div class="swatch-chip" style="background:#25D366;"></div>
+                    <div class="swatch-info"><span class="swatch-name">WhatsApp</span><span class="swatch-hex">#25D366</span></div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="card card-elevated">
+              <div class="card-title">
+                <span class="icon-box is-chrome" aria-hidden="true">
+                  <svg viewBox="0 0 24 24"><path d="M4 7V4h16v3M9 20h6M12 4v16"/></svg>
+                </span>
+                Sistema Tipográfico Web (Google Fonts)
+              </div>
+
+              <div class="type-specimen">
+                <span class="font-tag">Display &amp; Titulares · Chakra Petch</span>
+                <span class="type-sample-display">SANTIAGO DETAILING</span>
+              </div>
+
+              <div class="type-specimen">
+                <span class="font-tag">UI &amp; Lectura · Plus Jakarta Sans</span>
+                <span class="type-sample-sans">Estética automotriz de precisión en Sierra Bella 1552.</span>
+              </div>
+
+              <div class="type-specimen">
+                <span class="font-tag">Precios, Horarios &amp; Specs · JetBrains Mono</span>
+                <span class="type-sample-mono">DESDE $99.000 · 10:00 A 19:00 HRS</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <footer class="slide-footer">
+          <span><strong>Santiago Detailing</strong> · Línea Gráfica Corporativa</span>
+          <span>Contraste verificado WCAG 2.1 AA/AAA</span>
+          <span>03 / 12</span>
+        </footer>
+      </section>
+
+      <!-- ==================================================================
+           SLIDE 04 — ESTRATEGIA WEB EN 2 FASES (HTML → WORDPRESS)
+           ================================================================== -->
+      <section class="slide" data-title="Estrategia Web en 2 Fases" aria-label="Diapositiva 4: Estrategia Web en 2 Fases">
+        <div class="slide-grid-bg" aria-hidden="true"></div>
+
+        <header class="slide-header">
+          <div class="slide-brand">
+            <img src="../linea-grafica/assets/logo-web.png" alt="Santiago Detailing">
+            <span class="slide-kicker">03 · Metodología Web</span>
+          </div>
+          <span class="slide-index-pill">04 / 12</span>
+        </header>
+
+        <div class="slide-body">
+          <div class="slide-title-block">
+            <h2 class="slide-title">Estrategia Web en 2 Fases: <span class="accent">HTML → WordPress</span></h2>
+            <p class="slide-subtitle">Eliminamos la incertidumbre: primero validas el diseño exacto en un prototipo interactivo y luego lo escalamos a un sitio WordPress profesional y administrable.</p>
+          </div>
+
+          <div class="phase-grid">
+            <article class="card">
+              <span class="phase-number">Fase 01 · Validación Ágil</span>
+              <div class="card-title">
+                <span class="icon-box" aria-hidden="true">
+                  <svg viewBox="0 0 24 24"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg>
+                </span>
+                Prototipo HTML Corporativo
+              </div>
+              <ul class="check-list">
+                <li><span class="bullet-dot"></span><span><strong>Aprobación visual real:</strong> Permite navegar el diseño final, textos, precios y experiencia móvil antes de pasar a servidor.</span></li>
+                <li><span class="bullet-dot"></span><span><strong>Cero fricción en ajustes:</strong> Cambios rápidos de copy, promociones o secciones en tiempo récord.</span></li>
+                <li><span class="bullet-dot"></span><span><strong>Entregable ya disponible:</strong> Puedes revisar el prototipo funcional hoy mismo junto a esta presentación.</span></li>
+              </ul>
+            </article>
+
+            <div class="phase-arrow" aria-hidden="true">
+              <svg viewBox="0 0 24 24"><path d="M5 12h14m-6-6 6 6-6 6"/></svg>
+            </div>
+
+            <article class="card card-accent">
+              <span class="phase-number">Fase 02 · Producción &amp; Escala</span>
+              <div class="card-title">
+                <span class="icon-box is-success" aria-hidden="true">
+                  <svg viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M3 9h18M9 21V9"/></svg>
+                </span>
+                WordPress Profesional
+              </div>
+              <ul class="check-list">
+                <li><span class="bullet-dot is-green"></span><span><strong>100% Administrable:</strong> Actualiza fácilmente promos, tarifas, fotos de trabajos y nuevos servicios.</span></li>
+                <li><span class="bullet-dot is-green"></span><span><strong>SEO Local en Santiago:</strong> Estructura optimizada para posicionar en Google Maps y búsquedas en la RM.</span></li>
+                <li><span class="bullet-dot is-green"></span><span><strong>Rápido y Escalable:</strong> Listo para crecer con portafolio filtrable, reseñas y sistema de reservas online.</span></li>
+              </ul>
+            </article>
+          </div>
+
+          <div class="callout-strip">
+            <span><strong>Ventaja clave:</strong> Aprobación segura desde el día 1 y plataforma robusta preparada para crecer con el taller.</span>
+            <span class="badge is-whatsapp">Cero retrabajos</span>
+          </div>
+        </div>
+
+        <footer class="slide-footer">
+          <span><strong>Santiago Detailing</strong> · Estrategia Web 2 Fases</span>
+          <span>HTML Interactivo → WordPress Administrable</span>
+          <span>04 / 12</span>
+        </footer>
+      </section>
+
+      <!-- ==================================================================
+           SLIDE 05 — ARQUITECTURA DEL SITIO WEB
+           ================================================================== -->
+      <section class="slide" data-title="Arquitectura del Sitio Web" aria-label="Diapositiva 5: Arquitectura del Sitio Web">
+        <div class="slide-grid-bg" aria-hidden="true"></div>
+
+        <header class="slide-header">
+          <div class="slide-brand">
+            <img src="../linea-grafica/assets/logo-web.png" alt="Santiago Detailing">
+            <span class="slide-kicker">04 · Experiencia de Conversión</span>
+          </div>
+          <span class="slide-index-pill">05 / 12</span>
+        </header>
+
+        <div class="slide-body">
+          <div class="slide-title-block">
+            <h2 class="slide-title">Arquitectura del Sitio Web <span class="accent">Orientada a Reservas</span></h2>
+            <p class="slide-subtitle">Cada sección está diseñada para resolver dudas del conductor y derivar consultas calificadas directamente a WhatsApp.</p>
+          </div>
+
+          <div class="grid-3">
+            <article class="card">
+              <div class="card-title">
+                <span class="icon-box" aria-hidden="true">
+                  <svg viewBox="0 0 24 24"><path d="M13 2 3 14h9l-1 8 10-12h-9l1-8z"/></svg>
+                </span>
+                1. Hero de Conversión
+              </div>
+              <p style="font-size:0.86rem;color:var(--sd-text-body);">Titular claro, dirección <strong>Sierra Bella 1552</strong>, horario 10:00–19:00 hrs y doble CTA visible sin hacer scroll.</p>
+            </article>
+
+            <article class="card">
+              <div class="card-title">
+                <span class="icon-box" aria-hidden="true">
+                  <svg viewBox="0 0 24 24"><rect x="3" y="3" width="7" height="7"/><rect x="14" y="3" width="7" height="7"/><rect x="14" y="14" width="7" height="7"/><rect x="3" y="14" width="7" height="7"/></svg>
+                </span>
+                2. Las 4 Líneas de Servicio
+              </div>
+              <p style="font-size:0.86rem;color:var(--sd-text-body);"><strong>Detailing Interior</strong> (Desde $99.000), <strong>Exterior</strong>, <strong>Wrapping</strong> y <strong>Mantención Automotriz</strong> con alcance transparente.</p>
+            </article>
+
+            <article class="card card-elevated">
+              <div class="card-title">
+                <span class="icon-box" aria-hidden="true">
+                  <svg viewBox="0 0 24 24"><path d="M4 21v-7M4 10V3M12 21v-9M12 8V3M20 21v-5M20 12V3M1 14h6M9 8h6M17 16h6"/></svg>
+                </span>
+                3. Cotizador Interactivo
+              </div>
+              <p style="font-size:0.86rem;color:var(--sd-text-body);">Selector por tipo de vehículo (<strong>City Car / Sedán / SUV / Camioneta</strong>) + servicio para pre-calificar cada lead.</p>
+            </article>
+
+            <article class="card">
+              <div class="card-title">
+                <span class="icon-box is-chrome" aria-hidden="true">
+                  <svg viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="16" rx="2"/><line x1="12" y1="4" x2="12" y2="20"/></svg>
+                </span>
+                4. Comparador Antes / Después
+              </div>
+              <p style="font-size:0.86rem;color:var(--sd-text-body);">Deslizador visual interactivo 50/50 para evidenciar recuperación de pintura, focos y limpieza profunda de tapiz.</p>
+            </article>
+
+            <article class="card">
+              <div class="card-title">
+                <span class="icon-box is-chrome" aria-hidden="true">
+                  <svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M9.09 9a3 3 0 0 1 5.83 1c0 2-3 3-3 3"/><line x1="12" y1="17" x2="12.01" y2="17"/></svg>
+                </span>
+                5. Preguntas Frecuentes (FAQ)
+              </div>
+              <p style="font-size:0.86rem;color:var(--sd-text-body);">Aclara tiempos de entrega, cuidados post-cerámico, garantías de wrapping y medios de pago antes de que escriban.</p>
+            </article>
+
+            <article class="card card-accent">
+              <div class="card-title">
+                <span class="icon-box is-success" aria-hidden="true">
+                  <svg viewBox="0 0 24 24"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg>
+                </span>
+                6. Derivación a WhatsApp
+              </div>
+              <p style="font-size:0.86rem;color:var(--sd-chrome-bright);">Botón directo y mensajes prellenados hacia <strong>+56 9 4268 7175</strong> con el vehículo y servicio ya seleccionados.</p>
+            </article>
+          </div>
+        </div>
+
+        <footer class="slide-footer">
+          <span><strong>Santiago Detailing</strong> · Arquitectura Web</span>
+          <span>Mobile-First · Conversión Directa a WhatsApp</span>
+          <span>05 / 12</span>
+        </footer>
+      </section>
+
+      <!-- ==================================================================
+           SLIDE 06 — IDENTIDAD Y PIEZAS GRÁFICAS PARA INSTAGRAM
+           ================================================================== -->
+      <section class="slide" data-title="Piezas Gráficas para Instagram" aria-label="Diapositiva 6: Identidad y Piezas Gráficas para Instagram">
+        <div class="slide-grid-bg" aria-hidden="true"></div>
+
+        <header class="slide-header">
+          <div class="slide-brand">
+            <img src="../linea-grafica/assets/logo-web.png" alt="Santiago Detailing">
+            <span class="slide-kicker">05 · Social Media &amp; Branding</span>
+          </div>
+          <span class="slide-index-pill">06 / 12</span>
+        </header>
+
+        <div class="slide-body">
+          <div class="slide-title-block">
+            <h2 class="slide-title">Identidad y Piezas Gráficas para <span class="accent">Instagram</span></h2>
+            <p class="slide-subtitle">Una grilla coherente con la web que transforma @santiagodetailingcl en una vitrina profesional lista para generar confianza y cotizaciones.</p>
+          </div>
+
+          <div class="grid-2-asym">
+            <div class="ig-mockup">
+              <div class="ig-mockup-header">
+                <span>@santiagodetailingcl</span>
+                <span class="badge is-accent" style="padding:2px 8px;">Grilla Dark-Studio</span>
+              </div>
+              <div class="ig-grid">
+                <div class="ig-tile is-accent">
+                  <span class="ig-tile-tag">Promo Interior</span>
+                  <span class="ig-tile-title">Desde $99.000<br>City car</span>
+                  <span class="ig-tile-sub">Antes $139.990</span>
+                </div>
+                <div class="ig-tile">
+                  <span class="ig-tile-tag">Wrapping</span>
+                  <span class="ig-tile-title">Mismo auto.<br>Nuevo estilo.</span>
+                  <span class="ig-tile-sub">Cambio de color</span>
+                </div>
+                <div class="ig-tile is-dark">
+                  <span class="ig-tile-tag">Carrusel 1/5</span>
+                  <span class="ig-tile-title">¿Por qué sellado cerámico?</span>
+                  <span class="ig-tile-sub">Educativo</span>
+                </div>
+                <div class="ig-tile is-dark">
+                  <span class="ig-tile-tag">Exterior Pro</span>
+                  <span class="ig-tile-title">Pulido de focos &amp; motor</span>
+                  <span class="ig-tile-sub">Antes / Después</span>
+                </div>
+                <div class="ig-tile is-accent">
+                  <span class="ig-tile-tag">Mantención</span>
+                  <span class="ig-tile-title">Aceite, filtros y afinamiento</span>
+                  <span class="ig-tile-sub">Todo en un taller</span>
+                </div>
+                <div class="ig-tile">
+                  <span class="ig-tile-tag">Story Agenda</span>
+                  <span class="ig-tile-title">Cupos abiertos esta semana</span>
+                  <span class="ig-tile-sub">Link WhatsApp</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="card card-elevated" style="justify-content:space-between;">
+              <div class="card-title">
+                <span class="icon-box" aria-hidden="true">
+                  <svg viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="4"/><circle cx="12" cy="12" r="4"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
+                </span>
+                Sistema de Plantillas Reutilizables
+              </div>
+              <ul class="check-list">
+                <li><span class="bullet-dot"></span><span><strong>Promociones de alto impacto:</strong> Piezas claras para ofertas clave (<em>“Desde $99.000 City car”</em> y adicional exterior $990).</span></li>
+                <li><span class="bullet-dot"></span><span><strong>Wrapping &amp; Transformaciones:</strong> Concepto visual potente <em>“Mismo auto. Nuevo estilo.”</em> destacando acabados.</span></li>
+                <li><span class="bullet-dot"></span><span><strong>Carruseles Educativos:</strong> Contenido que explica beneficios del sellado cerámico, pulido y mantención para justificar valor.</span></li>
+                <li><span class="bullet-dot is-green"></span><span><strong>Stories de Agendamiento:</strong> Secuencias diseñadas con llamado a la acción directo a WhatsApp y ubicación Sierra Bella 1552.</span></li>
+              </ul>
+            </div>
+          </div>
+        </div>
+
+        <footer class="slide-footer">
+          <span><strong>Santiago Detailing</strong> · Identidad Instagram</span>
+          <span>Coherencia total Web + Feed + Stories</span>
+          <span>06 / 12</span>
+        </footer>
+      </section>
+
+      <!-- ==================================================================
+           SLIDE 07 — AUTOMATIZACIÓN DE REDES SOCIALES
+           ================================================================== -->
+      <section class="slide" data-title="Automatización de Redes Sociales" aria-label="Diapositiva 7: Automatización de Redes Sociales">
+        <div class="slide-grid-bg" aria-hidden="true"></div>
+
+        <header class="slide-header">
+          <div class="slide-brand">
+            <img src="../linea-grafica/assets/logo-web.png" alt="Santiago Detailing">
+            <span class="slide-kicker">06 · Operación Inteligente</span>
+          </div>
+          <span class="slide-index-pill">07 / 12</span>
+        </header>
+
+        <div class="slide-body">
+          <div class="slide-title-block">
+            <h2 class="slide-title">Flujo de <span class="accent">Automatización de Redes Sociales</span></h2>
+            <p class="slide-subtitle">Presencia constante y respuestas inmediatas 24/7 sin que el dueño pierda horas operativas del taller frente al celular.</p>
+          </div>
+
+          <div class="flow-track">
+            <article class="flow-step">
+              <div class="flow-step-num"><span>01</span><span>→</span></div>
+              <h3>Planificación Mensual</h3>
+              <p>Definimos la grilla del mes alineada a servicios estrella, promos activas y estacionalidad.</p>
+            </article>
+
+            <article class="flow-step">
+              <div class="flow-step-num"><span>02</span><span>→</span></div>
+              <h3>Producción en Lote</h3>
+              <p>Diseñamos piezas, carruseles, stories y copys en bloque para una aprobación rápida y ordenada.</p>
+            </article>
+
+            <article class="flow-step">
+              <div class="flow-step-num"><span>03</span><span>→</span></div>
+              <h3>Publicación Programada</h3>
+              <p>Salida automática en los horarios de mayor alcance sin depender de publicar manualmente cada día.</p>
+            </article>
+
+            <article class="flow-step is-highlight">
+              <div class="flow-step-num"><span>04</span><span>→</span></div>
+              <h3>Respuestas Auto DM / Comentarios</h3>
+              <p>Disparadores automáticos que entregan info inicial y derivan directo a <strong>WhatsApp +56 9 4268 7175</strong>.</p>
+            </article>
+
+            <article class="flow-step">
+              <div class="flow-step-num"><span>05</span><span>✓</span></div>
+              <h3>Reporte Mensual</h3>
+              <p>Informe ejecutivo con alcance, interacciones, clics a WhatsApp y aprendizajes para el mes siguiente.</p>
+            </article>
+          </div>
+
+          <div class="callout-strip">
+            <span><strong>Resultado práctico:</strong> El taller atiende autos en Sierra Bella 1552 mientras el sistema responde y deriva prospectos automáticamente.</span>
+            <span class="badge is-whatsapp">Atención 24/7</span>
+          </div>
+        </div>
+
+        <footer class="slide-footer">
+          <span><strong>Santiago Detailing</strong> · Automatización RRSS</span>
+          <span>Planificación → Lote → Programación → DM/WhatsApp → Reporte</span>
+          <span>07 / 12</span>
+        </footer>
+      </section>
+
+      <!-- ==================================================================
+           SLIDE 08 — ALCANCE DETALLADO DEL PLAN MENSUAL
+           ================================================================== -->
+      <section class="slide" data-title="Alcance Detallado del Plan" aria-label="Diapositiva 8: Alcance Detallado del Plan Mensual">
+        <div class="slide-grid-bg" aria-hidden="true"></div>
+
+        <header class="slide-header">
+          <div class="slide-brand">
+            <img src="../linea-grafica/assets/logo-web.png" alt="Santiago Detailing">
+            <span class="slide-kicker">07 · Scope of Work</span>
+          </div>
+          <span class="slide-index-pill">08 / 12</span>
+        </header>
+
+        <div class="slide-body">
+          <div class="slide-title-block">
+            <h2 class="slide-title">Alcance Detallado del <span class="accent">Plan Integral Mensual</span></h2>
+            <p class="slide-subtitle">Un solo equipo y un solo plan cubriendo identidad, sitio web, redes sociales, automatización y mantención continua.</p>
+          </div>
+
+          <table class="scope-table">
+            <thead>
+              <tr>
+                <th>Pilar de Servicio</th>
+                <th>Qué incluye concretamente</th>
+                <th>Modalidad</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>Línea Gráfica Digital</td>
+                <td>Manual de marca web, paleta y tipografía oficial, logotipo optimizado en PNG transparente y aplicación coherente en web y redes.</td>
+                <td>Base + Evolución</td>
+              </tr>
+              <tr>
+                <td>Sitio Web (HTML → WP)</td>
+                <td>Prototipo HTML para validación, implementación en WordPress profesional, SEO local Santiago, cotizador, Antes/Después y cambios de promos.</td>
+                <td>Desarrollo + Mantención</td>
+              </tr>
+              <tr>
+                <td>Redes Sociales (IG)</td>
+                <td>Calendario mensual, diseño de piezas gráficas (promos, wrapping, carruseles, stories) y redacción de copys orientados a conversión.</td>
+                <td>Ciclo Mensual</td>
+              </tr>
+              <tr>
+                <td>Automatización RRSS</td>
+                <td>Programación automática de publicaciones y flujos de respuesta en DM/Comentarios con derivación inmediata a WhatsApp.</td>
+                <td>Setup + Optimización</td>
+              </tr>
+              <tr>
+                <td>Soporte &amp; Reportes</td>
+                <td>Actualizaciones técnicas y respaldos de WordPress, ajustes menores de contenido y reporte mensual de resultados y KPIs.</td>
+                <td>Continuo Mensual</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <footer class="slide-footer">
+          <span><strong>Santiago Detailing</strong> · Alcance del Plan Mensual</span>
+          <span>Todo integrado en un único servicio</span>
+          <span>08 / 12</span>
+        </footer>
+      </section>
+
+      <!-- ==================================================================
+           SLIDE 09 — INVERSIÓN Y CONDICIONES TRANSPARENTES (CLAVE)
+           ================================================================== -->
+      <section class="slide" data-title="Inversión y Condiciones" aria-label="Diapositiva 9: Inversión y Condiciones Transparentes">
+        <div class="slide-grid-bg" aria-hidden="true"></div>
+
+        <header class="slide-header">
+          <div class="slide-brand">
+            <img src="../linea-grafica/assets/logo-web.png" alt="Santiago Detailing">
+            <span class="slide-kicker">08 · Inversión &amp; Transparencia</span>
+          </div>
+          <span class="slide-index-pill">09 / 12</span>
+        </header>
+
+        <div class="slide-body">
+          <div class="slide-title-block">
+            <h2 class="slide-title">Inversión y <span class="accent">Condiciones Transparentes</span></h2>
+            <p class="slide-subtitle">Una tarifa mensual clara y predecible para cubrir todo el ecosistema digital, con propiedad total de los activos para Santiago Detailing.</p>
+          </div>
+
+          <div class="grid-2">
+            <article class="card card-accent">
+              <span class="badge is-accent">Plan Integral Todo en Uno</span>
+              <div class="price-hero">
+                <span class="price-amount">$200.000</span>
+                <span class="price-period">CLP / mes</span>
+              </div>
+              <ul class="check-list">
+                <li><span class="bullet-dot is-green"></span><span>Diseño y mantención del sitio web (<strong>HTML → WordPress</strong>).</span></li>
+                <li><span class="bullet-dot is-green"></span><span><strong>Línea gráfica digital</strong> derivada del escudo actual.</span></li>
+                <li><span class="bullet-dot is-green"></span><span>Gestión y creación de <strong>piezas para redes sociales</strong>.</span></li>
+                <li><span class="bullet-dot is-green"></span><span><strong>Sistema de automatización</strong> (programación + DM/WhatsApp) y soporte continuo.</span></li>
+              </ul>
+              <div class="roi-pill">
+                <strong>Referencia de retorno:</strong> Con solo <strong>2 servicios de detailing interior</strong> ($99.000 c/u) al mes, la inversión se financia por sí sola.
+              </div>
+            </article>
+
+            <article class="card card-warning" style="justify-content:space-between;">
+              <div style="display:flex;flex-direction:column;gap:10px;">
+                <span class="badge is-warning">Condición Explícita y Transparente</span>
+                <div class="card-title">
+                  <span class="icon-box is-warning" aria-hidden="true">
+                    <svg viewBox="0 0 24 24"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+                  </span>
+                  Hosting y Dominio a Cargo del Cliente
+                </div>
+                <div class="exclusion-banner">
+                  El Hosting y el Dominio (ej. <code>santiagodetailing.cl</code>) corren por cuenta del cliente y no están incluidos en la tarifa mensual.
+                </div>
+              </div>
+
+              <ul class="check-list">
+                <li><span class="bullet-dot is-amber"></span><span><strong>Asesoría incluida sin costo extra:</strong> Te guiamos paso a paso en la compra del dominio <code>.cl</code> (NIC Chile) y el plan de hosting óptimo.</span></li>
+                <li><span class="bullet-dot is-amber"></span><span><strong>Configuración técnica completa:</strong> Conectamos DNS, certificado SSL (HTTPS), correos y WordPress por ti.</span></li>
+                <li><span class="bullet-dot is-green"></span><span><strong>100% Propiedad de la Empresa:</strong> Dominio y servidor quedan registrados directamente a nombre de <strong>Santiago Detailing</strong>.</span></li>
+              </ul>
+            </article>
+          </div>
+        </div>
+
+        <footer class="slide-footer">
+          <span><strong>Santiago Detailing</strong> · Inversión $200.000 CLP/mes</span>
+          <span>Hosting y Dominio a nombre y cargo del cliente</span>
+          <span>09 / 12</span>
+        </footer>
+      </section>
+
+      <!-- ==================================================================
+           SLIDE 10 — CRONOGRAMA DE IMPLEMENTACIÓN (SEMANAS 1 A 4)
+           ================================================================== -->
+      <section class="slide" data-title="Cronograma de Implementación" aria-label="Diapositiva 10: Cronograma de Implementación">
+        <div class="slide-grid-bg" aria-hidden="true"></div>
+
+        <header class="slide-header">
+          <div class="slide-brand">
+            <img src="../linea-grafica/assets/logo-web.png" alt="Santiago Detailing">
+            <span class="slide-kicker">09 · Roadmap de 30 Días</span>
+          </div>
+          <span class="slide-index-pill">10 / 12</span>
+        </header>
+
+        <div class="slide-body">
+          <div class="slide-title-block">
+            <h2 class="slide-title">Cronograma de Implementación <span class="accent">(Semanas 1 a 4)</span></h2>
+            <p class="slide-subtitle">En 4 semanas pasamos de la aprobación inicial al sitio WordPress publicado y la operación mensual de redes automatizada.</p>
+          </div>
+
+          <div class="grid-4">
+            <article class="timeline-card">
+              <span class="timeline-week">Semana 01</span>
+              <h3 class="card-title" style="font-size:1rem;">Aprobación &amp; Base</h3>
+              <ul class="check-list">
+                <li><span class="bullet-dot"></span><span>Aprobación de línea gráfica y prototipo HTML.</span></li>
+                <li><span class="bullet-dot"></span><span>Compra de dominio (<code>santiagodetailing.cl</code>) y hosting por el cliente con nuestra asesoría.</span></li>
+              </ul>
+            </article>
+
+            <article class="timeline-card">
+              <span class="timeline-week">Semana 02</span>
+              <h3 class="card-title" style="font-size:1rem;">WordPress &amp; Piezas IG</h3>
+              <ul class="check-list">
+                <li><span class="bullet-dot"></span><span>Implementación del sitio en WordPress + SSL y SEO local.</span></li>
+                <li><span class="bullet-dot"></span><span>Producción del primer lote de piezas gráficas para Instagram.</span></li>
+              </ul>
+            </article>
+
+            <article class="timeline-card">
+              <span class="timeline-week">Semana 03</span>
+              <h3 class="card-title" style="font-size:1rem;">Automatización &amp; QA</h3>
+              <ul class="check-list">
+                <li><span class="bullet-dot"></span><span>Configuración de publicación programada y respuestas auto DM → WhatsApp.</span></li>
+                <li><span class="bullet-dot"></span><span>Pruebas móviles, formularios y enlaces de conversión.</span></li>
+              </ul>
+            </article>
+
+            <article class="timeline-card is-launch">
+              <span class="timeline-week">Semana 04</span>
+              <h3 class="card-title" style="font-size:1rem;">Lanzamiento Oficial</h3>
+              <ul class="check-list">
+                <li><span class="bullet-dot is-green"></span><span>Salida en vivo del sitio web y nueva grilla en Instagram.</span></li>
+                <li><span class="bullet-dot is-green"></span><span>Activación del ciclo mensual continuo y medición inicial.</span></li>
+              </ul>
+            </article>
+          </div>
+
+          <div class="callout-strip">
+            <span><strong>Hito clave:</strong> Desde la Semana 1 ya trabajamos sobre entregables aprobados, acelerando la salida a producción.</span>
+            <span class="badge is-accent">Go-Live en 30 días</span>
+          </div>
+        </div>
+
+        <footer class="slide-footer">
+          <span><strong>Santiago Detailing</strong> · Cronograma Semanas 1–4</span>
+          <span>Ejecución ordenada por hitos</span>
+          <span>10 / 12</span>
+        </footer>
+      </section>
+
+      <!-- ==================================================================
+           SLIDE 11 — INDICADORES DE ÉXITO (KPIs)
+           ================================================================== -->
+      <section class="slide" data-title="Indicadores de Éxito (KPIs)" aria-label="Diapositiva 11: Indicadores de Éxito">
+        <div class="slide-grid-bg" aria-hidden="true"></div>
+
+        <header class="slide-header">
+          <div class="slide-brand">
+            <img src="../linea-grafica/assets/logo-web.png" alt="Santiago Detailing">
+            <span class="slide-kicker">10 · Medición &amp; Resultados</span>
+          </div>
+          <span class="slide-index-pill">11 / 12</span>
+        </header>
+
+        <div class="slide-body">
+          <div class="slide-title-block">
+            <h2 class="slide-title">Indicadores de Éxito <span class="accent">(KPIs Mensuales)</span></h2>
+            <p class="slide-subtitle">Medimos resultados reales de negocio y eficiencia operativa en cada reporte mensual.</p>
+          </div>
+
+          <div class="grid-2">
+            <article class="card card-accent">
+              <div class="card-title">
+                <span class="icon-box is-success" aria-hidden="true">
+                  <svg viewBox="0 0 24 24"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+                </span>
+                Consultas Calificadas por WhatsApp
+              </div>
+              <p style="font-size:0.88rem;color:var(--sd-text-body);">Seguimiento de clics y conversaciones iniciadas en <strong>+56 9 4268 7175</strong> desde el cotizador web, botones de servicio y respuestas automáticas de Instagram.</p>
+            </article>
+
+            <article class="card">
+              <div class="card-title">
+                <span class="icon-box" aria-hidden="true">
+                  <svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+                </span>
+                Consistencia Visual de Marca
+              </div>
+              <p style="font-size:0.88rem;color:var(--sd-text-body);">100% de los puntos de contacto (sitio web, feed, carruseles y stories) alineados a la línea gráfica Dark-Studio y al escudo oficial de Santiago Detailing.</p>
+            </article>
+
+            <article class="card">
+              <div class="card-title">
+                <span class="icon-box" aria-hidden="true">
+                  <svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+                </span>
+                Ahorro de Horas Operativas
+              </div>
+              <p style="font-size:0.88rem;color:var(--sd-text-body);">Reducción drástica del tiempo que el dueño dedica a diseñar, publicar manualmente y contestar preguntas básicas repetitivas gracias a la automatización.</p>
+            </article>
+
+            <article class="card card-elevated">
+              <div class="card-title">
+                <span class="icon-box is-chrome" aria-hidden="true">
+                  <svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
+                </span>
+                Presencia Profesional en Google e IG
+              </div>
+              <p style="font-size:0.88rem;color:var(--sd-text-body);">Indexación local en Santiago (Sierra Bella 1552), carga rápida en dispositivos móviles y crecimiento sostenido de alcance e interacciones en <code>@santiagodetailingcl</code>.</p>
+            </article>
+          </div>
+        </div>
+
+        <footer class="slide-footer">
+          <span><strong>Santiago Detailing</strong> · KPIs de Éxito</span>
+          <span>Transparencia mensual basada en datos</span>
+          <span>11 / 12</span>
+        </footer>
+      </section>
+
+      <!-- ==================================================================
+           SLIDE 12 — PRÓXIMOS PASOS & CIERRE
+           ================================================================== -->
+      <section class="slide" data-title="Próximos Pasos y Entregables" aria-label="Diapositiva 12: Próximos Pasos y Cierre">
+        <div class="slide-grid-bg" aria-hidden="true"></div>
+
+        <header class="slide-header">
+          <div class="slide-brand">
+            <img src="../linea-grafica/assets/logo-web.png" alt="Santiago Detailing">
+            <span class="slide-kicker">11 · Arranque Inmediato</span>
+          </div>
+          <span class="slide-index-pill">12 / 12</span>
+        </header>
+
+        <div class="slide-body">
+          <div class="slide-title-block">
+            <h2 class="slide-title">Próximos Pasos &amp; <span class="accent">Entregables Listos</span></h2>
+            <p class="slide-subtitle">Tres pasos simples para comenzar esta semana y acceso directo a las muestras ya preparadas para Santiago Detailing.</p>
+          </div>
+
+          <div class="grid-2">
+            <div class="card">
+              <div class="card-title">
+                <span class="icon-box is-success" aria-hidden="true">
+                  <svg viewBox="0 0 24 24"><polyline points="9 11 12 14 22 4"/><path d="M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11"/></svg>
+                </span>
+                3 Pasos Simples para Arrancar Hoy
+              </div>
+
+              <div class="step-row">
+                <span class="step-badge">1</span>
+                <div>
+                  <strong style="color:var(--sd-chrome-highlight);font-size:0.9rem;">Aprobar la Propuesta Integral</strong>
+                  <p style="font-size:0.82rem;color:var(--sd-text-body);">Confirmar inicio del plan mensual de <strong>$200.000 CLP/mes</strong> y validar el prototipo HTML.</p>
+                </div>
+              </div>
+
+              <div class="step-row">
+                <span class="step-badge">2</span>
+                <div>
+                  <strong style="color:var(--sd-chrome-highlight);font-size:0.9rem;">Adquirir Dominio y Hosting a tu Nombre</strong>
+                  <p style="font-size:0.82rem;color:var(--sd-text-body);">Te asesoramos en la compra de <code>santiagodetailing.cl</code> + hosting (por cuenta y propiedad del cliente).</p>
+                </div>
+              </div>
+
+              <div class="step-row">
+                <span class="step-badge">3</span>
+                <div>
+                  <strong style="color:var(--sd-chrome-highlight);font-size:0.9rem;">Activar Semana 1 de Implementación</strong>
+                  <p style="font-size:0.82rem;color:var(--sd-text-body);">Iniciamos WordPress, producción de piezas de Instagram y configuración de automatizaciones.</p>
+                </div>
+              </div>
+            </div>
+
+            <div class="card card-accent" style="justify-content:space-between;">
+              <div class="card-title">
+                <span class="icon-box" aria-hidden="true">
+                  <svg viewBox="0 0 24 24"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
+                </span>
+                Explora los Entregables Adjuntos
+              </div>
+
+              <div style="display:flex;flex-direction:column;gap:10px;">
+                <a class="deliverable-link" href="../linea-grafica/index.html" target="_blank" rel="noopener">
+                  <div>
+                    <div class="deliverable-link-title">1. Línea Gráfica Corporativa</div>
+                    <div class="deliverable-link-desc">Paleta Dark-Studio, tipografía y logo transparente.</div>
+                  </div>
+                  <span class="deliverable-link-cta">Abrir →</span>
+                </a>
+
+                <a class="deliverable-link" href="../propuesta-web/index.html" target="_blank" rel="noopener">
+                  <div>
+                    <div class="deliverable-link-title">2. Prototipo Web Interactivo (Fase 1)</div>
+                    <div class="deliverable-link-desc">Sitio HTML con 4 servicios, cotizador y Antes/Después.</div>
+                  </div>
+                  <span class="deliverable-link-cta">Abrir →</span>
+                </a>
+
+                <a class="deliverable-link" href="../redes-sociales/piezas/index.html" target="_blank" rel="noopener">
+                  <div>
+                    <div class="deliverable-link-title">3. Piezas Gráficas para Instagram</div>
+                    <div class="deliverable-link-desc">Plantillas de promos, wrapping, carrusel y stories.</div>
+                  </div>
+                  <span class="deliverable-link-cta">Abrir →</span>
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <div class="callout-strip">
+            <span><strong>Santiago Detailing</strong> — <em>“Porque los detalles importan.”</em></span>
+            <span class="badge is-whatsapp">WhatsApp +56 9 4268 7175 · Sierra Bella 1552</span>
+          </div>
+        </div>
+
+        <footer class="slide-footer">
+          <span><strong>Santiago Detailing</strong> · Próximos Pasos &amp; Cierre</span>
+          <span>Propuesta válida por 30 días</span>
+          <span>12 / 12</span>
+        </footer>
+      </section>
+
+    </div>
+  </main>
+
+  <!-- Floating Executive Toolbar -->
+  <nav class="deck-toolbar" aria-label="Controles de presentación">
+    <button type="button" id="btn-prev" class="toolbar-btn" title="Diapositiva anterior (←)" aria-label="Anterior">
+      ← Anterior
+    </button>
+
+    <select id="slide-select" class="toolbar-select" aria-label="Seleccionar diapositiva"></select>
+
+    <button type="button" id="btn-next" class="toolbar-btn" title="Siguiente diapositiva (→)" aria-label="Siguiente">
+      Siguiente →
+    </button>
+
+    <span class="toolbar-sep" aria-hidden="true"></span>
+
+    <button type="button" id="btn-grid" class="toolbar-btn" title="Vista general de diapositivas (G)">
+      Índice (G)
+    </button>
+
+    <button type="button" id="btn-fullscreen" class="toolbar-btn" title="Pantalla completa (F)">
+      Pantalla completa
+    </button>
+
+    <button type="button" id="btn-print" class="toolbar-btn is-primary" title="Exportar presentación a PDF (Ctrl+P)">
+      Exportar PDF
+    </button>
+  </nav>
+
+  <!-- Overview Modal -->
+  <div id="overview-modal" class="overview-modal" role="dialog" aria-modal="true" aria-hidden="true" aria-label="Índice de diapositivas">
+    <div class="overview-header">
+      <h2>Índice de Diapositivas — Santiago Detailing (12)</h2>
+      <button type="button" id="btn-close-overview" class="toolbar-btn is-primary">Cerrar (Esc)</button>
+    </div>
+    <div id="overview-grid" class="overview-grid"></div>
+  </div>
+
+  <script src="deck.js"></script>
+</body>
+</html>

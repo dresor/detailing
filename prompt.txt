@@ -1,0 +1,1836 @@
+
+# Propuesta Comercial Ejecutiva — Transformación Digital
+
+**Cliente:** Santiago Detailing (`@santiagodetailingcl`)  
+**Ubicación:** Sierra Bella 1552, Santiago, Chile  
+**WhatsApp / Contacto:** `+56 9 4268 7175` · Horario: `10:00 a 19:00 hrs`  
+**Eslogan:** *"Porque los detalles importan"* — *Especialistas en estética automotriz*  
+**Vigencia de la propuesta:** 30 días corridos desde su emisión
+
+---
+
+## 1. Resumen Ejecutivo
+
+**Santiago Detailing** cuenta con una base sólida y valorada por sus clientes: un logotipo reconocible que genera confianza, una oferta clara de cuatro servicios reales en taller propio (**Detailing Interior, Detailing Exterior, Wrapping y Mantención Automotriz**) y promociones altamente competitivas (como Detailing Interior desde `$99.000` City Car).
+
+Sin embargo, hoy existe una oportunidad directa de crecimiento: unificar su identidad digital, lanzar un **sitio web propio** que capte búsquedas de alta intención en Google y **automatizar la operación de Instagram** para publicar de forma constante y derivar consultas automáticamente a WhatsApp (`+56 9 4268 7175`).
+
+Esta propuesta presenta un **Plan Integral Mensual todo en uno por `$200.000 CLP / mes`** que cubre línea gráfica digital, desarrollo y mantención del sitio web en dos fases (**HTML → WordPress**), piezas gráficas para redes sociales y automatización continua.
+
+---
+
+## 2. Diagnóstico y Enfoque Estratégico
+
+- **Respeto 100% al logotipo actual:** El escudo actual gusta y se mantiene intacto en diseño y colores; solo se optimiza técnicamente en formato PNG transparente para uso web y piezas gráficas.
+- **Línea Gráfica Dark-Studio Automotriz:** Paleta derivada directamente del escudo (`#06203B`–`#526F7F` Azul Escudo, `#DBDADC` Cromo Metálico, `#090D12` Dark Studio y `#2B9BFF` CTA Eléctrico) junto a tipografías modernas (`Chakra Petch`, `Plus Jakarta Sans` y `JetBrains Mono`).
+- **Estrategia Web en 2 Fases (HTML → WordPress):**
+  1. **Fase 1 (Prototipo HTML Corporativo):** Validación visual rápida y sin fricción de diseño, textos, servicios y experiencia móvil antes de ir a producción.
+  2. **Fase 2 (WordPress Profesional):** Implementación administrable, rápida, segura, optimizada para **SEO local en Santiago** y preparada para escalar con portafolio y reservas.
+
+---
+
+## 3. Alcance Detallado del Plan Mensual
+
+| Pilar | Entregables y Servicios Incluidos | Modalidad |
+| :--- | :--- | :--- |
+| **Línea Gráfica Digital** | Manual de marca web, paleta y tipografía oficial, logotipo optimizado en PNG transparente y consistencia visual en todos los canales. | Base + Evolución continua |
+| **Sitio Web (HTML → WordPress)** | Prototipo HTML para aprobación, implementación en WordPress profesional, Hero de conversión, 4 líneas de servicio, cotizador interactivo por tipo de vehículo, comparador Antes/Después, FAQ, SEO local en Santiago y derivación directa a WhatsApp. | Desarrollo + Mantención mensual |
+| **Redes Sociales (Instagram)** | Grilla visual coherente con la web, plantillas reutilizables para promos (*"Desde $99.000 City car"*), wrapping (*"Mismo auto. Nuevo estilo."*), carruseles educativos, stories de agendamiento y redacción de copys. | Ciclo mensual continuo |
+| **Automatización de RRSS** | Planificación mensual, producción en lote, publicación programada automática y respuestas automáticas en DM/Comentarios con derivación directa a WhatsApp `+56 9 4268 7175`. | Configuración + Optimización |
+| **Soporte y Reportes** | Actualizaciones técnicas y respaldos de WordPress, ajustes menores de contenido/promos y reporte mensual de resultados y KPIs. | Soporte continuo |
+
+---
+
+## 4. Inversión y Condiciones Transparentes
+
+### Valor del Servicio Integral
+> **`$200.000 CLP / mes`**
+
+- **Incluye:** Diseño y mantención del sitio web (`HTML → WordPress`), línea gráfica digital, gestión/creación de piezas para redes sociales, sistema de automatización y soporte mensual continuo.
+- **Referencia de retorno (ROI):** Con solo **2 servicios de detailing interior (`$99.000` c/u)** generados al mes desde web o Instagram, la inversión mensual se autofinancia prácticamente por completo.
+
+### Condición Explícita: Hosting y Dominio a Cargo del Cliente
+- **Exclusión transparente:** **El Hosting y el Dominio (ej. `santiagodetailing.cl`) corren por cuenta del cliente** y no están incluidos en la tarifa mensual de `$200.000 CLP`.
+- **Qué sí incluimos sin costo adicional:**
+  - Asesoría completa para elegir y comprar el dominio `.cl` (NIC Chile) y el plan de hosting adecuado.
+  - Configuración técnica integral (DNS, certificado SSL/HTTPS, correos corporativos e instalación de WordPress).
+  - **Propiedad 100% de la empresa:** Tanto el dominio como el servidor quedan registrados exclusivamente a nombre de **Santiago Detailing**.
+
+*(Nota: En caso de requerir pauta pagada en Meta Ads o Google Ads a futuro, el presupuesto publicitario se define aparte y se paga directo a las plataformas).*
+
+---
+
+## 5. Cronograma de Implementación (Semanas 1 a 4)
+
+| Semana | Hitos Principales |
+| :--- | :--- |
+| **Semana 1** | Aprobación de línea gráfica y prototipo HTML + compra de dominio (`santiagodetailing.cl`) y hosting por parte del cliente con nuestra asesoría técnica. |
+| **Semana 2** | Implementación del sitio en WordPress profesional (con SSL y SEO local) + producción del primer lote de piezas gráficas para Instagram. |
+| **Semana 3** | Configuración de automatización de RRSS (publicación programada + respuestas automáticas en DM/Comentarios hacia WhatsApp) + pruebas integrales. |
+| **Semana 4** | Lanzamiento oficial del sitio web y nueva grilla de Instagram + activación del ciclo mensual continuo y medición de resultados. |
+
+---
+
+## 6. Indicadores de Éxito (KPIs)
+
+1. **Consultas calificadas por WhatsApp:** Volumen de clics y conversaciones derivadas a `+56 9 4268 7175` desde web e Instagram.
+2. **Consistencia visual de marca:** 100% de piezas web y RRSS alineadas al escudo oficial y estética Dark-Studio.
+3. **Ahorro de horas operativas:** Menos tiempo dedicado por el dueño a publicar y responder preguntas repetitivas gracias a la automatización.
+4. **Presencia profesional en Google e Instagram:** Indexación local en Santiago (Sierra Bella 1552), velocidad móvil y perfil optimizado para convertir.
+
+---
+
+## 7. Términos Generales y Próximos Pasos
+
+- **Forma de pago:** Mensualidad anticipada de `$200.000 CLP` (transferencia electrónica).
+- **Aprobaciones del cliente:** Revisión ágil de piezas mensuales y suministro oportuno de fotografías/videos reales del taller para nutrir web e Instagram.
+- **Aviso de término:** Flexibilidad con aviso previo de 30 días; la propiedad del dominio, hosting y contenido del sitio pertenece siempre a Santiago Detailing.
+
+### ¿Cómo arrancamos hoy?
+1. **Confirmación:** Apruebas esta propuesta y validas el prototipo HTML adjunto.
+2. **Dominio y Hosting:** Te acompañamos en la compra de `santiagodetailing.cl` y el hosting a nombre de la empresa.
+3. **Inicio Semana 1:** Comenzamos de inmediato con WordPress, piezas gráficas y automatización de redes sociales.
+
+---
+
+### Entregables Adjuntos para Revisar
+- **Presentación Ejecutiva Interactiva (12 diapositivas PDF-ready):** `presentacion-cliente/index.html`
+- **Línea Gráfica Corporativa:** `linea-grafica/index.html`
+- **Prototipo Web Interactivo (Fase 1 HTML):** `propuesta-web/index.html`
+- **Piezas Gráficas para Instagram:** redes-sociales/piezas/index.html ANALIZA ESTE PLAN Y PROPONE MEJORAS Y UN PROMPT MUY DETALLADO Y COMPLETO PARA QUE ANTIGRAVITY GENERE UNA PROPUESTA HTML DE EL SITIO WEB Y APARTE UNA PRESENTACION PARA EL CLIENTE DE LOS PLAZOS DIAS CLAVES, DIAS DE ENTREGA, Y CRONOLOGIA PARA LO QUE QUEDA DE ESTE MES Y EL MES SIGUIENTE... UN PLAN DE MARKETING ORGANICO, CONEXION WHATSAPP, PAGINA WEB Y REDES SOCIALES- EL CLIENTE HIZO EL PRIMER ABONO EL 15 DE DICIEMBRE
+
+Análisis estratégico y mejoras de la propuesta
+Mi recomendación es convertir esta propuesta en un plan de transformación digital de 45 días, con dos grandes entregables: el nuevo sitio web de Santiago Detailing y una presentación ejecutiva que explique qué se hará, cuándo se hará, qué recibirá el cliente y cómo se medirá el resultado.
+
+Hay una ventaja importante: el cliente ya realizó su primer abono el 15 de diciembre de 2026. Por tanto, ya no estamos presentando una idea para vender; estamos organizando un proyecto que está en marcha y que debe transmitir profesionalismo, cumplimiento y confianza.
+
+La fecha de planificación es el sábado 19 de diciembre de 2026. La ejecución organizada comenzaría el lunes 21 de diciembre.
+
+1. Qué mejoraría del plan original
+La propuesta tiene una buena dirección visual y comercial, pero hay algunos puntos que corregiría antes de convertirla en una presentación definitiva.
+
+A. Separar implementación y operación mensual
+Actualmente se están incluyendo demasiadas cosas dentro de los mismos $200.000 mensuales:
+
+Diseño de identidad digital.
+
+Desarrollo completo de un sitio web.
+
+Prototipo HTML y migración a WordPress.
+
+Cotizador interactivo.
+
+SEO local.
+
+Creación de contenido para Instagram.
+
+Programación de publicaciones.
+
+Automatización de mensajes.
+
+Mantenimiento, soporte y reportes.
+
+Es un alcance bastante amplio para una mensualidad de $200.000 CLP.
+
+Mi recomendación es mantener el precio acordado, pero diferenciar documentalmente:
+
+Etapa de implementación: construcción de los activos digitales, sitio web, conexión con WhatsApp, configuración de redes y puesta en marcha.
+
+Etapa de operación mensual: publicaciones, contenidos, ajustes web, optimización, automatización disponible y medición.
+
+También conviene establecer cantidades concretas de publicaciones, revisiones y horas de soporte. De esta forma, el cliente sabe lo que está comprando y tú no quedas comprometido a una cantidad ilimitada de trabajo.
+
+B. Corregir la promesa de retorno de inversión
+Hay un detalle matemático en el documento original:
+
+Dos servicios de $99.000 suman $198.000, no $200.000. Además, eso corresponde a facturación bruta, no a utilidad.
+
+No utilizaría la frase de que dos servicios autofinancian la mensualidad. Es mejor explicar que el objetivo es generar nuevas oportunidades comerciales mediante búsquedas locales, contenido, confianza y contacto directo por WhatsApp.
+
+C. Diferenciar conexión con WhatsApp y automatización avanzada
+La conexión básica mediante un botón de WhatsApp es relativamente sencilla: permite que un visitante inicie una conversación con el taller.
+
+Pero no es lo mismo que implementar WhatsApp Business Platform/API, con chatbots y automatizaciones. Esta última modalidad puede tener cargos por mensajes y costos de proveedores adicionales. 
+
+WhatsApp API Pricing
++1
+
+Para Instagram también hay requisitos técnicos. La mensajería mediante la plataforma de Meta depende de permisos, configuración de la cuenta y condiciones de la API; por ejemplo, los mensajes automatizados deben respetar las reglas de conversación iniciada por el usuario. 
+
+Meta for Developers
++2
+
+Por eso, plantearía tres niveles:
+
+Nivel
+
+Qué incluye
+
+Básico
+
+Botones de WhatsApp, mensajes preparados, respuestas rápidas y enlaces de contacto.
+
+Intermedio
+
+Programación de publicaciones, organización de consultas y automatizaciones disponibles mediante herramientas compatibles.
+
+Avanzado
+
+Flujos automáticos de Instagram y WhatsApp API, sujeto a permisos, proveedor y posibles costos adicionales.
+
+El nivel avanzado debe quedar sujeto a validación técnica, no como una promesa incondicional.
+
+D. El sitio web debe estar diseñado para conseguir reservas
+No debe ser solamente una página bonita. Debe responder rápidamente:
+
+¿Qué servicios ofrece Santiago Detailing?
+
+¿Cuánto cuestan o desde cuánto comienzan?
+
+¿Qué resultados puedo esperar?
+
+¿Dónde está ubicado el taller?
+
+¿Cómo puedo cotizar?
+
+¿Cómo puedo agendar?
+
+La página debe tener botones de WhatsApp visibles, especialmente en las secciones de servicios, promociones y cotización.
+
+E. Agregar Google como canal de adquisición orgánica
+La estrategia no debería limitarse a Instagram.
+
+Incluiría:
+
+Optimización del perfil de Google Business Profile.
+
+SEO local para Santiago.
+
+Optimización de la ubicación Sierra Bella 1552.
+
+Fotografías reales del taller.
+
+Reseñas de clientes.
+
+Publicaciones de novedades y resultados.
+
+Seguimiento de clics a WhatsApp desde Google y desde la web.
+
+El objetivo es construir tres canales conectados:
+
+Página web
+
+Atraer y convertir
+
+Instagram
+
+Mostrar y generar confianza
+
+Google
+
+Capturar búsquedas locales
+
+WhatsApp Business
+
+Consultas · Cotizaciones · Agendamientos
+
+2. Cronograma propuesto: 21 de diciembre de 2026 al 31 de enero de 2027
+No intentaría comprimir todo en diciembre. Entre Navidad, Año Nuevo y las aprobaciones del cliente, lo correcto es trabajar con entregas parciales, fechas de revisión y una fecha de lanzamiento definida.
+
+Inicio del proyecto
+
+Abono recibido
+15 dic 2026
+Fecha de recepción del primer abono. No se presume aquí que corresponda al pago completo ni se inventa su monto.
+
+Ejecución organizada
+21 dic 2026
+
+Entrega objetivo de sitio web
+15 ene 2027
+
+Cierre de primera etapa
+29 ene 2027
+
+Diciembre: planificación, identidad y prototipo
+Fecha
+
+Actividad
+
+Entregable
+
+21 dic (lun.)
+
+Reunión de inicio, revisión de accesos y recopilación de información.
+
+Checklist de inicio.
+
+22 dic (mar.)
+
+Auditoría de Instagram, servicios, competencia visual y presencia digital.
+
+Diagnóstico y estructura estratégica.
+
+23 dic (mié.)
+
+Definir navegación, contenidos, textos principales y recorrido hacia WhatsApp.
+
+Mapa del sitio y estructura aprobable.
+
+24–27 dic
+
+Período festivo y trabajo no crítico.
+
+Sin entregas críticas programadas.
+
+28 dic (lun.)
+
+Aplicar línea gráfica Dark-Studio al diseño web.
+
+Primera dirección visual.
+
+29 dic (mar.)
+
+Construcción y presentación del prototipo HTML.
+
+Entrega 1: prototipo web V1.
+
+30 dic (mié.)
+
+Revisión conjunta y comentarios del cliente.
+
+Lista consolidada de modificaciones.
+
+31 dic–3 ene
+
+Período festivo y preparación de la siguiente etapa.
+
+Sin entregas críticas programadas.
+
+Enero: WordPress, WhatsApp, redes sociales y lanzamiento
+Fecha
+
+Actividad
+
+Entregable
+
+4–5 ene
+
+Aplicación de ajustes y aprobación del diseño.
+
+Entrega 2: prototipo HTML aprobado.
+
+6–8 ene
+
+Implementación de WordPress y estructura responsive.
+
+Versión web de pruebas.
+
+11–13 ene
+
+Carga de contenidos, servicios, SEO local y botones de WhatsApp.
+
+Entrega 3: sitio en entorno de pruebas.
+
+14 ene
+
+Pruebas, revisión final y aprobación.
+
+Checklist de lanzamiento firmado o aprobado.
+
+15 ene
+
+Publicación oficial del sitio web.
+
+Entrega 4: sitio web online.
+
+18–20 ene
+
+Configuración de contenidos, respuestas rápidas y automatizaciones técnicamente habilitadas.
+
+Sistema de contacto y automatización piloto.
+
+21–22 ene
+
+Programación de publicaciones y revisión de recorridos comerciales.
+
+Primer calendario activo.
+
+25–28 ene
+
+Optimización, revisión de resultados y ajustes.
+
+Informe de rendimiento preliminar.
+
+29 ene
+
+Presentación de resultados y planificación de febrero.
+
+Entrega 5: reporte y plan del siguiente mes.
+
+Las fechas de aprobación y lanzamiento dependen de que el cliente entregue fotografías, precios, accesos, información y comentarios dentro de los plazos. El dominio y hosting también deben estar operativos para publicar.
+
+Recomendación comercial importante: documenta el ciclo de cobro. Una alternativa ordenada es contabilizar el período inicial del 15 de diciembre al 14 de enero y los siguientes ciclos del día 15 al 14. Deja por escrito el monto abonado, el saldo pendiente, la fecha del próximo pago y cómo se factura la fase de implementación. No supongas que el abono cubre automáticamente todo el primer mes si eso no se acordó.
+
+3. Estrategia de marketing orgánico que implementaría
+Para Santiago Detailing no utilizaría Instagram como un catálogo de promociones. Lo convertiría en una vitrina de resultados y confianza.
+
+Neat Touch Auto Spa – Mobile Interior Car Detailing in Chicago
+
+1. Transformaciones reales
+
+Antes y después de interiores, tapices, pintura, limpieza y restauración. Es el contenido más visual para demostrar resultados.
+
+blog | Shinemaster Elite
+
+2. Procesos y experiencia
+
+Videos del trabajo en taller, herramientas, técnicas, preparación y terminaciones.
+
+Monarch Luxe Detailing | Premium Automotive Care
+
+3. Servicios y promociones
+
+Detailing Interior desde $99.000 City Car, wrapping, detailing exterior y mantención automotriz.
+
+Mobile Car Detailing Sunshine Coast | The Aussie Finish
+
+4. Educación y confianza
+
+Consejos de cuidado, errores frecuentes, preguntas de clientes, testimonios reales y recomendaciones.
+
+Frecuencia mensual propuesta
+Esta sería una base de producción que debes dejar expresamente definida en el contrato:
+
+Formato
+
+Cantidad mensual
+
+Reels editados con material del cliente
+
+4
+
+Publicaciones/carruseles
+
+4
+
+Stories
+
+12
+
+Calendario editorial
+
+1
+
+Programación de publicaciones
+
+Incluida
+
+Revisión de resultados
+
+1 mensual
+
+No incluye grabaciones presenciales ilimitadas, atención humana permanente de mensajes ni campañas publicitarias.
+
+Flujo de captación por WhatsApp
+La idea es que cada publicación y cada sección importante de la web tenga una llamada a la acción.
+
+Ejemplo de mensaje preconfigurado:
+
+Hola, vengo desde Instagram de Santiago Detailing y quisiera cotizar un servicio para mi vehículo.
+
+Después, organizar las conversaciones usando etiquetas:
+
+Consulta nueva.
+
+Cotización pendiente.
+
+Cotización enviada.
+
+Cliente interesado.
+
+Servicio agendado.
+
+Servicio realizado.
+
+Solicitud de reseña.
+
+Esto ayuda a que el contacto no se pierda y permite medir cuántos potenciales clientes terminan agendando.
+
+4. PROMPT MAESTRO PARA ANTIGRAVITY
+Este es el prompt que utilizaría para que Antigravity trabaje directamente en tu proyecto. La instrucción es generar dos entregables HTML independientes: el prototipo profesional del sitio web y la presentación ejecutiva para el cliente.
+
+El diseño debe ser de nivel agencia digital, no una plantilla genérica.
+
+PROYECTO: SANTIAGO DETAILING — ECOSISTEMA DIGITAL INTEGRAL 2026–2027
+1. TU ROL Y OBJETIVO
+Actúa como un equipo multidisciplinario de una agencia digital premium integrado por:
+
+Director creativo especializado en branding automotriz.
+
+Diseñador UX/UI senior.
+
+Desarrollador frontend senior.
+
+Especialista en WordPress.
+
+Especialista en SEO local.
+
+Director de marketing digital orgánico.
+
+Especialista en automatización de Instagram y WhatsApp.
+
+Director de cuentas encargado de presentar propuestas comerciales ejecutivas.
+
+Tu misión es desarrollar dos entregables HTML independientes, completos, modernos y de calidad profesional para el cliente SANTIAGO DETAILING.
+
+No quiero documentos básicos ni simples plantillas.
+
+Quiero resultados que parezcan desarrollados por una agencia profesional especializada en marcas automotrices premium.
+
+Debes trabajar sobre el proyecto y los archivos existentes en mi computadora.
+
+Antes de modificar cualquier archivo:
+
+Inspecciona la estructura completa del proyecto.
+
+Identifica los archivos HTML, CSS, JavaScript, imágenes, logotipos y recursos existentes.
+
+Revisa las carpetas:
+
+presentacion-cliente/
+
+linea-grafica/
+
+propuesta-web/
+
+redes-sociales/piezas/
+
+Reutiliza los recursos visuales existentes cuando correspondan.
+
+Respeta el logotipo original.
+
+No elimines archivos originales.
+
+Si vas a reemplazar un archivo, genera previamente una copia de seguridad.
+
+No inventes información comercial, precios, testimonios ni fotografías de clientes.
+
+No te detengas a preguntarme información que puedas dejar identificada como pendiente de validación. Continúa utilizando placeholders claramente identificados cuando corresponda.
+
+2. INFORMACIÓN OFICIAL DEL CLIENTE
+Nombre comercial: Santiago Detailing.
+
+Instagram: @santiagodetailingcl
+
+Dirección: Sierra Bella 1552, Santiago, Chile.
+
+WhatsApp: +56 9 4268 7175.
+
+Horario informado: 10:00 a 19:00 horas. No inventar los días de atención.
+
+Eslogan: "Porque los detalles importan".
+
+Especialidad: Especialistas en estética automotriz.
+
+Servicios reales:
+
+Detailing Interior.
+
+Detailing Exterior.
+
+Wrapping.
+
+Mantención Automotriz.
+
+Promoción conocida:
+Detailing Interior desde $99.000 CLP para City Car.
+
+Utilizar esta promoción como elemento comercial destacado, pero indicar que su vigencia y condiciones deben ser confirmadas por el cliente antes de publicarse.
+
+Propuesta económica acordada:
+$200.000 CLP mensuales.
+
+Condiciones:
+
+Hosting a cargo del cliente.
+
+Dominio a cargo del cliente.
+
+Dominio sugerido: santiagodetailing.cl. Su disponibilidad y compra deben verificarse.
+
+Presupuesto de Meta Ads y Google Ads excluido.
+
+Licencias, proveedores y suscripciones de automatización de pago excluidos, salvo acuerdo expreso.
+
+Propiedad del dominio y hosting a nombre de Santiago Detailing.
+
+IMPORTANTE:
+
+El cliente ya realizó su primer abono el 15 de diciembre de 2026.
+
+Debes reflejar correctamente este hito en la presentación.
+
+No inventes el monto del abono ni lo presentes como pago total, porque ese dato debe confirmarse con el comprobante.
+
+Fecha actual de planificación: 19 de diciembre de 2026.
+
+El cronograma debe contemplar lo que queda de diciembre de 2026 y todo enero de 2027.
+
+El primer día de ejecución organizada propuesto es el lunes 21 de diciembre de 2026.
+
+3. IDENTIDAD VISUAL OBLIGATORIA
+La marca tiene un escudo/logotipo existente que el cliente reconoce y aprecia.
+
+REGLA ABSOLUTA: NO REDISEÑAR EL LOGOTIPO.
+
+No modificar su estructura, símbolo, proporciones ni colores originales.
+
+Se permite:
+
+Optimizar resolución.
+
+Preparar versión PNG transparente si existe el recurso original.
+
+Mejorar visualización técnica.
+
+Crear variantes de aplicación sin cambiar el escudo.
+
+Concepto visual
+DARK-STUDIO AUTOMOTRIZ.
+
+La identidad visual debe transmitir:
+
+Exclusividad.
+
+Precisión.
+
+Tecnología.
+
+Limpieza.
+
+Profesionalismo.
+
+Confianza.
+
+Calidad premium.
+
+Especialización automotriz.
+
+Paleta oficial
+Azul escudo: #06203B
+
+Azul secundario: #526F7F
+
+Cromo metálico: #DBDADC
+
+Negro Dark Studio: #090D12
+
+Azul eléctrico CTA: #2B9BFF
+
+Utilizar estos colores de forma consistente.
+
+Tipografías
+Chakra Petch: títulos y encabezados automotrices.
+
+Plus Jakarta Sans: texto general e interfaces.
+
+JetBrains Mono: datos, etiquetas técnicas y elementos pequeños.
+
+Utilizar fuentes alternativas locales si las tipografías no se encuentran disponibles.
+
+Estilo visual
+Inspiración estética:
+
+Estudios profesionales de detailing.
+
+Fotografía automotriz cinematográfica.
+
+Talleres premium.
+
+Superficies negras.
+
+Reflejos metálicos.
+
+Iluminación azul controlada.
+
+Tarjetas minimalistas.
+
+Líneas divisorias finas.
+
+Microinteracciones elegantes.
+
+Grandes fotografías de automóviles.
+
+Evitar:
+
+Diseños genéricos de WordPress.
+
+Colores innecesarios.
+
+Exceso de degradados.
+
+Efectos visuales exagerados.
+
+Iconografía infantil.
+
+Diseños saturados.
+
+Aspecto de plantilla gratuita.
+
+El sitio debe parecer una marca consolidada y premium.
+
+4. ENTREGABLE NÚMERO UNO: PROTOTIPO HTML DEL SITIO WEB
+Ruta obligatoria:
+
+propuesta-web/index.html
+
+Objetivo:
+
+Crear un prototipo web interactivo, completamente navegable y responsive para Santiago Detailing.
+
+No quiero una landing page básica.
+
+Quiero una experiencia comercial diseñada para convertir visitantes en consultas y reservas por WhatsApp.
+
+Debe funcionar como demostración real del sitio que posteriormente se implementará en WordPress.
+
+ESTRUCTURA DEL SITIO
+SECCIÓN 1. HERO PRINCIPAL
+Crear una portada cinematográfica premium.
+
+Elementos:
+
+Logotipo original.
+
+Nombre Santiago Detailing.
+
+Eslogan "Porque los detalles importan".
+
+Frase comercial destacada:
+
+"Tu vehículo merece un acabado extraordinario."
+
+Texto secundario:
+
+"Especialistas en estética automotriz. Transformamos, protegemos y cuidamos cada detalle de tu vehículo."
+
+Incluir dos CTA:
+
+COTIZAR POR WHATSAPP.
+
+EXPLORAR SERVICIOS.
+
+Incorporar una fotografía automotriz de gran calidad, idealmente real y perteneciente a los recursos del proyecto.
+
+Si no existe una fotografía disponible, dejar un recurso visual provisional claramente identificado. No inventar fotografías de trabajos realizados por Santiago Detailing.
+
+El diseño debe tener excelente contraste y adaptación móvil.
+
+SECCIÓN 2. PRESENTACIÓN DE LA MARCA
+Mostrar:
+
+Especialización.
+
+Trabajo en taller.
+
+Atención al detalle.
+
+Servicios profesionales.
+
+Utilizar textos comerciales breves y elegantes.
+
+No inventar años de experiencia, certificaciones, número de vehículos atendidos ni reconocimientos.
+
+SECCIÓN 3. SERVICIOS
+Diseñar cuatro tarjetas visuales premium.
+
+SERVICIO 1: DETAILING INTERIOR.
+
+Descripción propuesta:
+
+"Limpieza profunda y cuidado detallado de los espacios interiores de tu vehículo."
+
+CTA: COTIZAR DETAILING INTERIOR.
+
+Destacar la promoción:
+
+"DESDE $99.000 CLP — CITY CAR".
+
+Indicar que las condiciones deben validarse.
+
+SERVICIO 2: DETAILING EXTERIOR.
+
+Descripción:
+
+"Cuidado de la superficie exterior, limpieza y terminaciones para devolverle protagonismo a tu vehículo."
+
+CTA: COTIZAR DETAILING EXTERIOR.
+
+SERVICIO 3: WRAPPING.
+
+Descripción:
+
+"Personaliza la apariencia de tu vehículo mediante soluciones de transformación estética."
+
+Frase promocional:
+
+"Mismo auto. Nuevo estilo."
+
+CTA: COTIZAR WRAPPING.
+
+SERVICIO 4: MANTENCIÓN AUTOMOTRIZ.
+
+Descripción:
+
+"Servicios de mantención orientados al cuidado y funcionamiento de tu vehículo."
+
+No especificar intervenciones técnicas que el cliente no haya confirmado.
+
+CTA: CONSULTAR SERVICIO.
+
+Cada tarjeta debe llevar a una sección de información o a WhatsApp con el servicio seleccionado.
+
+SECCIÓN 4. COTIZADOR INTERACTIVO
+Construir un cotizador visual funcional.
+
+Campos:
+
+Tipo de vehículo:
+
+City Car.
+
+Hatchback.
+
+Sedán.
+
+SUV.
+
+Pickup.
+
+Otro.
+
+Servicio:
+
+Detailing Interior.
+
+Detailing Exterior.
+
+Wrapping.
+
+Mantención Automotriz.
+
+Marca y modelo del vehículo.
+
+Año del vehículo.
+
+Comentarios adicionales.
+
+El cotizador debe generar un mensaje estructurado y abrir WhatsApp.
+
+Número:
+
+56942687175
+
+Usar un enlace de WhatsApp con el mensaje debidamente codificado.
+
+Ejemplo:
+
+"Hola, vengo desde la página web de Santiago Detailing. Quiero cotizar un servicio. Mi vehículo es [tipo], [marca/modelo], año [año]. Servicio de interés: [servicio]."
+
+No inventar valores de servicios.
+
+La única referencia de precio que puede mostrarse es la promoción conocida de $99.000 para City Car en Detailing Interior, sujeta a confirmación comercial.
+
+En el resto de los casos indicar "Solicitar cotización personalizada".
+
+SECCIÓN 5. ANTES Y DESPUÉS
+Construir un comparador interactivo con control deslizante horizontal.
+
+Debe mostrar visualmente el contraste entre una fotografía de antes y otra de después.
+
+Requisitos:
+
+Movimiento fluido.
+
+Control arrastrable.
+
+Adaptación móvil.
+
+Etiquetas ANTES / DESPUÉS.
+
+Diseño cinematográfico.
+
+Utilizar fotografías reales si existen en los archivos.
+
+Si no existen, mostrar espacios provisionales de fotografía y especificar que se deben incorporar casos reales autorizados por el cliente.
+
+Nunca presentar imágenes generadas como si fueran trabajos reales de la empresa.
+
+SECCIÓN 6. PROCESO DE SERVICIO
+Crear cuatro pasos:
+
+Cuéntanos qué necesita tu vehículo.
+
+Recibe una cotización.
+
+Agenda tu atención.
+
+Disfruta el resultado.
+
+Representar el proceso mediante una línea gráfica moderna.
+
+SECCIÓN 7. GALERÍA
+Crear una galería premium de trabajos.
+
+Utilizar recursos existentes.
+
+Diseñar filtros visuales por:
+
+Interior.
+
+Exterior.
+
+Wrapping.
+
+Otros trabajos.
+
+Si faltan fotografías reales, usar placeholders claramente señalizados.
+
+SECCIÓN 8. TESTIMONIOS
+Diseñar una estructura elegante para reseñas.
+
+No inventar testimonios, nombres, puntuaciones ni comentarios.
+
+Si no existen reseñas, mostrar una invitación a consultar las opiniones verificadas del negocio o dejar el módulo preparado para incorporar testimonios autorizados.
+
+SECCIÓN 9. PREGUNTAS FRECUENTES
+Incluir preguntas comerciales:
+
+¿Dónde se encuentra Santiago Detailing?
+
+¿Cómo puedo cotizar?
+
+¿Qué vehículos atienden?
+
+¿Cómo puedo agendar?
+
+¿Cuánto demora cada servicio?
+
+¿Cómo debo preparar mi vehículo?
+
+¿Qué incluye cada servicio?
+
+Las respuestas que requieran datos no proporcionados deben quedar señaladas como pendientes de validación, sin inventar condiciones.
+
+SECCIÓN 10. UBICACIÓN Y CONTACTO
+Mostrar:
+
+Sierra Bella 1552, Santiago, Chile.
+
+WhatsApp: +56 9 4268 7175.
+
+Instagram: @santiagodetailingcl.
+
+Horario informado: 10:00 a 19:00 hrs.
+
+Incluir:
+
+Botón WhatsApp.
+
+Enlace a Instagram.
+
+Mapa o enlace para abrir Google Maps.
+
+Información de contacto.
+
+CTA para agendar.
+
+SECCIÓN 11. FOOTER
+Incluir:
+
+Logotipo.
+
+Eslogan.
+
+Servicios.
+
+Dirección.
+
+WhatsApp.
+
+Instagram.
+
+Enlaces de navegación.
+
+Año 2027.
+
+Espacio para política de privacidad.
+
+ELEMENTOS INTERACTIVOS OBLIGATORIOS
+Navegación funcional.
+
+Menú móvil.
+
+Botones de WhatsApp.
+
+Cotizador.
+
+Comparador antes/después.
+
+Acordeón de preguntas frecuentes.
+
+Galería.
+
+Transiciones suaves.
+
+Animaciones discretas.
+
+Botón flotante de WhatsApp.
+
+Formularios con validación básica.
+
+Todos los botones deben hacer algo real.
+
+No crear controles decorativos sin funcionalidad.
+
+REQUISITOS TÉCNICOS
+HTML5 semántico.
+
+CSS organizado.
+
+JavaScript funcional.
+
+Responsive mobile-first.
+
+Código limpio.
+
+Buena velocidad.
+
+Accesibilidad básica.
+
+SEO técnico inicial.
+
+Metadatos.
+
+Open Graph.
+
+Jerarquía correcta de encabezados.
+
+Imágenes optimizadas.
+
+Estados hover y focus.
+
+Sin errores de consola.
+
+La página debe poder convertirse posteriormente a WordPress.
+
+No dependas de un backend inexistente.
+
+No simules un sistema de reservas real. Las solicitudes se derivarán a WhatsApp.
+
+Incluir medición preparada para futuros eventos de clic en WhatsApp, Google Analytics 4 y Google Search Console, pero no inventar IDs de medición.
+
+5. ESTRATEGIA DE MARKETING ORGÁNICO
+Esta estrategia debe aparecer desarrollada en la presentación del cliente.
+
+Crear un plan realista para el primer mes y establecer la continuidad mensual.
+
+OBJETIVO GENERAL
+Posicionar a Santiago Detailing como una alternativa profesional de estética automotriz en Santiago, aumentando su visibilidad digital, confianza y consultas comerciales.
+
+PILARES DE CONTENIDO
+PILAR 1: TRANSFORMACIONES.
+
+Antes y después.
+
+Resultados de detailing.
+
+Cambios de apariencia.
+
+Recuperación estética.
+
+PILAR 2: EDUCACIÓN.
+
+Consejos de limpieza.
+
+Cuidado interior.
+
+Errores frecuentes.
+
+Mitos sobre detailing.
+
+Recomendaciones.
+
+PILAR 3: SERVICIOS.
+
+Detailing Interior.
+
+Detailing Exterior.
+
+Wrapping.
+
+Mantención Automotriz.
+
+PILAR 4: CONFIANZA.
+
+Taller.
+
+Procesos.
+
+Equipamiento.
+
+Equipo humano.
+
+Opiniones reales.
+
+PILAR 5: CONVERSIÓN.
+
+Promociones.
+
+Llamadas a la acción.
+
+Cotizaciones.
+
+Agendamiento por WhatsApp.
+
+FRECUENCIA MENSUAL PROPUESTA
+4 Reels mensuales.
+
+4 publicaciones o carruseles.
+
+12 Stories.
+
+1 calendario editorial mensual.
+
+Programación de contenidos.
+
+Redacción de copys.
+
+Revisión de rendimiento.
+
+Los Reels se producirán usando preferentemente videos reales entregados por el cliente.
+
+Incluir una nota: producción presencial, publicidad pagada y cantidades adicionales requieren acuerdo independiente.
+
+CALENDARIO EDITORIAL DE ENERO
+Diseñar un calendario visual por semanas.
+
+SEMANA 1 — PRESENTACIÓN Y POSICIONAMIENTO.
+
+Presentación de la marca.
+
+Servicios principales.
+
+Promoción de detailing interior.
+
+Historia invitando a cotizar.
+
+SEMANA 2 — TRANSFORMACIONES.
+
+Antes y después.
+
+Reel mostrando un proceso.
+
+Carrusel educativo.
+
+CTA hacia WhatsApp.
+
+SEMANA 3 — WRAPPING Y PERSONALIZACIÓN.
+
+Reel de wrapping.
+
+Carrusel explicativo.
+
+Preguntas frecuentes.
+
+CTA de cotización.
+
+SEMANA 4 — CONFIANZA Y CONVERSIÓN.
+
+Trabajo destacado.
+
+Consejos de cuidado.
+
+Publicación de servicio.
+
+Invitación a agendar.
+
+No asignar trabajos reales, testimonios ni promociones nuevas sin aprobación del cliente.
+
+GOOGLE BUSINESS PROFILE
+Incluir una estrategia complementaria:
+
+Optimización de información comercial.
+
+Categorías correspondientes.
+
+Servicios.
+
+Fotografías.
+
+Horarios confirmados.
+
+Publicaciones.
+
+Solicitud ética de reseñas.
+
+Optimización local en Santiago.
+
+SEO LOCAL
+Incluir estructura y objetivos alrededor de búsquedas como:
+
+Detailing Santiago.
+
+Detailing interior Santiago.
+
+Detailing exterior Santiago.
+
+Wrapping Santiago.
+
+Estética automotriz Santiago.
+
+Mantención automotriz Santiago.
+
+No prometer posicionamiento número uno ni resultados garantizados.
+
+6. CONEXIÓN Y CONVERSIÓN POR WHATSAPP
+Diseñar un sistema que conecte sitio web, Instagram y Google con WhatsApp Business.
+
+Número:
+
++56 9 4268 7175.
+
+NIVEL 1: CONEXIÓN BÁSICA
+Botones visibles.
+
+Enlaces directos.
+
+Mensajes predefinidos por servicio.
+
+CTA en cada servicio.
+
+Mensajes para cotización.
+
+NIVEL 2: ORGANIZACIÓN
+Preparar respuestas rápidas para:
+
+Saludo inicial.
+
+Solicitud de cotización.
+
+Horarios.
+
+Ubicación.
+
+Servicios.
+
+Promoción.
+
+Agendamiento.
+
+Proponer etiquetas para ordenar las oportunidades comerciales.
+
+NIVEL 3: AUTOMATIZACIÓN
+Evaluar técnicamente las posibilidades de automatización de Instagram y WhatsApp.
+
+IMPORTANTE:
+
+Antes de prometer una automatización, verificar:
+
+Tipo de cuenta de Instagram.
+
+Accesos administrativos.
+
+Vinculación con Meta Business.
+
+Permisos disponibles.
+
+Requisitos de las APIs.
+
+Necesidad de proveedor externo.
+
+Costos de herramientas y mensajes.
+
+Diferenciar claramente:
+
+Funciones nativas y gratuitas.
+
+Automatizaciones sujetas a permisos.
+
+Servicios externos con costo adicional.
+
+No prometer respuestas automáticas ilimitadas ni envíos que infrinjan las políticas de Meta.
+
+7. ENTREGABLE NÚMERO DOS: PRESENTACIÓN EJECUTIVA PARA EL CLIENTE
+Ruta obligatoria:
+
+presentacion-cliente/index.html
+
+IMPORTANTE:
+
+Esta presentación es un entregable independiente del sitio web.
+
+No debe parecer un documento interno de trabajo.
+
+Debe ser una presentación comercial elegante, persuasiva, profesional y fácil de comprender.
+
+Su audiencia es el dueño de Santiago Detailing.
+
+Debe comunicar claramente:
+
+Qué vamos a hacer.
+
+Por qué lo vamos a hacer.
+
+Qué beneficios tendrá.
+
+Qué se entregará.
+
+Cuándo se entregará.
+
+Qué debe proporcionar el cliente.
+
+Cómo se conectan web, Instagram, Google y WhatsApp.
+
+Cuánto cuesta y qué está excluido.
+
+FORMATO
+Presentación de 14 diapositivas aproximadamente.
+
+Relación 16:9.
+
+Diseño premium DARK-STUDIO.
+
+Navegación mediante:
+
+Flechas del teclado.
+
+Botones anterior y siguiente.
+
+Indicador de diapositiva.
+
+Número de diapositiva.
+
+Transiciones discretas.
+
+Barra de progreso.
+
+Agregar CSS específico para impresión en PDF.
+
+Cada diapositiva debe ocupar una página horizontal al imprimir.
+
+La presentación debe verse correctamente tanto en pantalla completa como en una exportación PDF mediante el navegador.
+
+ESTRUCTURA DE LAS DIAPOSITIVAS
+DIAPOSITIVA 1 — PORTADA
+SANTIAGO DETAILING.
+
+"Transformación digital. Una marca, una experiencia, más oportunidades."
+
+Subtítulo:
+
+Propuesta de desarrollo web, marketing orgánico y automatización comercial.
+
+Fecha: diciembre 2026 — enero 2027.
+
+Utilizar fotografía automotriz premium y logotipo original.
+
+DIAPOSITIVA 2 — PUNTO DE PARTIDA
+Mostrar diagnóstico:
+
+Santiago Detailing ya cuenta con:
+
+Identidad reconocible.
+
+Cuatro servicios principales.
+
+Taller físico.
+
+Instagram.
+
+Promociones comerciales.
+
+Contacto directo por WhatsApp.
+
+Oportunidad:
+
+Unificar estos activos para crear un recorrido comercial digital.
+
+DIAPOSITIVA 3 — OBJETIVO GENERAL
+Presentar el objetivo de la transformación:
+
+Convertir la presencia digital en un sistema comercial que atraiga, informe, genere confianza y facilite las cotizaciones.
+
+Mostrar tres resultados:
+
+Presencia profesional.
+
+Mayor visibilidad orgánica.
+
+Más oportunidades de contacto.
+
+DIAPOSITIVA 4 — ECOSISTEMA DIGITAL
+Diseñar un diagrama visual que conecte:
+
+Instagram → Sitio web → Google → WhatsApp.
+
+Explicar el papel de cada canal.
+
+DIAPOSITIVA 5 — NUEVA PÁGINA WEB
+Mostrar una representación del diseño de la página propuesta.
+
+Enumerar:
+
+Portada.
+
+Servicios.
+
+Cotizador.
+
+Antes/después.
+
+Galería.
+
+FAQ.
+
+Ubicación.
+
+WhatsApp.
+
+Incluir una imagen o captura del prototipo desarrollado cuando esté disponible.
+
+No utilizar capturas inventadas.
+
+DIAPOSITIVA 6 — CONVERSIÓN POR WHATSAPP
+Explicar el recorrido:
+
+Visitante → Consulta → Cotización → Seguimiento → Agendamiento.
+
+Mostrar las ventajas de los mensajes preparados, respuestas rápidas y automatizaciones validadas.
+
+DIAPOSITIVA 7 — INSTAGRAM Y CONTENIDO ORGÁNICO
+Mostrar los cinco pilares de contenido.
+
+Incluir la frecuencia mensual propuesta:
+4 Reels, 4 publicaciones/carruseles y 12 Stories.
+
+Representar visualmente una grilla de Instagram con el diseño de marca.
+
+DIAPOSITIVA 8 — GOOGLE Y SEO LOCAL
+Mostrar cómo la presencia web y el perfil de Google pueden ayudar a captar búsquedas en Santiago.
+
+Incluir:
+
+Google Business Profile.
+
+Posicionamiento local.
+
+Información comercial consistente.
+
+Fotografías.
+
+Reseñas reales.
+
+Medición de resultados.
+
+DIAPOSITIVA 9 — DICIEMBRE 2026: PLAN DE EJECUCIÓN
+Título:
+
+"Lo que queda de diciembre: definir, diseñar y presentar."
+
+Incluir estas fechas:
+
+15 DIC:
+Primer abono recibido.
+
+21 DIC:
+Inicio organizado y recopilación de materiales.
+
+22 DIC:
+Auditoría y diagnóstico.
+
+23 DIC:
+Estructura del sitio y estrategia comercial.
+
+28 DIC:
+Dirección visual.
+
+29 DIC:
+Entrega del prototipo web V1.
+
+30 DIC:
+Revisión del cliente.
+
+No programar hitos críticos el 25 de diciembre.
+
+DIAPOSITIVA 10 — ENERO 2027: DESARROLLO WEB
+Incluir:
+
+4–5 ENE:
+Ajustes y aprobación del prototipo.
+
+6–8 ENE:
+Implementación WordPress.
+
+11–13 ENE:
+Contenidos, SEO y WhatsApp.
+
+12 ENE:
+Entrega del sitio en entorno de pruebas.
+
+14 ENE:
+Revisión y aprobación final.
+
+15 ENE:
+Lanzamiento oficial objetivo.
+
+Representar el progreso de forma visual.
+
+DIAPOSITIVA 11 — ENERO: MARKETING Y AUTOMATIZACIÓN
+Incluir:
+
+18–20 ENE:
+Configuración de respuestas rápidas y automatizaciones habilitadas.
+
+21–22 ENE:
+Programación de contenidos y validación de los recorridos.
+
+25–28 ENE:
+Optimización y seguimiento.
+
+29 ENE:
+Informe de rendimiento y calendario de febrero.
+
+Aclarar que las automatizaciones avanzadas dependen de permisos y proveedores.
+
+DIAPOSITIVA 12 — INDICADORES DE ÉXITO
+Mostrar KPIs:
+
+Clics hacia WhatsApp.
+
+Consultas calificadas.
+
+Cotizaciones solicitadas.
+
+Servicios agendados.
+
+Rendimiento de Instagram.
+
+Visibilidad orgánica en Google.
+
+Tráfico del sitio.
+
+No inventar porcentajes de crecimiento, cantidad de clientes ni resultados previstos.
+
+Establecer que enero será el punto de partida para levantar la línea base y definir objetivos posteriores.
+
+DIAPOSITIVA 13 — ALCANCE Y RESPONSABILIDADES
+Mostrar qué incluye:
+
+Línea gráfica digital.
+
+Prototipo HTML.
+
+Implementación WordPress.
+
+Cuatro secciones de servicios.
+
+Cotizador.
+
+Integración básica con WhatsApp.
+
+SEO local inicial.
+
+Diseño y programación de contenido.
+
+Soporte y mantenimiento acordados.
+
+Reporte mensual.
+
+Mostrar qué corresponde al cliente:
+
+Dominio.
+
+Hosting.
+
+Fotografías y videos reales.
+
+Información y precios actualizados.
+
+Accesos administrativos.
+
+Aprobaciones oportunas.
+
+Mostrar exclusiones:
+
+Hosting y dominio.
+
+Publicidad pagada.
+
+Producción presencial ilimitada.
+
+Herramientas externas pagadas.
+
+Costos de API de WhatsApp.
+
+Integraciones avanzadas sujetas a presupuesto.
+
+DIAPOSITIVA 14 — INVERSIÓN Y PRÓXIMOS PASOS
+Inversión mensual acordada:
+
+$200.000 CLP.
+
+Primer abono recibido:
+15 de diciembre de 2026.
+
+No inventar el monto exacto abonado ni el saldo.
+
+Indicar que el ciclo de cobro y el monto del próximo pago deben quedar documentados de acuerdo con lo acordado.
+
+Cierre comercial:
+
+"Construyamos una presencia digital a la altura de cada detalle de Santiago Detailing."
+
+Próximos pasos:
+
+Confirmar información y accesos.
+
+Validar prototipo HTML.
+
+Confirmar dominio y hosting.
+
+Aprobar contenidos.
+
+Lanzar el ecosistema digital.
+
+8. CRONOGRAMA MAESTRO: FECHAS Y ENTREGABLES
+Utiliza exactamente este cronograma en la presentación y en cualquier apartado de planificación.
+
+DICIEMBRE 2026:
+
+15 diciembre: primer abono recibido.
+
+21 diciembre: inicio organizado y recopilación de accesos.
+
+22 diciembre: diagnóstico y auditoría.
+
+23 diciembre: mapa del sitio y estructura comercial.
+
+28 diciembre: dirección visual.
+
+29 diciembre: prototipo web V1.
+
+30 diciembre: revisión del cliente.
+
+ENERO 2027:
+
+4–5 enero: ajustes y aprobación HTML.
+
+6–8 enero: implementación WordPress.
+
+11–13 enero: desarrollo de contenidos, SEO y WhatsApp.
+
+12 enero: entrega en entorno de pruebas.
+
+14 enero: revisión final.
+
+15 enero: publicación oficial objetivo.
+
+18–20 enero: configuración de automatizaciones habilitadas.
+
+21–22 enero: contenidos y programación.
+
+25–28 enero: optimización y medición.
+
+29 enero: informe y planificación de febrero.
+
+Incluir nota de dependencias:
+
+Las fechas requieren materiales, accesos, dominio, hosting y aprobaciones a tiempo. Si se retrasan, los hitos afectados deben reprogramarse sin presentar una fecha imposible como garantizada.
+
+9. CONDICIONES COMERCIALES Y PROTECCIÓN DEL ALCANCE
+Mantener la mensualidad acordada de $200.000 CLP.
+
+No inventar una nueva tarifa.
+
+Sin embargo, dejar especificados los límites del trabajo:
+
+Ocho publicaciones de feed mensuales como referencia de producción.
+
+Doce Stories mensuales.
+
+Cuatro Reels editados a partir de material entregado por el cliente.
+
+Un calendario editorial mensual.
+
+Una ronda de correcciones consolidadas por lote de contenido.
+
+Actualizaciones menores de la web.
+
+Mantenimiento y respaldos.
+
+Reporte mensual.
+
+Establecer que nuevos servicios, funcionalidades adicionales, grabaciones presenciales, campañas pagadas e integraciones de terceros deben evaluarse y aprobarse por separado.
+
+No presentar la automatización avanzada como un servicio ilimitado.
+
+No afirmar que el SEO garantiza primeras posiciones.
+
+No afirmar que las publicaciones garantizan ventas.
+
+No utilizar el argumento incorrecto de que dos servicios de $99.000 cubren una mensualidad de $200.000.
+
+10. REQUISITOS DE CALIDAD DE LOS DOS HTML
+Ambos documentos deben:
+
+Tener identidad visual coherente.
+
+Ser responsive.
+
+Verse bien en Chrome y Edge.
+
+Funcionar sin errores JavaScript.
+
+Tener una estructura ordenada.
+
+Tener navegación funcional.
+
+Utilizar recursos locales siempre que sea posible.
+
+Evitar dependencias innecesarias.
+
+Evitar botones decorativos.
+
+Contener textos comerciales bien redactados en español de Chile.
+
+Cuidar acentos, puntuación y formato monetario CLP.
+
+La presentación debe tener apariencia de una propuesta ejecutiva de agencia.
+
+El sitio web debe tener apariencia de una marca automotriz premium real.
+
+No mezclar visualmente los dos entregables: son productos distintos, aunque comparten branding.
+
+11. VALIDACIÓN FINAL OBLIGATORIA
+Cuando termines:
+
+Abre ambos HTML en el navegador.
+
+Revisa todos los enlaces.
+
+Prueba el cotizador.
+
+Prueba el botón de WhatsApp.
+
+Prueba el menú móvil.
+
+Prueba el comparador antes/después.
+
+Prueba las diapositivas y las flechas del teclado.
+
+Comprueba la presentación en formato 16:9.
+
+Comprueba la impresión a PDF.
+
+Comprueba que no existan imágenes rotas.
+
+Corrige errores de diseño.
+
+Verifica que las fechas de diciembre y enero coincidan exactamente.
+
+Verifica que el abono esté registrado como recibido el 15 de diciembre de 2026.
+
+Verifica que no se haya inventado el monto del abono.
+
+Verifica que el precio mensual figure como $200.000 CLP.
+
+Verifica que hosting, dominio y publicidad estén excluidos.
+
+RESULTADOS FINALES
+Necesito obtener:
+
+ENTREGABLE 1
+propuesta-web/index.html
+
+Prototipo web interactivo y responsive de Santiago Detailing.
+
+ENTREGABLE 2
+presentacion-cliente/index.html
+
+Presentación ejecutiva interactiva, independiente, de aproximadamente 14 diapositivas y preparada para impresión en PDF.
+
+También crea un pequeño archivo README con:
+
+Ubicación de cada archivo.
+
+Cómo abrirlos.
+
+Cómo navegar por la presentación.
+
+Qué datos todavía necesitan validación del cliente.
+
+Qué funcionalidades están implementadas y cuáles son demostrativas.
+
+INSTRUCCIÓN FINAL
+Prioriza calidad visual, coherencia comercial, funcionalidad y cumplimiento de las fechas.
+
+No me entregues únicamente explicaciones de lo que harías.
+
+INSPECCIONA, DISEÑA, DESARROLLA, PRUEBA Y CORRIGE LOS DOS ENTREGABLES EN EL PROYECTO REAL.
+
+El resultado debe estar a la altura de una agencia digital profesional y ser suficientemente bueno para presentar directamente al dueño de Santiago Detailing.
+
+5. Qué debes conseguir del cliente para cumplir el cronograma
+Hay cinco elementos que son especialmente importantes. Te recomiendo solicitarlos en el inicio del proyecto, no cuando ya estés construyendo WordPress.
+
+Checklist de materiales y accesos
+
+0 de 5 completados
+
+0%
+
+Logotipo original en alta resolución o archivo editable.
+
+Fotografías y videos reales de trabajos de detailing y wrapping.
+
+Lista definitiva de servicios, precios, promociones y condiciones.
+
+Acceso administrativo a Instagram y Meta Business Suite.
+
+Compra o acceso al dominio y hosting, registrados a nombre de Santiago Detailing.
+6. Mi recomendación final
+Hay algo que considero especialmente importante: no vendas solamente una página web; vende un sistema de captación comercial.
+
+El valor del proyecto está en conectar correctamente todos los elementos:
+
+La web presenta los servicios y convence.
+
+Instagram muestra el trabajo y genera confianza.
+
+Google permite descubrir el negocio.
+
+WhatsApp convierte el interés en cotizaciones y reservas.
+
+Y dejaría tres hitos comerciales muy claros ante el cliente:
+
+15 de enero de 2027
+
+Sitio web publicado, sujeto a validación y condiciones técnicas.
+
+22 de enero de 2027
+
+Ecosistema de contacto y marketing orgánico en funcionamiento inicial.
+
+29 de enero de 2027
+
+Primer informe de seguimiento y planificación de febrero.
+
+Un último consejo: protege especialmente tu alcance de trabajo. Los $200.000 mensuales deben tener entregables definidos y no convertirse en desarrollo ilimitado, publicaciones ilimitadas y soporte permanente. La propuesta debe hacer que el cliente perciba un servicio integral, pero también debe permitirte cumplirlo de forma rentable y profesional.
+
+
+
+
+
+⋮⋮⋮⋮

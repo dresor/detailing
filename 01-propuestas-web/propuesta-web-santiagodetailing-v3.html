@@ -1,0 +1,630 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Santiago Detailing — Estética Automotriz de Alto Nivel</title>
+    <meta name="description" content="Detailing automotriz premium en Santiago. Transformamos y protegemos su vehículo con estándares de laboratorio y resultados impecables.">
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Prata&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- Bootstrap 5 CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    
+    <!-- Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <style>
+        :root {
+            --sd-white: #FFFFFF;
+            --sd-ivory: #FAF9F6;
+            --sd-pearl: #F5F5F7;
+            --sd-dark: #090D12;
+            --sd-navy: #06203B;
+            --sd-accent: #2B9BFF;
+            --sd-accent-soft: rgba(43, 155, 255, 0.1);
+            --sd-text-main: #1A1A1A;
+            --sd-text-secondary: #4A4A4A;
+            --sd-font-display: 'Prata', serif;
+            --sd-font-sans: 'Plus Jakarta Sans', sans-serif;
+            --sd-transition: all 0.6s cubic-bezier(0.16, 1, 0.3, 1);
+        }
+
+        body {
+            background-color: var(--sd-white);
+            color: var(--sd-text-main);
+            font-family: var(--sd-font-sans);
+            line-height: 1.6;
+            -webkit-font-smoothing: antialiased;
+        }
+
+        /* Typography */
+        h1, h2, h3, h4, .display-serif {
+            font-family: var(--sd-font-display);
+            font-weight: 400;
+            color: var(--sd-navy);
+        }
+
+        .reveal {
+            opacity: 0;
+            transform: translateY(30px);
+            transition: var(--sd-transition);
+        }
+
+        .reveal.active {
+            opacity: 1;
+            transform: translateY(0);
+        }
+
+        /* Navbar */
+        .navbar {
+            padding: 1.5rem 0;
+            transition: var(--sd-transition);
+            background: transparent;
+        }
+
+        .navbar.scrolled {
+            background: rgba(255, 255, 255, 0.95);
+            backdrop-filter: blur(10px);
+            padding: 1rem 0;
+            box-shadow: 0 4px 30px rgba(0, 0, 0, 0.03);
+        }
+
+        .navbar-brand img {
+            height: 40px;
+            transition: var(--sd-transition);
+        }
+
+        .nav-link {
+            font-weight: 500;
+            font-size: 0.9rem;
+            text-transform: uppercase;
+            letter-spacing: 0.1em;
+            color: var(--sd-navy) !important;
+            margin: 0 1rem;
+            position: relative;
+        }
+
+        .nav-link::after {
+            content: '';
+            position: absolute;
+            bottom: -5px;
+            left: 0;
+            width: 0;
+            height: 1px;
+            background: var(--sd-accent);
+            transition: var(--sd-transition);
+        }
+
+        .nav-link:hover::after {
+            width: 100%;
+        }
+
+        /* Buttons */
+        .btn-premium {
+            padding: 1rem 2.5rem;
+            border-radius: 0;
+            font-weight: 600;
+            text-transform: uppercase;
+            letter-spacing: 0.15em;
+            font-size: 0.75rem;
+            transition: var(--sd-transition);
+            border: 1px solid var(--sd-navy);
+            background: var(--sd-navy);
+            color: white;
+        }
+
+        .btn-premium:hover {
+            background: transparent;
+            color: var(--sd-navy);
+            transform: scale(1.02);
+        }
+
+        .btn-outline-premium {
+            background: transparent;
+            color: var(--sd-navy);
+        }
+
+        /* Hero */
+        .hero {
+            height: 100vh;
+            position: relative;
+            overflow: hidden;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            background: var(--sd-pearl);
+        }
+
+        .hero-video {
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            min-width: 100%;
+            min-height: 100%;
+            width: auto;
+            height: auto;
+            transform: translate(-50%, -50%);
+            z-index: 0;
+            opacity: 0.6; /* Reduced opacity for light theme */
+        }
+
+        .hero-overlay {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: radial-gradient(circle, rgba(255,255,255,0.4) 0%, rgba(250,249,246,0.8) 100%);
+            z-index: 1;
+        }
+
+        .hero-content {
+            position: relative;
+            z-index: 2;
+            text-align: center;
+            max-width: 900px;
+        }
+
+        .hero h1 {
+            font-size: clamp(2.5rem, 5vw, 4.5rem);
+            margin-bottom: 1.5rem;
+            line-height: 1.1;
+        }
+
+        /* Sections */
+        section {
+            padding: 120px 0;
+        }
+
+        .section-title {
+            margin-bottom: 80px;
+            text-align: center;
+        }
+
+        .section-title h2 {
+            font-size: 3rem;
+            margin-bottom: 1rem;
+        }
+
+        .section-title span {
+            display: block;
+            text-transform: uppercase;
+            font-size: 0.8rem;
+            letter-spacing: 0.3em;
+            color: var(--sd-accent);
+            margin-bottom: 1rem;
+        }
+
+        /* Differentials */
+        .diff-card {
+            padding: 40px;
+            background: var(--sd-ivory);
+            border: 1px solid transparent;
+            transition: var(--sd-transition);
+            height: 100%;
+        }
+
+        .diff-card:hover {
+            border-color: #E0E0E0;
+            background: white;
+            box-shadow: 0 20px 40px rgba(0,0,0,0.02);
+        }
+
+        .diff-card i {
+            font-size: 1.5rem;
+            color: var(--sd-navy);
+            margin-bottom: 2rem;
+            display: block;
+        }
+
+        /* Services */
+        .service-card {
+            position: relative;
+            overflow: hidden;
+            margin-bottom: 30px;
+            background: var(--sd-pearl);
+        }
+
+        .service-img {
+            height: 450px;
+            background-size: cover;
+            background-position: center;
+            transition: var(--sd-transition);
+            filter: grayscale(100%);
+        }
+
+        .service-card:hover .service-img {
+            transform: scale(1.05);
+            filter: grayscale(0%);
+        }
+
+        .service-info {
+            padding: 30px;
+            background: white;
+        }
+
+        .service-price {
+            font-family: var(--sd-font-sans);
+            font-weight: 700;
+            font-size: 1.2rem;
+            color: var(--sd-accent);
+        }
+
+        /* Process */
+        .process-row {
+            border-bottom: 1px solid #EEEEEE;
+            padding: 40px 0;
+            transition: var(--sd-transition);
+        }
+
+        .process-row:hover {
+            padding-left: 20px;
+            background: var(--sd-pearl);
+        }
+
+        .process-num {
+            font-family: var(--sd-font-display);
+            font-size: 2rem;
+            color: #DDDDDD;
+            margin-right: 3rem;
+        }
+
+        /* FAQ */
+        .accordion-item {
+            border: none;
+            border-bottom: 1px solid #EEEEEE;
+            background: transparent;
+        }
+
+        .accordion-button {
+            padding: 2rem 0;
+            font-family: var(--sd-font-display);
+            font-size: 1.2rem;
+            background: transparent !important;
+            box-shadow: none !important;
+            color: var(--sd-navy) !important;
+        }
+
+        .accordion-button:not(.collapsed) {
+            color: var(--sd-accent) !important;
+        }
+
+        .accordion-body {
+            padding: 0 0 2rem 0;
+            color: var(--sd-text-secondary);
+        }
+
+        /* Footer */
+        footer {
+            background: var(--sd-ivory);
+            padding: 100px 0 50px;
+            border-top: 1px solid #EEEEEE;
+        }
+
+        .footer-logo img {
+            height: 50px;
+            margin-bottom: 2rem;
+        }
+
+        .whatsapp-float {
+            position: fixed;
+            bottom: 40px;
+            right: 40px;
+            width: 60px;
+            height: 60px;
+            background: #25D366;
+            color: white;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 24px;
+            z-index: 1000;
+            box-shadow: 0 10px 30px rgba(37, 211, 102, 0.3);
+            transition: var(--sd-transition);
+            text-decoration: none;
+        }
+
+        .whatsapp-float:hover {
+            transform: scale(1.1);
+            color: white;
+        }
+
+        @media (max-width: 768px) {
+            .section-title h2 { font-size: 2.2rem; }
+            .process-num { margin-right: 1rem; font-size: 1.5rem; }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Navbar -->
+    <nav class="navbar navbar-expand-lg fixed-top">
+        <div class="container">
+            <a class="navbar-brand" href="#">
+                <img src="../04-marca-y-media/linea-grafica/assets/logo-web.png" alt="Santiago Detailing">
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link" href="#estudio">Estudio</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#servicios">Servicios</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#proceso">Método</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#contacto">Contacto</a></li>
+                </ul>
+                <div class="ms-lg-4">
+                    <a href="https://wa.me/56942687175" class="btn btn-premium">Agendar</a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero -->
+    <section class="hero p-0">
+        <video autoplay muted loop playsinline poster="../05-respaldos-y-codigo/santiago-shine-studio-main/src/assets/hero.jpg" class="hero-video">
+            <source src="../05-respaldos-y-codigo/propuesta-web/assets/hero-studio.mp4" type="video/mp4">
+            <!-- Fallback if video doesn't exist/load -->
+        </video>
+        <div class="hero-overlay"></div>
+        <div class="container hero-content">
+            <span class="reveal" style="letter-spacing: 0.5em; text-transform: uppercase; font-size: 0.8rem; margin-bottom: 2rem; display: block;">Santiago Detailing</span>
+            <h1 class="reveal">La belleza del <br> <i style="font-family: var(--sd-font-sans); font-weight: 300; font-style: italic;">detalle perfecto</i>.</h1>
+            <p class="reveal lead mb-5 mx-auto" style="max-width: 600px; color: var(--sd-text-secondary);">Detailing profesional con estándares de laboratorio en el corazón de Santiago. El cuidado que su vehículo merece.</p>
+            <div class="reveal d-flex justify-content-center gap-3">
+                <a href="https://wa.me/56942687175?text=Hola,%20quiero%20cotizar%20un%20servicio%20premium%20para%20mi%20auto." class="btn btn-premium">Cotizar Vehículo</a>
+                <a href="#servicios" class="btn btn-premium btn-outline-premium">Ver Colección</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Estudio / Diferenciales -->
+    <section id="estudio">
+        <div class="container">
+            <div class="section-title reveal">
+                <span>Excelencia Técnica</span>
+                <h2>Más que un taller, <br> un centro de estética.</h2>
+            </div>
+            <div class="row g-4">
+                <div class="col-lg-4 reveal">
+                    <div class="diff-card">
+                        <i class="fa-solid fa-microchip"></i>
+                        <h3>Diagnóstico Láser</h3>
+                        <p>Medimos la profundidad de la laca con equipos de precisión para asegurar la integridad de la pintura original.</p>
+                    </div>
+                </div>
+                <div class="col-lg-4 reveal">
+                    <div class="diff-card">
+                        <i class="fa-solid fa-lightbulb"></i>
+                        <h3>Iluminación de Estudio</h3>
+                        <p>Nuestro box LED hexagonal revela cada imperfección, garantizando un acabado espejo impecable.</p>
+                    </div>
+                </div>
+                <div class="col-lg-4 reveal">
+                    <div class="diff-card">
+                        <i class="fa-solid fa-vial"></i>
+                        <h3>Química de Vanguardia</h3>
+                        <p>Utilizamos exclusivamente productos de grado profesional con nanotecnología para una protección duradera.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Servicios -->
+    <section id="servicios" class="bg-light" style="background: var(--sd-pearl) !important;">
+        <div class="container">
+            <div class="section-title reveal">
+                <span>Nuestros Servicios</span>
+                <h2>Colección de Cuidados</h2>
+            </div>
+            <div class="row g-4">
+                <div class="col-md-6 col-lg-4 reveal">
+                    <div class="service-card">
+                        <div class="service-img" style="background-image: url('../05-respaldos-y-codigo/santiago-shine-studio-main/src/assets/interior.jpg');"></div>
+                        <div class="service-info">
+                            <h3>Detailing Interior</h3>
+                            <p class="text-muted">Recuperación total de cabina con hidratación de materiales.</p>
+                            <div class="d-flex justify-content-between align-items-center mt-4">
+                                <span class="service-price">Desde $99.000</span>
+                                <a href="https://wa.me/56942687175?text=Deseo%20información%20sobre%20el%20Detailing%20Interior." class="text-navy text-decoration-none fw-bold small">CONSULTAR <i class="fa-solid fa-arrow-right ms-1"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-4 reveal">
+                    <div class="service-card">
+                        <div class="service-img" style="background-image: url('../05-respaldos-y-codigo/santiago-shine-studio-main/src/assets/ceramic.jpg');"></div>
+                        <div class="service-info">
+                            <h3>Sellado Cerámico</h3>
+                            <p class="text-muted">Protección 9H de alta gama con repelencia extrema y brillo gloss.</p>
+                            <div class="d-flex justify-content-between align-items-center mt-4">
+                                <span class="service-price">Evaluación en cabina</span>
+                                <a href="https://wa.me/56942687175?text=Deseo%20información%20sobre%20el%20Sellado%20Cerámico." class="text-navy text-decoration-none fw-bold small">CONSULTAR <i class="fa-solid fa-arrow-right ms-1"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-4 reveal">
+                    <div class="service-card">
+                        <div class="service-img" style="background-image: url('../05-respaldos-y-codigo/santiago-shine-studio-main/src/assets/polish.jpg');"></div>
+                        <div class="service-info">
+                            <h3>Corrección de Laca</h3>
+                            <p class="text-muted">Eliminación de swirls y rayas para devolver el color original.</p>
+                            <div class="d-flex justify-content-between align-items-center mt-4">
+                                <span class="service-price">Cotización a medida</span>
+                                <a href="https://wa.me/56942687175?text=Deseo%20información%20sobre%20la%20Corrección%20de%20Pintura." class="text-navy text-decoration-none fw-bold small">CONSULTAR <i class="fa-solid fa-arrow-right ms-1"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Método -->
+    <section id="proceso">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-5 reveal">
+                    <div class="section-title text-start">
+                        <span>El Método Santiago</span>
+                        <h2>Un proceso <br> sin compromisos.</h2>
+                        <p class="mt-4 lead text-secondary">Cada vehículo que entra a nuestro estudio recibe un tratamiento individualizado basado en su estado y necesidades específicas.</p>
+                    </div>
+                </div>
+                <div class="col-lg-6 offset-lg-1">
+                    <div class="process-row reveal d-flex align-items-center">
+                        <span class="process-num">01</span>
+                        <div>
+                            <h4>Evaluación & Diagnóstico</h4>
+                            <p class="text-muted mb-0">Inspección bajo luz crítica y medición de espesores.</p>
+                        </div>
+                    </div>
+                    <div class="process-row reveal d-flex align-items-center">
+                        <span class="process-num">02</span>
+                        <div>
+                            <h4>Descontaminado Profundo</h4>
+                            <p class="text-muted mb-0">Eliminación química y mecánica de impurezas industriales.</p>
+                        </div>
+                    </div>
+                    <div class="process-row reveal d-flex align-items-center">
+                        <span class="process-num">03</span>
+                        <div>
+                            <h4>Ejecución Técnica</h4>
+                            <p class="text-muted mb-0">Tratamiento de laca o interior con precisión artesanal.</p>
+                        </div>
+                    </div>
+                    <div class="process-row reveal d-flex align-items-center">
+                        <span class="process-num">04</span>
+                        <div>
+                            <h4>Certificación de Entrega</h4>
+                            <p class="text-muted mb-0">Control de calidad final y sellado de garantía.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ -->
+    <section id="faq" style="background: var(--sd-ivory);">
+        <div class="container">
+            <div class="section-title reveal">
+                <span>Dudas Frecuentes</span>
+                <h2>Información Útil</h2>
+            </div>
+            <div class="row justify-content-center">
+                <div class="col-lg-8 reveal">
+                    <div class="accordion" id="faqAccordion">
+                        <div class="accordion-item">
+                            <h2 class="accordion-header">
+                                <button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#c1">
+                                    ¿Cuál es el tiempo de entrega?
+                                </button>
+                            </h2>
+                            <div id="c1" class="accordion-collapse collapse show" data-bs-parent="#faqAccordion">
+                                <div class="accordion-body">
+                                    Los tiempos varían según el servicio. Un detallado interior suele tomar 1 día, mientras que un sellado cerámico completo requiere de 2 a 3 días hábiles para garantizar el curado perfecto.
+                                </div>
+                            </div>
+                        </div>
+                        <div class="accordion-item">
+                            <h2 class="accordion-header">
+                                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#c2">
+                                    ¿Cómo mantengo el brillo después del sellado?
+                                </button>
+                            </h2>
+                            <div id="c2" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+                                <div class="accordion-body">
+                                    Entregamos una guía de cuidados post-servicio. Lo fundamental es utilizar champús de pH neutro y técnicas de lavado de dos cubetas para evitar micro-rayas.
+                                </div>
+                            </div>
+                        </div>
+                        <div class="accordion-item">
+                            <h2 class="accordion-header">
+                                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#c3">
+                                    ¿Tienen facilidades de pago?
+                                </button>
+                            </h2>
+                            <div id="c3" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+                                <div class="accordion-body">
+                                    Aceptamos transferencias y tarjetas de crédito a través de Webpay, permitiendo el pago en cuotas según su banco.
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer id="contacto">
+        <div class="container">
+            <div class="row g-5">
+                <div class="col-lg-4">
+                    <div class="footer-logo">
+                        <img src="../04-marca-y-media/linea-grafica/assets/logo-web.png" alt="Santiago Detailing">
+                    </div>
+                    <p class="text-secondary">Elevando el estándar de la estética automotriz en Chile. Sierra Bella 1552, Santiago.</p>
+                </div>
+                <div class="col-lg-4">
+                    <h5 class="mb-4">Contacto Directo</h5>
+                    <p class="mb-1 text-secondary">Teléfono & WhatsApp</p>
+                    <p class="h5 mb-4">+56 9 4268 7175</p>
+                    <p class="mb-1 text-secondary">Horario de Atención</p>
+                    <p class="h5">Lun - Sáb: 10:00 - 19:00</p>
+                </div>
+                <div class="col-lg-4">
+                    <h5 class="mb-4">Ubicación</h5>
+                    <p class="text-secondary">Visítenos en nuestro estudio técnico:</p>
+                    <a href="https://maps.app.goo.gl/..." target="_blank" class="text-navy text-decoration-none fw-bold">SIERRA BELLA 1552, SANTIAGO <i class="fa-solid fa-location-arrow ms-1"></i></a>
+                </div>
+            </div>
+            <div class="mt-5 pt-5 border-top text-center">
+                <p class="small text-muted">&copy; 2026 Santiago Detailing — Designed by O2Digital. Todos los derechos reservados.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- WhatsApp -->
+    <a href="https://wa.me/56942687175" class="whatsapp-float">
+        <i class="fa-brands fa-whatsapp"></i>
+    </a>
+
+    <!-- Scripts -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script>
+        // Scroll Reveal
+        const observerOptions = {
+            threshold: 0.1
+        };
+
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('active');
+                }
+            });
+        }, observerOptions);
+
+        document.querySelectorAll('.reveal').forEach(el => observer.observe(el));
+
+        // Navbar scroll effect
+        window.addEventListener('scroll', () => {
+            const nav = document.querySelector('.navbar');
+            if (window.scrollY > 50) {
+                nav.classList.add('scrolled');
+            } else {
+                nav.classList.remove('scrolled');
+            }
+        });
+    </script>
+</body>
+</html>

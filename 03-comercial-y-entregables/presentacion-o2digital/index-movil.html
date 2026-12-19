@@ -1,0 +1,397 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<title>O2Digital para Santiago Detailing — Versión móvil</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Libre+Franklin:wght@500;600;700&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+  /* Tokens — misma identidad corporativa, formato A5 vertical mobile-first */
+  :root{
+    --paper:#FAFAF7; --white:#FFFFFF; --ink:#13181D; --body:#3D4652; --muted:#6E7A88;
+    --navy:#0B2239; --navy2:#06203B; --steel:#526F7F; --line:#E3E5E0; --line2:#CBD3DA; --wash:#F1F2EF;
+  }
+  @page{ size:148mm 210mm; margin:0; }
+  *{box-sizing:border-box;margin:0;padding:0}
+  body{background:#E8E9E4;color:var(--body);font-family:'Inter',sans-serif;font-size:12pt;line-height:1.62;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+  .slide{width:148mm;max-width:100vw;height:210mm;margin:0 auto 6mm;padding:11mm 12mm 13mm;position:relative;overflow:hidden;background:var(--paper);display:flex;flex-direction:column}
+  .stop{display:flex;justify-content:space-between;align-items:center;padding-bottom:4mm;border-bottom:2px solid var(--ink);margin-bottom:5mm}
+  .stop .sec{font-family:'JetBrains Mono',monospace;font-weight:500;font-size:8.5pt;letter-spacing:.22em;text-transform:uppercase;color:var(--steel)}
+  .stop img.o2{height:8mm;color:var(--navy)}
+  .foot{position:absolute;left:13mm;right:13mm;bottom:7mm;display:flex;justify-content:space-between;align-items:center;border-top:1px solid var(--line);padding-top:3.5mm;font-size:8.5pt;color:var(--muted)}
+  .foot .no{font-family:'JetBrains Mono',monospace;font-weight:500}
+  .foot img.sd{height:9mm}
+  h1,h2{font-family:'Libre Franklin',sans-serif;font-weight:600;color:var(--ink);line-height:1.15;letter-spacing:-.015em}
+  h2{font-size:22pt;margin-bottom:3mm}
+  h2 em{font-style:normal;color:var(--navy)}
+  h3{font-size:13pt;font-weight:600;color:var(--ink);margin-bottom:1.5mm}
+  .clabel{font-family:'JetBrains Mono',monospace;font-weight:500;font-size:8.5pt;letter-spacing:.2em;text-transform:uppercase;color:var(--steel);margin-bottom:3.5mm}
+  .lede{font-size:13pt;line-height:1.75}
+  .lede strong, li strong, p strong{color:var(--ink);font-weight:600}
+  ul{list-style:none}
+  li{padding:2.2mm 0;border-bottom:1px solid var(--line);font-size:11.5pt;line-height:1.55}
+  li:last-child{border-bottom:none}
+  li::before{content:"— ";color:var(--navy);font-weight:700}
+  .note{font-size:10pt;color:var(--muted);line-height:1.6;margin-top:4mm}
+  .note strong{color:var(--navy)}
+  .fig{border:1px solid var(--line);background:var(--white);padding:2mm;margin-top:4mm}
+  .fig img{display:block;width:100%;height:auto}
+  .fig figcaption{font-size:9pt;color:var(--muted);padding:2mm 1mm 1mm;line-height:1.5}
+  .figrow{display:grid;grid-template-columns:1fr 1fr;gap:4mm;margin-top:5mm}
+  .figrow .fig{margin-top:0}
+  .big{font-family:'Libre Franklin',sans-serif;font-weight:600;font-size:30pt;color:var(--ink);line-height:1.05}
+  .big small{font-size:13pt;font-family:'Inter',sans-serif;font-weight:400;color:var(--muted)}
+  .box{border:1px solid var(--ink);background:var(--white);padding:5mm 6mm;margin-top:5mm}
+  .box.navy{background:var(--navy);border-color:var(--navy);color:#D7DEE6}
+  .box.navy .clabel{color:#8FB4D9}
+  .box.navy dd{color:#FFFFFF}
+  dl{display:block;margin-top:2mm}
+  dl div{padding:1.6mm 0;border-bottom:1px solid var(--line)}
+  dl div:last-child{border-bottom:none}
+  .box.navy dl div{border-bottom-color:rgba(255,255,255,.18)}
+  dt{font-family:'JetBrains Mono',monospace;font-weight:500;font-size:8pt;letter-spacing:.18em;text-transform:uppercase;color:var(--steel)}
+  .box.navy dt{color:#8FB4D9}
+  dd{font-size:12.5pt;font-weight:600;color:var(--ink);margin-top:.6mm}
+  .stat{border-top:2px solid var(--navy);padding:4mm 0 2mm;margin-top:5mm}
+  .stat .n{font-family:'Libre Franklin',sans-serif;font-weight:600;font-size:24pt;color:var(--navy);line-height:1.1}
+  .stat p{font-size:11pt;margin-top:1mm}
+  .fase{border-top:2px solid var(--navy);padding:3mm 0 1mm;margin-top:3mm}
+  .fase .no{font-family:'JetBrains Mono',monospace;font-weight:700;font-size:9pt;letter-spacing:.2em;color:var(--steel)}
+  .fase h3{margin:1.5mm 0 1mm}
+  .fase p{font-size:11pt;line-height:1.6}
+  .paso{display:flex;gap:5mm;padding:2.8mm 0;border-bottom:1px solid var(--line)}
+  .paso:last-child{border-bottom:none}
+  .paso .n{font-family:'Libre Franklin',sans-serif;font-weight:600;font-size:20pt;color:var(--navy);line-height:1;min-width:11mm}
+  .paso h3{font-size:12.5pt;margin-bottom:1mm}
+  .paso p{font-size:11pt;line-height:1.55}
+  .hit{display:flex;gap:5mm;padding:2.1mm 0;border-bottom:1px solid var(--line);align-items:baseline}
+  .hit:last-child{border-bottom:none}
+  .hit .d{font-family:'Libre Franklin',sans-serif;font-weight:600;font-size:14pt;color:var(--navy);min-width:24mm;line-height:1.15}
+  .hit .d small{display:block;font-family:'JetBrains Mono',monospace;font-size:7.5pt;font-weight:500;letter-spacing:.16em;text-transform:uppercase;color:var(--steel)}
+  .hit p{font-size:11pt;line-height:1.55}
+  .hit p strong{color:var(--ink)}
+  .monto{font-family:'Libre Franklin',sans-serif;font-weight:600;font-size:15pt;color:var(--navy)}
+  .cover{padding:13mm 13mm 15mm}
+  .cover .logos{display:flex;justify-content:space-between;align-items:center;margin-bottom:6mm}
+  .cover .logos img.sd{height:14mm}
+  .cover .logos img.o2{height:11mm;color:var(--navy)}
+  .cover h1{font-size:26pt}
+  .cover h1 em{font-style:normal;color:var(--navy)}
+  .cover .rule{width:20mm;height:2px;background:var(--navy);margin:4mm 0}
+  .cover .sub{font-size:12.5pt;line-height:1.65}
+  .cover .motivo{margin-top:4mm;font-family:'JetBrains Mono',monospace;font-weight:500;font-size:9pt;letter-spacing:.14em;text-transform:uppercase;color:var(--steel);line-height:1.9}
+  .cover .fig{margin-top:4mm;width:88%;margin-left:auto;margin-right:auto}
+  .kw{font-family:'JetBrains Mono',monospace;font-weight:700;font-size:10pt;letter-spacing:.12em;color:var(--navy);border:1px solid var(--line2);background:var(--white);padding:2.5mm 4mm;display:inline-block;margin:1.5mm 1.5mm 0 0}
+  @media print{
+    body{background:var(--paper)}
+    .slide{margin:0;page-break-after:always;box-shadow:none}
+  }
+</style>
+</head>
+<body>
+
+<!-- 01 PORTADA -->
+<div class="slide cover">
+  <div class="logos">
+    <img class="sd" src="assets/logo-santiago.png" alt="Santiago Detailing">
+    <img class="o2" src="assets/logo-o2digital.svg" alt="O2Digital">
+  </div>
+  <p style="font-family:'JetBrains Mono';font-weight:500;font-size:9pt;letter-spacing:.26em;color:var(--steel);text-transform:uppercase">Propuesta de servicios · Marketing digital integral</p>
+  <div class="rule"></div>
+  <h1>Transformación digital para <em>Santiago Detailing</em></h1>
+  <p class="sub" style="margin-top:5mm">Sitio web autoadministrable, marca ordenada, redes que se publican solas y clientes que llegan por WhatsApp — en un plan mensual claro, con plazos y entregas definidas.</p>
+  <p class="motivo">Qué haremos · Cuándo · Cuánto cuesta<br>Cómo partir con un abono de $100.000 → pág. 2</p>
+  <figure class="fig"><img src="assets/hero.jpg" alt="Auto con acabado espejo bajo las luces del taller"><figcaption>Santiago Detailing · Sierra Bella 1552, Santiago · “Porque los detalles importan”</figcaption></figure>
+  <div class="foot"><span>Preparado por O2Digital</span><span class="no">01 / 18</span></div>
+</div>
+
+<!-- 02 POR QUÉ LE ENVIAMOS ESTO -->
+<div class="slide">
+  <div class="stop"><span class="sec">Carta de presentación</span><img class="o2" src="assets/logo-o2digital.svg"></div>
+  <h2>Por qué le enviamos <em>esta propuesta</em></h2>
+  <ul>
+    <li>Su taller ya trabaja a nivel premium; <strong>esta propuesta hace que internet lo muestre igual de profesional</strong></li>
+    <li>Un plan cerrado, sin sorpresas: <strong>entregables con fecha, responsables claros y precio mensual único</strong></li>
+    <li>Usted no gestiona tecnología: <strong>nosotros diseñamos, publicamos, automatizamos y reportamos</strong> cada mes</li>
+  </ul>
+  <div class="box">
+    <p class="clabel" style="margin-bottom:1mm">Para partir hoy — Abono inicial</p>
+    <p class="big" style="font-size:24pt">$100.000 <small>50% del Mes 1 · saldo el Día 14</small></p>
+    <dl>
+      <div><dt>Titular / RUT</dt><dd>Andrés Ignacio Orozco Lazcano · 19.410.044-2</dd></div>
+      <div><dt>Banco / Cuenta</dt><dd>Mercado Pago · Cuenta Vista · 1075261749</dd></div>
+      <div><dt>Correo</dt><dd>dresor.oz@gmail.com</dd></div>
+    </dl>
+  </div>
+  <p class="note">Con el comprobante activamos el kickoff en 48 hrs. Calendario de pagos: pág. 15.</p>
+  <div class="foot"><span>Santiago Detailing — Propuesta O2Digital</span><span class="no">02 / 18</span></div>
+</div>
+
+<!-- 03 RESUMEN -->
+<div class="slide">
+  <div class="stop"><span class="sec">Resumen ejecutivo</span><img class="o2" src="assets/logo-o2digital.svg"></div>
+  <h2>El taller ya hace bien el trabajo. <em>Ahora lo hacemos visible.</em></h2>
+  <p class="lede">Hoy no existe una web oficial, Instagram no tiene un sistema visual consistente y cada consulta se responde a mano. Este plan lo ordena en 90 días y lo mantiene funcionando mes a mes.</p>
+  <div class="stat"><div class="n">14 días</div><p><strong>Web publicada</strong> en el dominio oficial del cliente.</p></div>
+  <div class="stat"><div class="n">28 días</div><p><strong>Sistema completo:</strong> marca, redes programadas, automatización y Google.</p></div>
+  <div class="stat"><div class="n">16 piezas / mes</div><p>Contenido diseñado, redactado y publicado por O2Digital, todos los meses.</p></div>
+  <div class="foot"><span>Santiago Detailing — Propuesta O2Digital</span><span class="no">03 / 18</span></div>
+</div>
+
+<!-- 04 DIAGNÓSTICO -->
+<div class="slide">
+  <div class="stop"><span class="sec">Diagnóstico</span><img class="o2" src="assets/logo-o2digital.svg"></div>
+  <h2>Lo que detectamos <em>y su corrección</em></h2>
+  <ul>
+    <li><strong>Sin sitio web oficial.</strong> Quien lo busca en Google no encuentra una empresa formal. → Web en dominio propio, Día 12.</li>
+    <li><strong>Instagram sin sistema visual.</strong> Cuatro estilos mezclados y textos cortados. → Línea gráfica única y formatos correctos.</li>
+    <li><strong>Respuestas manuales por DM.</strong> El dueño interrumpe el trabajo para responder. → Respuestas automáticas 24/7.</li>
+    <li><strong>Sin presencia en Google.</strong> Las búsquedas locales van a la competencia. → Perfil de Empresa + reseñas sistemáticas.</li>
+  </ul>
+  <p class="note">Se conserva lo que ya funciona: <strong>su escudo intacto</strong>, sus promociones vigentes y su WhatsApp como destino único de conversión.</p>
+  <div class="foot"><span>Santiago Detailing — Propuesta O2Digital</span><span class="no">04 / 18</span></div>
+</div>
+
+<!-- 05 CUATRO FASES -->
+<div class="slide">
+  <div class="stop"><span class="sec">Alcance del servicio</span><img class="o2" src="assets/logo-o2digital.svg"></div>
+  <h2>Cuatro fases, <em>un solo sistema</em></h2>
+  <div class="fase"><span class="no">FASE 01</span><h3>Presencia web</h3><p>Sitio WordPress administrable por usted, con servicios, fotos reales, ubicación y contacto directo a WhatsApp.</p></div>
+  <div class="fase"><span class="no">FASE 02</span><h3>Marca y contenido</h3><p>Línea gráfica oficial, plantillas y parrilla mensual de Instagram diseñada y programada.</p></div>
+  <div class="fase"><span class="no">FASE 03</span><h3>Automatización</h3><p>Respuestas automáticas en Instagram y WhatsApp Business ordenado.</p></div>
+  <div class="fase"><span class="no">FASE 04</span><h3>Crecimiento</h3><p>Google, reseñas, páginas por servicio y prueba de Meta Ads desde el mes 2, con reglas claras.</p></div>
+  <p class="note">La web <strong>escala sin rehacerse</strong>: cotizador y agenda online se suman después.</p>
+  <div class="foot"><span>Santiago Detailing — Propuesta O2Digital</span><span class="no">05 / 18</span></div>
+</div>
+
+<!-- 06 WEB -->
+<div class="slide">
+  <div class="stop"><span class="sec">El sitio web</span><img class="o2" src="assets/logo-o2digital.svg"></div>
+  <h2>WordPress, <em>administrable por usted</em></h2>
+  <ul>
+    <li><strong>Cambia textos, fotos y promos sin depender de un técnico</strong></li>
+    <li>Inicio, servicios, proceso, ubicación con mapa, horarios y contacto</li>
+    <li>Botón a WhatsApp con mensaje listo: “Hola, quiero cotizar…”</li>
+    <li>SEO técnico base y velocidad optimizada para celular</li>
+    <li>Mantención mensual incluida: actualizaciones, seguridad y respaldos</li>
+  </ul>
+  <figure class="fig" style="width:68%;margin-left:auto;margin-right:auto"><img src="assets/ceramic.jpg" alt="Trabajo de sellado cerámico terminado"><figcaption>Fotografía real del acabado, sin elementos decorativos innecesarios.</figcaption></figure>
+  <div class="foot"><span>Santiago Detailing — Propuesta O2Digital</span><span class="no">06 / 18</span></div>
+</div>
+
+<!-- 07 HOSTING Y DOMINIO -->
+<div class="slide">
+  <div class="stop"><span class="sec">Infraestructura</span><img class="o2" src="assets/logo-o2digital.svg"></div>
+  <h2>Hosting y dominio: <em>suyos desde el día uno</em></h2>
+  <p class="clabel">Dominio — santiagodetailing.cl</p>
+  <ul>
+    <li>Registrado en <strong>NIC Chile a nombre de Santiago Detailing</strong></li>
+    <li>Renovación anual; avisamos 30 días antes de cada vencimiento</li>
+    <li>Si cambia de proveedor mañana, <strong>se lleva su dominio</strong>: nunca queda rehén de O2Digital</li>
+  </ul>
+  <p class="clabel" style="margin-top:6mm">Hosting — dónde vive el sitio</p>
+  <ul>
+    <li>Servidor profesional con <strong>certificado SSL</strong>, respaldos y seguridad</li>
+    <li>Correos <strong>@santiagodetailing.cl</strong> configurados a su gusto</li>
+    <li>Accesos completos del panel entregados el Día 12, con ficha técnica</li>
+  </ul>
+  <p class="note"><strong>Costos:</strong> dominio y hosting se pagan directo al proveedor, a su nombre. O2Digital configura todo y cobra solo su plan mensual. Sin intermediarios.</p>
+  <div class="foot"><span>Santiago Detailing — Propuesta O2Digital</span><span class="no">07 / 18</span></div>
+</div>
+
+<!-- 08 MARCA Y RRSS -->
+<div class="slide">
+  <div class="stop"><span class="sec">Marca y redes sociales</span><img class="o2" src="assets/logo-o2digital.svg"></div>
+  <h2>Presencia constante, <em>sin gestión diaria</em></h2>
+  <ul>
+    <li><strong>16 piezas al mes</strong> en Instagram: diseño + texto + programación incluidos</li>
+    <li>Mezcla mensual: servicios y promos, educación, antes/después y videos de proceso</li>
+    <li><strong>Stories 4–5 días por semana</strong> con llamado directo a WhatsApp</li>
+    <li>Destacados ordenados y portadas para cada video (cero miniaturas negras)</li>
+  </ul>
+  <div class="figrow" style="width:76%;margin-left:auto;margin-right:auto">
+    <figure class="fig"><img src="assets/pieza1.png" alt="Pieza de promoción Detailing Interior en formato 4:5"><figcaption>Formato 4:5 correcto: ningún texto cortado.</figcaption></figure>
+    <figure class="fig"><img src="assets/pieza3.png" alt="Pieza del servicio Wrapping en formato 4:5"><figcaption>Un solo mensaje por pieza, jerarquía clara.</figcaption></figure>
+  </div>
+  <p class="note">De usted: <strong>3–5 fotos o clips por semana</strong> y aprobar la parrilla en ≤48 hrs.</p>
+  <div class="foot"><span>Santiago Detailing — Propuesta O2Digital</span><span class="no">08 / 18</span></div>
+</div>
+
+<!-- 09 AUTOMATIZACIÓN -->
+<div class="slide">
+  <div class="stop"><span class="sec">Automatización</span><img class="o2" src="assets/logo-o2digital.svg"></div>
+  <h2>Instagram y WhatsApp <em>trabajan solos</em></h2>
+  <div class="paso"><div class="n">1</div><div><h3>El cliente comenta</h3><p>Escribe la palabra clave del servicio en un post, historia o DM.</p></div></div>
+  <div class="paso"><div class="n">2</div><div><h3>Respuesta inmediata</h3><p>En segundos: información del servicio y botón directo a su WhatsApp.</p></div></div>
+  <div class="paso"><div class="n">3</div><div><h3>WhatsApp ordenado</h3><p>Catálogo, respuestas rápidas y etiquetas para seguir cada cotización.</p></div></div>
+  <div class="paso"><div class="n">4</div><div><h3>Hora y reseña</h3><p>Se agenda por WhatsApp y, al terminar, se pide la reseña en Google.</p></div></div>
+  <div style="margin-top:5mm"><span class="kw">INTERIOR</span><span class="kw">CERÁMICO</span><span class="kw">WRAP</span><span class="kw">PRECIO</span><span class="kw">AGENDAR</span></div>
+  <p class="note">Funciona 24/7, también fuera del horario del taller. <strong>Activa el Día 24; WhatsApp completo el Día 26.</strong></p>
+  <div class="foot"><span>Santiago Detailing — Propuesta O2Digital</span><span class="no">09 / 18</span></div>
+</div>
+
+<!-- 10 GOOGLE -->
+<div class="slide">
+  <div class="stop"><span class="sec">Google y posicionamiento</span><img class="o2" src="assets/logo-o2digital.svg"></div>
+  <h2>Visible en el momento <em>de la búsqueda</em></h2>
+  <p class="clabel">Perfil de Empresa de Google</p>
+  <ul>
+    <li>Ficha completa: dirección, horario, teléfono, servicios y enlace web</li>
+    <li>Fotos reales del taller, actualizadas cada mes</li>
+  </ul>
+  <p class="clabel" style="margin-top:6mm">Reseñas sistemáticas</p>
+  <ul><li>QR en el taller + mensaje automático post-servicio: reseña en 20 segundos</li></ul>
+  <p class="clabel" style="margin-top:6mm">SEO local</p>
+  <ul>
+    <li>Datos estructurados del negocio en la web (resultados enriquecidos)</li>
+    <li>Textos para búsquedas reales: “detailing Santiago”, “sellado cerámico”</li>
+    <li><strong>Meses 2–3:</strong> una página por servicio, con foto real y contacto</li>
+  </ul>
+  <p class="note">El posicionamiento orgánico crece mes a mes y <strong>reduce la dependencia de la publicidad</strong> con el tiempo.</p>
+  <div class="foot"><span>Santiago Detailing — Propuesta O2Digital</span><span class="no">10 / 18</span></div>
+</div>
+
+<!-- 11 META ADS -->
+<div class="slide">
+  <div class="stop"><span class="sec">Publicidad pagada</span><img class="o2" src="assets/logo-o2digital.svg"></div>
+  <h2>Meta Ads desde el mes 2: <em>prueba medida, no gasto a ciegas</em></h2>
+  <p class="clabel">Cómo se ejecuta la prueba</p>
+  <ul>
+    <li>Objetivo único: <strong>conversaciones en WhatsApp</strong>, no “me gusta”</li>
+    <li>Audiencia local: radio de 10 km desde Sierra Bella 1552</li>
+    <li>Anuncios con piezas profesionales y video real del taller</li>
+    <li>Presupuesto pagado por usted <strong>directo a Meta</strong>, desde su cuenta</li>
+  </ul>
+  <p class="clabel" style="margin-top:6mm">Reglas de decisión</p>
+  <ul>
+    <li>Medimos costo por conversación y por servicio agendado</li>
+    <li>Si no funciona, <strong>se pausa y se corrige</strong>: no se sigue gastando</li>
+    <li>Si funciona, crece de a poco (+20% semanal)</li>
+  </ul>
+  <p class="note">Parte en el mes 2, cuando web y automatización ya convierten. Sin ese sistema detrás, la pauta es gasto; con sistema, es inversión.</p>
+  <div class="foot"><span>Santiago Detailing — Propuesta O2Digital</span><span class="no">11 / 18</span></div>
+</div>
+
+<!-- 12 CRONOGRAMA 0-14 -->
+<div class="slide">
+  <div class="stop"><span class="sec">Cronograma · Días 0–14</span><img class="o2" src="assets/logo-o2digital.svg"></div>
+  <h2>Plazos precisos: <em>días 0 a 14</em></h2>
+  <div class="hit"><div class="d">Día 0<small>Pago</small></div><p><strong>Abono $100.000</strong> (50% Mes 1) y kickoff en 48 hrs.</p></div>
+  <div class="hit"><div class="d">Días 2–5<small>Web</small></div><p>Diseño visual y contratación de <strong>dominio + hosting a su nombre</strong>. Primera versión el Día 5.</p></div>
+  <div class="hit"><div class="d">Día 12<small>Hito</small></div><p><strong>Web publicada</strong> en su dominio oficial + entrega de accesos.</p></div>
+  <div class="hit"><div class="d">Día 14<small>Pago</small></div><p><strong>Saldo $100.000</strong> del Mes 1, con la web ya en línea. Ficha de Google activa.</p></div>
+  <p class="note">Su participación: aprobar el diseño en ≤48 hrs y enviarnos fotos del taller. Si una aprobación se atrasa, la entrega se desplaza en igual medida y se le avisa el mismo día.</p>
+  <div class="foot"><span>Santiago Detailing — Propuesta O2Digital</span><span class="no">12 / 18</span></div>
+</div>
+
+<!-- 13 CRONOGRAMA 15-90 -->
+<div class="slide">
+  <div class="stop"><span class="sec">Cronograma · Días 15–90</span><img class="o2" src="assets/logo-o2digital.svg"></div>
+  <h2>Plazos precisos: <em>días 15 a 90</em></h2>
+  <div class="hit"><div class="d">Día 21<small>Marca</small></div><p>Manual de línea gráfica entregado (PDF + plantillas editables).</p></div>
+  <div class="hit"><div class="d">Día 24<small>Hito</small></div><p><strong>Automatización de Instagram activa</strong>, probada hacia WhatsApp.</p></div>
+  <div class="hit"><div class="d">Día 26<small>WhatsApp</small></div><p>WhatsApp Business completo: catálogo, respuestas rápidas y etiquetas.</p></div>
+  <div class="hit"><div class="d">Día 28<small>Hito</small></div><p>QR de reseñas instalado + <strong>primer reporte</strong> de indicadores.</p></div>
+  <div class="hit"><div class="d">Mes 2<small>Pauta</small></div><p>Parrilla mensual en régimen, páginas por servicio y <strong>test de Meta Ads</strong>.</p></div>
+  <div class="hit"><div class="d">Mes 3<small>Revisión</small></div><p>Decisión de pauta con datos (escalar o corregir) y plan trimestral siguiente.</p></div>
+  <div class="foot"><span>Santiago Detailing — Propuesta O2Digital</span><span class="no">13 / 18</span></div>
+</div>
+
+<!-- 14 MES A MES -->
+<div class="slide">
+  <div class="stop"><span class="sec">Servicio mensual permanente</span><img class="o2" src="assets/logo-o2digital.svg"></div>
+  <h2>Qué se entrega <em>mes a mes</em></h2>
+  <ul>
+    <li><strong>Día 1 — Reporte de 1 página:</strong> consultas, alcance, pieza destacada y reseñas</li>
+    <li><strong>Días 3–5 — Parrilla del mes siguiente:</strong> fecha, formato, tema y hora de cada pieza</li>
+    <li><strong>Viernes — Material suyo:</strong> 3–5 fotos o clips reales del taller</li>
+    <li><strong>4× semana — Publicaciones:</strong> 16 piezas/mes diseñadas, redactadas y programadas</li>
+    <li><strong>4–5 días/semana — Stories</strong> de proceso con llamado a WhatsApp</li>
+    <li><strong>Continuo —</strong> automatización 24/7, web segura y respaldada, reseña por servicio</li>
+  </ul>
+  <p class="note">Reunión mensual de 15–30 minutos para revisar el reporte y acordar las promociones del mes siguiente.</p>
+  <div class="foot"><span>Santiago Detailing — Propuesta O2Digital</span><span class="no">14 / 18</span></div>
+</div>
+
+<!-- 15 CALENDARIO DE PAGOS -->
+<div class="slide">
+  <div class="stop"><span class="sec">Calendario de pagos e hitos</span><img class="o2" src="assets/logo-o2digital.svg"></div>
+  <h2>Cómo se paga, <em>y qué recibe a cambio</em></h2>
+  <div class="hit"><div class="d">Día 0<small>Pago</small></div><div><span class="monto">$100.000</span><p><strong>Abono de inicio</strong> (50% Mes 1). Activa kickoff y contratación de dominio/hosting.</p></div></div>
+  <div class="hit"><div class="d">Día 12<small>Hito</small></div><div><p><strong>Web publicada</strong> en su dominio oficial, con accesos entregados.</p></div></div>
+  <div class="hit"><div class="d">Día 14<small>Pago</small></div><div><span class="monto">$100.000</span><p><strong>Saldo del Mes 1</strong>, con la web ya publicada y operativa.</p></div></div>
+  <div class="hit"><div class="d">Día 28<small>Hito</small></div><div><p><strong>Sistema completo:</strong> automatización activa y primer reporte.</p></div></div>
+  <div class="hit"><div class="d">Día 30<small>Pago</small></div><div><span class="monto">$200.000</span><p><strong>Mensualidad Mes 2.</strong> Parrilla en marcha y preparación del test de Meta Ads.</p></div></div>
+  <div class="hit"><div class="d">Día 60<small>Pago</small></div><div><span class="monto">$200.000</span><p><strong>Mensualidad Mes 3.</strong> Luego $200.000 cada 30 días, en régimen.</p></div></div>
+  <p class="note">Cada pago tiene su entrega asociada: <strong>no paga el saldo sin ver la web funcionando.</strong> Datos de transferencia en las págs. 16–17.</p>
+  <div class="foot"><span>Santiago Detailing — Propuesta O2Digital</span><span class="no">15 / 18</span></div>
+</div>
+
+<!-- 16 INVERSIÓN + DATOS -->
+<div class="slide">
+  <div class="stop"><span class="sec">Inversión</span><img class="o2" src="assets/logo-o2digital.svg"></div>
+  <h2>Un plan mensual. <em>Sin costos ocultos.</em></h2>
+  <p class="big">$200.000 <small>CLP / mes</small></p>
+  <p style="margin-top:3mm;font-size:12pt">La referencia simple: <strong>con 2 servicios generados por este sistema al mes, el plan se paga prácticamente solo.</strong> Todo lo demás es crecimiento.</p>
+  <p class="clabel" style="margin-top:6mm">Incluye el plan</p>
+  <ul>
+    <li>Web WordPress + mantención, seguridad y respaldos</li>
+    <li>Línea gráfica, manual de marca y plantillas</li>
+    <li>16 piezas mensuales de Instagram + stories</li>
+    <li>Automatización IG + WhatsApp Business</li>
+    <li>Google, reseñas, SEO local y reportes</li>
+    <li>Configuración y gestión del test de Meta Ads (mes 2)</li>
+  </ul>
+  <div class="foot"><span>Santiago Detailing — Propuesta O2Digital</span><span class="no">16 / 18</span></div>
+</div>
+
+<!-- 16B DATOS Y CONDICIONES -->
+<div class="slide">
+  <div class="stop"><span class="sec">Datos y condiciones</span><img class="o2" src="assets/logo-o2digital.svg"></div>
+  <h2>Dónde transferir, <em>cómo partimos</em></h2>
+  <div class="box" style="margin-top:0">
+    <p class="clabel" style="margin-bottom:1mm">Datos para transferir — O2Digital</p>
+    <dl>
+      <div><dt>Titular / RUT</dt><dd>Andrés Ignacio Orozco Lazcano · 19.410.044-2</dd></div>
+      <div><dt>Banco / Tipo de cuenta</dt><dd>Mercado Pago · Cuenta Vista</dd></div>
+      <div><dt>Número de cuenta</dt><dd>1075261749</dd></div>
+      <div><dt>Correo</dt><dd>dresor.oz@gmail.com</dd></div>
+      <div><dt>Referencia</dt><dd>Abono Santiago Detailing — Mes 1</dd></div>
+    </dl>
+  </div>
+  <ul style="margin-top:5mm">
+    <li><strong>Abono inicial $100.000</strong> al aprobar; saldo $100.000 el Día 14 (pág. 12)</li>
+    <li>Enviar comprobante por correo o WhatsApp: <strong>kickoff en 48 hrs</strong></li>
+    <li>Factura electrónica · término con 30 días de aviso, sin penalidad</li>
+    <li><strong>No incluye</strong> (directo al proveedor, a su nombre): dominio .cl, hosting y pauta Meta</li>
+  </ul>
+  <div class="foot"><span>Santiago Detailing — Propuesta O2Digital</span><span class="no">17 / 18</span></div>
+</div>
+
+<!-- 17 CIERRE -->
+<div class="slide">
+  <div class="stop"><span class="sec">Próximos pasos</span><img class="o2" src="assets/logo-o2digital.svg"></div>
+  <h2>Arranquemos <em>esta semana.</em></h2>
+  <div class="paso"><div class="n">1</div><div><h3>Aprobar</h3><p>Esta propuesta y la primera versión de diseño del sitio.</p></div></div>
+  <div class="paso"><div class="n">2</div><div><h3>Partir</h3><p>Abono de <strong>$100.000</strong> y reunión de kickoff en 48 hrs.</p></div></div>
+  <div class="paso"><div class="n">3</div><div><h3>Ver resultados</h3><p>Web el Día 12 · sistema completo el Día 28 · primer reporte el Día 28.</p></div></div>
+  <figure class="fig" style="width:64%;margin-left:auto;margin-right:auto"><img src="assets/hero.jpg" alt="Auto con acabado espejo bajo las luces del taller"></figure>
+  <p style="margin-top:4mm;font-size:12pt;line-height:1.65">Atentamente,<br><strong style="color:var(--ink)">O2Digital — Soluciones Digitales</strong><br><span style="color:var(--muted)">Web · Marca · Automatización · Crecimiento</span></p>
+  <p class="note">Vigencia: 30 días. Plazos según cronograma (págs. 12–13), desde accesos, fotos y aprobaciones.</p>
+  <div class="foot"><img class="sd" src="assets/logo-santiago.png" alt="Santiago Detailing"><span class="no">18 / 18</span></div>
+</div>
+
+<script>
+/* Autochequeo de desborde: abrir con ?check (reporte en el DOM, para validación) */
+if(location.search.indexOf('check')>-1){
+  var rep=[];
+  document.querySelectorAll('.slide').forEach(function(sl,i){
+    var over=sl.scrollHeight-sl.clientHeight;
+    rep.push('SLIDE '+(i+1)+': '+(over>3?'OVERFLOW +'+over+'px':'OK'));
+  });
+  var pre=document.createElement('pre'); pre.id='check-report'; pre.textContent=rep.join('\n');
+  document.body.appendChild(pre);
+}
+</script>
+</body>
+</html>

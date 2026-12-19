@@ -1,0 +1,887 @@
+<!DOCTYPE html>
+<html lang="es-CL" data-bs-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <title>Santiago Detailing — Estética Automotriz de Precisión en Santiago</title>
+  <meta name="description" content="Especialistas en estética automotriz en Sierra Bella 1552, Santiago. Detailing interior desde $99.000 City car (+$990 lavado exterior), detailing exterior, sellado cerámico, wrapping y mantención automotriz." />
+  <meta name="theme-color" content="#090D12" />
+
+  <!-- Tipografías corporativas definidas en linea-grafica/tokens.css -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+
+  <!-- Base técnica: Bootstrap 5.3.3 -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous" />
+
+  <!-- Sistema de tokens corporativos + hoja bespoke del atelier -->
+  <link rel="stylesheet" href="../linea-grafica/tokens.css" />
+  <link rel="stylesheet" href="./styles.css" />
+
+  <!-- Schema JSON-LD SEO Local -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "AutoRepair",
+    "name": "Santiago Detailing",
+    "slogan": "Porque los detalles importan",
+    "description": "Especialistas en estética automotriz: detailing interior y exterior, sellado cerámico, wrapping y mantención automotriz en Santiago.",
+    "telephone": "+56942687175",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "Sierra Bella 1552",
+      "addressLocality": "Santiago",
+      "addressRegion": "Región Metropolitana",
+      "addressCountry": "CL"
+    },
+    "openingHours": "Mo-Sa 10:00-19:00",
+    "sameAs": [
+      "https://www.instagram.com/santiagodetailingcl/"
+    ]
+  }
+  </script>
+</head>
+<body class="sd-body">
+  <a class="sd-skip-link" href="#contenido-principal">Saltar al contenido principal</a>
+
+  <!-- WP-BLOCK: santiago-detailing/site-header -->
+  <header class="sd-header sticky-top" data-wp-section="header">
+    <nav class="navbar navbar-expand-lg py-0" aria-label="Navegación principal">
+      <div class="container sd-container">
+        <a class="sd-brand d-inline-flex align-items-center gap-2 gap-sm-3 text-decoration-none" href="#inicio" aria-label="Santiago Detailing — Inicio">
+          <span class="sd-brand-emblem">
+            <img src="../linea-grafica/assets/logo-web.png" alt="Escudo Santiago Detailing" width="42" height="42" />
+          </span>
+          <span class="sd-brand-text d-flex flex-column">
+            <span class="sd-brand-name">SANTIAGO</span>
+            <span class="sd-brand-sub">DETAILING</span>
+          </span>
+        </a>
+
+        <!-- Navegación Desktop -->
+        <div class="d-none d-lg-flex align-items-center gap-4 ms-auto">
+          <ul class="navbar-nav flex-row gap-4 sd-nav-list">
+            <li class="nav-item"><a class="nav-link sd-nav-link" href="#servicios">Servicios</a></li>
+            <li class="nav-item"><a class="nav-link sd-nav-link" href="#cotizador">Cotizador</a></li>
+            <li class="nav-item"><a class="nav-link sd-nav-link" href="#antes-despues">Antes y después</a></li>
+            <li class="nav-item"><a class="nav-link sd-nav-link" href="#proceso">Proceso</a></li>
+            <li class="nav-item"><a class="nav-link sd-nav-link" href="#ubicacion">Ubicación</a></li>
+          </ul>
+          <a class="btn sd-btn-whatsapp sd-btn-sm" href="https://wa.me/56942687175?text=Hola%20Santiago%20Detailing%2C%20quiero%20cotizar%20un%20servicio%20para%20mi%20auto." target="_blank" rel="noopener noreferrer">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.52 3.48A11.86 11.86 0 0 0 12.06 0C5.49 0 .14 5.35.14 11.92c0 2.1.55 4.15 1.59 5.96L0 24l6.29-1.65a11.87 11.87 0 0 0 5.77 1.47h.01c6.57 0 11.92-5.35 11.92-11.92 0-3.18-1.24-6.17-3.47-8.42Zm-8.46 18.33h-.01a9.87 9.87 0 0 1-5.04-1.38l-.36-.21-3.73.98.99-3.64-.24-.37a9.87 9.87 0 0 1-1.52-5.27c0-5.46 4.44-9.9 9.91-9.9 2.65 0 5.13 1.03 7 2.9a9.83 9.83 0 0 1 2.9 7.01c0 5.46-4.44 9.88-9.9 9.88Zm5.43-7.41c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.17-.17.2-.35.22-.65.07-.3-.15-1.26-.46-2.4-1.48-.89-.79-1.49-1.77-1.66-2.07-.17-.3-.02-.46.13-.61.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.07-.15-.67-1.61-.92-2.2-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.79.37-.27.3-1.04 1.02-1.04 2.48s1.07 2.88 1.22 3.08c.15.2 2.1 3.2 5.08 4.49.71.31 1.26.49 1.69.63.71.23 1.36.2 1.87.12.57-.09 1.76-.72 2.01-1.41.25-.7.25-1.29.17-1.41-.07-.12-.27-.2-.57-.35Z"/></svg>
+            <span>Agendar hora</span>
+          </a>
+        </div>
+
+        <!-- Trigger Offcanvas Móvil -->
+        <button class="sd-menu-toggle d-lg-none" type="button" data-bs-toggle="offcanvas" data-bs-target="#sdMobileNav" aria-controls="sdMobileNav" aria-label="Abrir menú de navegación">
+          <span class="sd-menu-bars" aria-hidden="true">
+            <span></span>
+            <span></span>
+          </span>
+          <span class="sd-menu-label">Menú</span>
+        </button>
+      </div>
+    </nav>
+  </header>
+
+  <!-- Bootstrap Offcanvas Navigation (Mobile-First) -->
+  <div class="offcanvas offcanvas-end sd-offcanvas" tabindex="-1" id="sdMobileNav" aria-labelledby="sdMobileNavLabel">
+    <div class="offcanvas-header sd-offcanvas-header">
+      <div class="d-flex align-items-center gap-2" id="sdMobileNavLabel">
+        <span class="sd-brand-emblem sd-brand-emblem--sm">
+          <img src="../linea-grafica/assets/logo-web.png" alt="Santiago Detailing" width="32" height="32" />
+        </span>
+        <span class="sd-brand-name fs-6">SANTIAGO DETAILING</span>
+      </div>
+      <button type="button" class="sd-offcanvas-close" data-bs-dismiss="offcanvas" aria-label="Cerrar menú">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M18 6 6 18M6 6l12 12"/></svg>
+      </button>
+    </div>
+    <div class="offcanvas-body d-flex flex-column justify-content-between pt-4 pb-4">
+      <nav aria-label="Menú móvil">
+        <ul class="list-unstyled sd-mobile-links mb-0">
+          <li><a class="sd-mobile-link" href="#servicios" data-bs-dismiss="offcanvas"><span>Servicios</span><span class="sd-mono-muted">01</span></a></li>
+          <li><a class="sd-mobile-link" href="#cotizador" data-bs-dismiss="offcanvas"><span>Cotizador rápido</span><span class="sd-mono-muted">02</span></a></li>
+          <li><a class="sd-mobile-link" href="#antes-despues" data-bs-dismiss="offcanvas"><span>Antes y después</span><span class="sd-mono-muted">03</span></a></li>
+          <li><a class="sd-mobile-link" href="#proceso" data-bs-dismiss="offcanvas"><span>Proceso en taller</span><span class="sd-mono-muted">04</span></a></li>
+          <li><a class="sd-mobile-link" href="#faq" data-bs-dismiss="offcanvas"><span>Preguntas frecuentes</span><span class="sd-mono-muted">05</span></a></li>
+          <li><a class="sd-mobile-link" href="#ubicacion" data-bs-dismiss="offcanvas"><span>Ubicación y contacto</span><span class="sd-mono-muted">06</span></a></li>
+        </ul>
+      </nav>
+
+      <div class="sd-offcanvas-footer mt-4 pt-4">
+        <div class="sd-studio-meta mb-3">
+          <div>Sierra Bella 1552, Santiago</div>
+          <div class="sd-mono-muted">Lun a Sáb · 10:00 a 19:00 hrs</div>
+          <div class="sd-mono-muted">+56 9 4268 7175 · @santiagodetailingcl</div>
+        </div>
+        <a class="btn sd-btn-whatsapp w-100 justify-content-center" href="https://wa.me/56942687175?text=Hola%20Santiago%20Detailing%2C%20quiero%20agendar%20una%20evaluaci%C3%B3n%20en%20Sierra%20Bella%201552." target="_blank" rel="noopener noreferrer">
+          Cotizar por WhatsApp
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <main id="contenido-principal">
+
+    <!-- WP-BLOCK: santiago-detailing/hero-studio -->
+    <section id="inicio" class="sd-hero" data-wp-section="hero">
+      <!-- Video de fondo local en loop (reemplazable en 1 paso por video real del taller en assets/hero-studio.mp4) -->
+      <div class="sd-hero-media" aria-hidden="true">
+        <video
+          id="sdHeroVideo"
+          class="sd-hero-video"
+          autoplay
+          muted
+          loop
+          playsinline
+          preload="metadata"
+          poster="./assets/hero-poster.png"
+        >
+          <source src="./assets/hero-studio.mp4" type="video/mp4" />
+        </video>
+        <div class="sd-hero-scrim"></div>
+        <div class="sd-hero-gridlines"></div>
+      </div>
+
+      <div class="container sd-container sd-hero-inner">
+        <div class="row g-4 g-lg-5 align-items-end">
+          <div class="col-12 col-lg-8">
+            <p class="sd-hero-loc mb-3">
+              <span class="sd-status-dot" aria-hidden="true"></span>
+              Sierra Bella 1552, Santiago
+              <span class="sd-sep" aria-hidden="true">/</span>
+              <span class="sd-mono-inline">10:00 a 19:00 hrs</span>
+            </p>
+
+            <h1 class="sd-hero-title mb-3">
+              Porque los detalles importan.
+            </h1>
+
+            <p class="sd-hero-lead mb-4">
+              Taller especializado en estética automotriz en Santiago. Detailing interior y exterior, sellado cerámico, cambio de color con wrapping y mantención automotriz bajo iluminación de inspección.
+            </p>
+
+            <div class="d-flex flex-column flex-sm-row gap-3">
+              <a class="btn sd-btn-whatsapp sd-btn-lg justify-content-center" href="https://wa.me/56942687175?text=Hola%20Santiago%20Detailing%2C%20vi%20su%20sitio%20web%20y%20quiero%20cotizar%20para%20mi%20veh%C3%ADculo." target="_blank" rel="noopener noreferrer">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.52 3.48A11.86 11.86 0 0 0 12.06 0C5.49 0 .14 5.35.14 11.92c0 2.1.55 4.15 1.59 5.96L0 24l6.29-1.65a11.87 11.87 0 0 0 5.77 1.47h.01c6.57 0 11.92-5.35 11.92-11.92 0-3.18-1.24-6.17-3.47-8.42Zm-8.46 18.33h-.01a9.87 9.87 0 0 1-5.04-1.38l-.36-.21-3.73.98.99-3.64-.24-.37a9.87 9.87 0 0 1-1.52-5.27c0-5.46 4.44-9.9 9.91-9.9 2.65 0 5.13 1.03 7 2.9a9.83 9.83 0 0 1 2.9 7.01c0 5.46-4.44 9.88-9.9 9.88Zm5.43-7.41c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.17-.17.2-.35.22-.65.07-.3-.15-1.26-.46-2.4-1.48-.89-.79-1.49-1.77-1.66-2.07-.17-.3-.02-.46.13-.61.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.07-.15-.67-1.61-.92-2.2-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.79.37-.27.3-1.04 1.02-1.04 2.48s1.07 2.88 1.22 3.08c.15.2 2.1 3.2 5.08 4.49.71.31 1.26.49 1.69.63.71.23 1.36.2 1.87.12.57-.09 1.76-.72 2.01-1.41.25-.7.25-1.29.17-1.41-.07-.12-.27-.2-.57-.35Z"/></svg>
+                <span>Cotizar por WhatsApp</span>
+              </a>
+              <a class="btn sd-btn-chrome sd-btn-lg justify-content-center" href="#cotizador">
+                Calcular estimado
+              </a>
+            </div>
+          </div>
+
+          <!-- Placa destacada asimétrica (Campaña real Detailing Interior) -->
+          <div class="col-12 col-lg-4">
+            <aside class="sd-hero-plate" aria-label="Promoción destacada Detailing Interior">
+              <div class="sd-plate-top d-flex justify-content-between align-items-baseline mb-2">
+                <span class="sd-plate-tag">Tarifa destacada</span>
+                <span class="sd-mono-strike">$139.990</span>
+              </div>
+              <div class="sd-plate-title">Detailing Interior</div>
+              <div class="sd-plate-price-row d-flex align-items-baseline gap-2 my-2">
+                <span class="sd-plate-from">Desde</span>
+                <span class="sd-plate-price">$99.000</span>
+                <span class="sd-plate-unit">City car</span>
+              </div>
+              <p class="sd-plate-addon mb-3">
+                Agrega lavado exterior por <strong class="sd-mono-inline">$990</strong> adicionales.
+              </p>
+              <a class="sd-plate-link" href="#cotizador" data-select-service="interior" data-select-addon="true">
+                Cotizar esta promoción
+              </a>
+            </aside>
+          </div>
+        </div>
+
+        <!-- Franja inferior de precisión + control de video -->
+        <div class="sd-hero-footer mt-5 pt-4 d-flex flex-wrap align-items-center justify-content-between gap-3">
+          <div class="sd-hero-specs d-flex flex-wrap gap-3 gap-md-4">
+            <span><strong>4 líneas</strong> de servicio en taller</span>
+            <span><strong>@santiagodetailingcl</strong></span>
+            <span class="sd-mono-inline">+56 9 4268 7175</span>
+          </div>
+
+          <button
+            id="sdVideoToggle"
+            class="sd-video-toggle"
+            type="button"
+            aria-pressed="false"
+            aria-label="Pausar video de fondo"
+          >
+            <svg class="sd-icon-pause" width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><rect x="6" y="4" width="4" height="16"/><rect x="14" y="4" width="4" height="16"/></svg>
+            <svg class="sd-icon-play d-none" width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><polygon points="6,4 20,12 6,20"/></svg>
+            <span class="sd-video-toggle-text">Pausar ambiente</span>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- WP-BLOCK: santiago-detailing/services-catalog -->
+    <section id="servicios" class="sd-section sd-section-surface" data-wp-section="services">
+      <div class="container sd-container">
+        <div class="row g-4 g-lg-5">
+          <!-- Columna izquierda sticky en desktop -->
+          <div class="col-12 col-lg-4">
+            <div class="sd-sticky-lg">
+              <h2 class="sd-section-title mb-3">Cuatro disciplinas, un mismo estándar de taller</h2>
+              <p class="sd-section-lead mb-4">
+                Cada vehículo pasa por diagnóstico visual antes de intervenir pintura, tapiz o mecánica. Sin paquetes inflados: eliges lo que tu auto necesita hoy.
+              </p>
+
+              <!-- Índice rápido desktop -->
+              <nav class="d-none d-lg-block sd-service-index" aria-label="Índice de servicios">
+                <a href="#srv-interior" class="sd-index-link"><span>Detailing Interior</span><span class="sd-mono-muted">Desde $99.000</span></a>
+                <a href="#srv-exterior" class="sd-index-link"><span>Detailing Exterior</span><span class="sd-mono-muted">Cerámico y pulido</span></a>
+                <a href="#srv-wrapping" class="sd-index-link"><span>Wrapping</span><span class="sd-mono-muted">Cambio de color</span></a>
+                <a href="#srv-mantencion" class="sd-index-link"><span>Mantención Automotriz</span><span class="sd-mono-muted">Mecánica básica</span></a>
+              </nav>
+            </div>
+          </div>
+
+          <!-- Columna derecha: Placas arquitectónicas (cero tarjetas SaaS genéricas) -->
+          <div class="col-12 col-lg-8">
+            <div class="sd-service-ledger">
+
+              <!-- 1. Detailing Interior -->
+              <article id="srv-interior" class="sd-service-plate sd-service-plate--featured">
+                <div class="row g-3 align-items-start">
+                  <div class="col-12 col-md-8">
+                    <div class="d-flex flex-wrap align-items-center gap-2 mb-2">
+                      <h3 class="sd-plate-heading mb-0">Detailing Interior</h3>
+                      <span class="sd-spec-badge sd-spec-badge--accent">Promo activa</span>
+                    </div>
+                    <p class="sd-plate-desc mb-3">
+                      Limpieza profunda de cabina para devolver frescura, textura mate original y sanitización completa en tapices y plásticos.
+                    </p>
+                  </div>
+                  <div class="col-12 col-md-4 text-md-end">
+                    <div class="sd-price-block">
+                      <span class="sd-mono-strike d-block">Antes $139.990</span>
+                      <span class="sd-price-main">$99.000</span>
+                      <span class="sd-price-meta d-block">Desde · City car</span>
+                    </div>
+                  </div>
+                </div>
+
+                <ul class="sd-spec-list row row-cols-1 row-cols-sm-2 g-2 list-unstyled my-3">
+                  <li>Lavado profundo de alfombra</li>
+                  <li>Lavado y extracción en asientos</li>
+                  <li>Limpieza cuidadosa de techo</li>
+                  <li>Limpieza e hidratación de plásticos</li>
+                </ul>
+
+                <div class="sd-plate-bar d-flex flex-column flex-sm-row align-items-sm-center justify-content-between gap-3 pt-3">
+                  <span class="sd-addon-note">Adicional opcional: <strong>lavado exterior por $990</strong></span>
+                  <a href="#cotizador" class="sd-inline-action" data-select-service="interior" data-select-addon="true">
+                    Cotizar Detailing Interior
+                  </a>
+                </div>
+              </article>
+
+              <!-- 2. Detailing Exterior -->
+              <article id="srv-exterior" class="sd-service-plate">
+                <div class="row g-3 align-items-start">
+                  <div class="col-12 col-md-8">
+                    <h3 class="sd-plate-heading mb-2">Detailing Exterior</h3>
+                    <p class="sd-plate-desc mb-3">
+                      Descontaminación, corrección visual y protección hidrofóbica diseñada para resistir el clima y la radiación de Santiago.
+                    </p>
+                  </div>
+                  <div class="col-12 col-md-4 text-md-end">
+                    <div class="sd-price-block">
+                      <span class="sd-price-sub">Evaluación en cabina</span>
+                      <span class="sd-price-meta d-block">Según tamaño y estado</span>
+                    </div>
+                  </div>
+                </div>
+
+                <ul class="sd-spec-list row row-cols-1 row-cols-sm-2 g-2 list-unstyled my-3">
+                  <li>Lavado pro descontaminado</li>
+                  <li>Limpieza detallada de motor</li>
+                  <li>Sellado cerámico de pintura</li>
+                  <li>Sellado hidrofóbico de vidrios</li>
+                  <li>Pulido y restauración de focos</li>
+                </ul>
+
+                <div class="sd-plate-bar d-flex flex-column flex-sm-row align-items-sm-center justify-content-between gap-3 pt-3">
+                  <span class="sd-mono-muted">Brillo profundo + protección UV</span>
+                  <a href="#cotizador" class="sd-inline-action" data-select-service="exterior">
+                    Cotizar Detailing Exterior
+                  </a>
+                </div>
+              </article>
+
+              <!-- 3. Wrapping -->
+              <article id="srv-wrapping" class="sd-service-plate">
+                <div class="row g-3 align-items-start">
+                  <div class="col-12 col-md-8">
+                    <div class="d-flex flex-wrap align-items-center gap-2 mb-2">
+                      <h3 class="sd-plate-heading mb-0">Wrapping</h3>
+                      <span class="sd-spec-badge">Mismo auto. Nuevo estilo.</span>
+                    </div>
+                    <p class="sd-plate-desc mb-3">
+                      Cambio de color completo o por piezas con vinilo automotriz de alto conformado. Renueva la estética sin alterar la pintura de fábrica.
+                    </p>
+                  </div>
+                  <div class="col-12 col-md-4 text-md-end">
+                    <div class="sd-price-block">
+                      <span class="sd-price-sub">Cotización a medida</span>
+                      <span class="sd-price-meta d-block">Color, acabado y metraje</span>
+                    </div>
+                  </div>
+                </div>
+
+                <ul class="sd-spec-list row row-cols-1 row-cols-sm-2 g-2 list-unstyled my-3">
+                  <li>Acabados gloss, satinado y mate</li>
+                  <li>Protege la pintura original</li>
+                  <li>Reversible y sin repintado</li>
+                  <li>Terminaciones en bordes y pliegues</li>
+                </ul>
+
+                <div class="sd-plate-bar d-flex flex-column flex-sm-row align-items-sm-center justify-content-between gap-3 pt-3">
+                  <span class="sd-mono-muted">Asesoría de catálogo de vinilos en taller</span>
+                  <a href="#cotizador" class="sd-inline-action" data-select-service="wrapping">
+                    Cotizar Wrapping
+                  </a>
+                </div>
+              </article>
+
+              <!-- 4. Mantención Automotriz -->
+              <article id="srv-mantencion" class="sd-service-plate">
+                <div class="row g-3 align-items-start">
+                  <div class="col-12 col-md-8">
+                    <h3 class="sd-plate-heading mb-2">Mantención Automotriz</h3>
+                    <p class="sd-plate-desc mb-3">
+                      Cuidado mecánico preventivo en el mismo lugar donde cuidas la estética de tu vehículo, con foco en claridad y repuestos adecuados.
+                    </p>
+                  </div>
+                  <div class="col-12 col-md-4 text-md-end">
+                    <div class="sd-price-block">
+                      <span class="sd-price-sub">Según pauta y modelo</span>
+                      <span class="sd-price-meta d-block">Diagnóstico transparente</span>
+                    </div>
+                  </div>
+                </div>
+
+                <ul class="sd-spec-list row row-cols-1 row-cols-sm-2 g-2 list-unstyled my-3">
+                  <li>Afinamiento preventivo</li>
+                  <li>Mecánica básica general</li>
+                  <li>Cambio de aceite de motor</li>
+                  <li>Reemplazo de filtros</li>
+                </ul>
+
+                <div class="sd-plate-bar d-flex flex-column flex-sm-row align-items-sm-center justify-content-between gap-3 pt-3">
+                  <span class="sd-mono-muted">Resuelve estética y pauta en una sola visita</span>
+                  <a href="#cotizador" class="sd-inline-action" data-select-service="mantencion">
+                    Cotizar Mantención
+                  </a>
+                </div>
+              </article>
+
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- WP-BLOCK: santiago-detailing/interactive-quoter -->
+    <section id="cotizador" class="sd-section" data-wp-section="quoter">
+      <div class="container sd-container">
+        <div class="row mb-4 mb-lg-5 align-items-end g-3">
+          <div class="col-12 col-lg-7">
+            <h2 class="sd-section-title mb-2">Cotizador rápido por tipo de vehículo</h2>
+            <p class="sd-section-lead mb-0">
+              Selecciona tu categoría y servicio para ver una referencia inmediata y enviar tu consulta lista a WhatsApp.
+            </p>
+          </div>
+          <div class="col-12 col-lg-5 text-lg-end">
+            <span class="sd-mono-muted">Respuesta directa en horario 10:00 a 19:00 hrs</span>
+          </div>
+        </div>
+
+        <div class="sd-quoter-shell row g-0">
+          <!-- Panel izquierdo: Controles táctiles -->
+          <div class="col-12 col-lg-7 sd-quoter-controls">
+            <!-- Paso A: Tipo de vehículo -->
+            <div class="mb-4">
+              <div class="sd-control-label mb-2">1. Tipo de vehículo</div>
+              <div class="row row-cols-2 row-cols-sm-4 g-2" role="radiogroup" aria-label="Tipo de vehículo">
+                <div class="col">
+                  <button type="button" class="sd-seg-btn is-active w-100" data-vehicle="city" aria-checked="true" role="radio">
+                    <svg width="34" height="16" viewBox="0 0 64 28" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M8 20h48M12 20l4-9 10-4h15l8 5 3 8"/><circle cx="19" cy="21" r="4"/><circle cx="46" cy="21" r="4"/></svg>
+                    <span>City Car</span>
+                  </button>
+                </div>
+                <div class="col">
+                  <button type="button" class="sd-seg-btn w-100" data-vehicle="sedan" aria-checked="false" role="radio">
+                    <svg width="38" height="16" viewBox="0 0 72 28" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M6 20h60M11 20l6-8 11-5h17l10 6 7 7"/><circle cx="20" cy="21" r="4"/><circle cx="52" cy="21" r="4"/></svg>
+                    <span>Sedán</span>
+                  </button>
+                </div>
+                <div class="col">
+                  <button type="button" class="sd-seg-btn w-100" data-vehicle="suv" aria-checked="false" role="radio">
+                    <svg width="38" height="16" viewBox="0 0 72 28" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M6 20h60M11 20l4-11 8-3h26l8 6 4 8"/><circle cx="20" cy="21" r="4.5"/><circle cx="52" cy="21" r="4.5"/></svg>
+                    <span>SUV</span>
+                  </button>
+                </div>
+                <div class="col">
+                  <button type="button" class="sd-seg-btn w-100" data-vehicle="camioneta" aria-checked="false" role="radio">
+                    <svg width="38" height="16" viewBox="0 0 74 28" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 20h64M9 20l4-10h19l6 5h26v5"/><circle cx="19" cy="21" r="4.5"/><circle cx="55" cy="21" r="4.5"/></svg>
+                    <span>Camioneta</span>
+                  </button>
+                </div>
+              </div>
+            </div>
+
+            <!-- Paso B: Línea de servicio -->
+            <div class="mb-4">
+              <div class="sd-control-label mb-2">2. Línea de servicio</div>
+              <div class="row row-cols-1 row-cols-sm-2 g-2" role="radiogroup" aria-label="Línea de servicio">
+                <div class="col">
+                  <button type="button" class="sd-service-opt is-active w-100 text-start" data-service="interior" aria-checked="true" role="radio">
+                    <span class="sd-opt-title">Detailing Interior</span>
+                    <span class="sd-opt-meta">Tapiz, alfombra, techo y plásticos</span>
+                  </button>
+                </div>
+                <div class="col">
+                  <button type="button" class="sd-service-opt w-100 text-start" data-service="exterior" aria-checked="false" role="radio">
+                    <span class="sd-opt-title">Detailing Exterior</span>
+                    <span class="sd-opt-meta">Lavado pro, cerámico, motor y focos</span>
+                  </button>
+                </div>
+                <div class="col">
+                  <button type="button" class="sd-service-opt w-100 text-start" data-service="wrapping" aria-checked="false" role="radio">
+                    <span class="sd-opt-title">Wrapping</span>
+                    <span class="sd-opt-meta">Cambio de color completo o parcial</span>
+                  </button>
+                </div>
+                <div class="col">
+                  <button type="button" class="sd-service-opt w-100 text-start" data-service="mantencion" aria-checked="false" role="radio">
+                    <span class="sd-opt-title">Mantención Automotriz</span>
+                    <span class="sd-opt-meta">Afinamiento, aceite, filtros y mecánica</span>
+                  </button>
+                </div>
+              </div>
+            </div>
+
+            <!-- Paso C: Adicional exclusivo Detailing Interior (+$990 lavado exterior) -->
+            <div id="sdAddonWrap" class="sd-addon-box mb-4">
+              <div class="form-check form-switch d-flex align-items-center justify-content-between gap-3 ps-0 mb-0">
+                <label class="form-check-label sd-addon-label" for="sdExteriorAddon">
+                  <span class="d-block fw-semibold">Sumar lavado exterior promocional</span>
+                  <span class="sd-mono-muted">+$990 CLP al agendar Detailing Interior</span>
+                </label>
+                <input class="form-check-input sd-switch ms-0" type="checkbox" role="switch" id="sdExteriorAddon" checked />
+              </div>
+            </div>
+
+            <!-- Paso D: Modelo opcional -->
+            <div>
+              <label for="sdVehicleModel" class="sd-control-label mb-2">3. Modelo y año (opcional)</label>
+              <input
+                type="text"
+                id="sdVehicleModel"
+                class="form-control sd-input"
+                placeholder="Ej: Suzuki Swift 2021, Mazda CX-5 2023..."
+                maxlength="80"
+                autocomplete="off"
+              />
+            </div>
+          </div>
+
+          <!-- Panel derecho: Resumen técnico + CTA WhatsApp -->
+          <div class="col-12 col-lg-5 sd-quoter-summary d-flex flex-column justify-content-between" aria-live="polite">
+            <div>
+              <div class="d-flex justify-content-between align-items-center mb-3 pb-2 sd-summary-head">
+                <span class="sd-mono-muted">Estimación referencial</span>
+                <span id="sdSummaryVehicle" class="sd-spec-badge">City Car</span>
+              </div>
+
+              <h3 id="sdSummaryTitle" class="sd-summary-title mb-1">Detailing Interior</h3>
+              <div id="sdSummaryPrice" class="sd-summary-price mb-1">$99.990</div>
+              <p id="sdSummaryNote" class="sd-summary-note mb-4">
+                Incluye tarifa promo City car ($99.000) + lavado exterior ($990). Antes $139.990.
+              </p>
+
+              <div class="sd-summary-meta mb-3">
+                <div class="d-flex justify-content-between py-2 sd-meta-row">
+                  <span class="sd-mono-muted">Tiempo estimado</span>
+                  <span id="sdSummaryTime" class="fw-medium">4 a 6 horas</span>
+                </div>
+                <div class="d-flex justify-content-between py-2 sd-meta-row">
+                  <span class="sd-mono-muted">Ubicación taller</span>
+                  <span class="fw-medium">Sierra Bella 1552</span>
+                </div>
+              </div>
+
+              <ul id="sdSummaryChecklist" class="sd-summary-list list-unstyled mb-4">
+                <li>Lavado profundo de alfombra y asientos</li>
+                <li>Limpieza de techo e hidratación de plásticos</li>
+                <li>Lavado exterior promocional (+$990)</li>
+              </ul>
+            </div>
+
+            <div>
+              <a
+                id="sdQuoterWaBtn"
+                class="btn sd-btn-whatsapp sd-btn-lg w-100 justify-content-center mb-2"
+                href="https://wa.me/56942687175"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.52 3.48A11.86 11.86 0 0 0 12.06 0C5.49 0 .14 5.35.14 11.92c0 2.1.55 4.15 1.59 5.96L0 24l6.29-1.65a11.87 11.87 0 0 0 5.77 1.47h.01c6.57 0 11.92-5.35 11.92-11.92 0-3.18-1.24-6.17-3.47-8.42Zm-8.46 18.33h-.01a9.87 9.87 0 0 1-5.04-1.38l-.36-.21-3.73.98.99-3.64-.24-.37a9.87 9.87 0 0 1-1.52-5.27c0-5.46 4.44-9.9 9.91-9.9 2.65 0 5.13 1.03 7 2.9a9.83 9.83 0 0 1 2.9 7.01c0 5.46-4.44 9.88-9.9 9.88Zm5.43-7.41c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.17-.17.2-.35.22-.65.07-.3-.15-1.26-.46-2.4-1.48-.89-.79-1.49-1.77-1.66-2.07-.17-.3-.02-.46.13-.61.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.07-.15-.67-1.61-.92-2.2-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.79.37-.27.3-1.04 1.02-1.04 2.48s1.07 2.88 1.22 3.08c.15.2 2.1 3.2 5.08 4.49.71.31 1.26.49 1.69.63.71.23 1.36.2 1.87.12.57-.09 1.76-.72 2.01-1.41.25-.7.25-1.29.17-1.41-.07-.12-.27-.2-.57-.35Z"/></svg>
+                <span>Enviar cotización por WhatsApp</span>
+              </a>
+              <p class="sd-summary-disclaimer mb-0 text-center">
+                Valor final confirmado tras inspección presencial o foto en taller.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- WP-BLOCK: santiago-detailing/before-after-comparator -->
+    <section id="antes-despues" class="sd-section sd-section-surface" data-wp-section="before-after">
+      <div class="container sd-container">
+        <div class="row g-3 align-items-end mb-4">
+          <div class="col-12 col-lg-6">
+            <h2 class="sd-section-title mb-2">Inspección Antes y Después</h2>
+            <p class="sd-section-lead mb-0">
+              Desliza el divisor o usa las flechas del teclado para comparar el nivel de terminación en cabina.
+            </p>
+          </div>
+          <div class="col-12 col-lg-6">
+            <ul class="nav sd-compare-tabs justify-content-lg-end gap-2" role="tablist" aria-label="Casos de comparación">
+              <li class="nav-item" role="presentation">
+                <button class="sd-tab-btn is-active" type="button" data-case="interior" role="tab" aria-selected="true">Cabina Interior</button>
+              </li>
+              <li class="nav-item" role="presentation">
+                <button class="sd-tab-btn" type="button" data-case="ceramico" role="tab" aria-selected="false">Sellado Cerámico</button>
+              </li>
+              <li class="nav-item" role="presentation">
+                <button class="sd-tab-btn" type="button" data-case="wrapping" role="tab" aria-selected="false">Wrapping</button>
+              </li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="sd-compare-frame">
+          <div
+            id="sdCompareStage"
+            class="sd-compare-stage"
+            style="--sd-split: 50%;"
+          >
+            <!-- Capa DESPUÉS (fondo completo) -->
+            <div class="sd-compare-layer sd-compare-after" id="sdCompareAfter" aria-hidden="true"></div>
+
+            <!-- Capa ANTES (recortada dinámicamente por --sd-split) -->
+            <div class="sd-compare-layer sd-compare-before" id="sdCompareBefore" aria-hidden="true"></div>
+
+            <!-- Etiquetas de estado -->
+            <span class="sd-compare-tag sd-compare-tag--before">Antes</span>
+            <span class="sd-compare-tag sd-compare-tag--after">Después</span>
+
+            <!-- Divisor interactivo arrastrable + teclado -->
+            <div
+              id="sdCompareHandle"
+              class="sd-compare-handle"
+              role="slider"
+              tabindex="0"
+              aria-label="Comparador antes y después"
+              aria-valuemin="5"
+              aria-valuemax="95"
+              aria-valuenow="50"
+              aria-valuetext="50 por ciento"
+            >
+              <span class="sd-compare-knob" aria-hidden="true">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m9 18-6-6 6-6M15 6l6 6-6 6"/></svg>
+              </span>
+            </div>
+          </div>
+
+          <div class="sd-compare-caption d-flex flex-column flex-md-row justify-content-between align-items-md-center gap-2">
+            <div>
+              <strong id="sdCompareTitle" class="text-light">Detailing Interior Completo</strong>
+              <span class="sd-sep" aria-hidden="true">/</span>
+              <span id="sdCompareDesc" class="sd-text-muted-inline">Extracción de manchas en asientos, limpieza de techo y plásticos con acabado mate de fábrica.</span>
+            </div>
+            <span class="sd-mono-muted flex-shrink-0">Arrastra o usa ← / →</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- WP-BLOCK: santiago-detailing/workflow-process -->
+    <section id="proceso" class="sd-section" data-wp-section="process">
+      <div class="container sd-container">
+        <div class="row mb-4 mb-lg-5">
+          <div class="col-12 col-lg-7">
+            <h2 class="sd-section-title mb-2">Cómo trabajamos en Sierra Bella 1552</h2>
+            <p class="sd-section-lead mb-0">
+              Un protocolo claro desde la recepción hasta la entrega, pensado para que sepas exactamente qué se le hace a tu auto.
+            </p>
+          </div>
+        </div>
+
+        <ol class="sd-process-grid row row-cols-1 row-cols-md-2 row-cols-xl-4 g-4 list-unstyled mb-0">
+          <li class="col">
+            <div class="sd-step h-100">
+              <div class="sd-step-num">01</div>
+              <h3 class="sd-step-title">Recepción e inspección</h3>
+              <p class="sd-step-desc mb-0">
+                Revisamos contigo el estado de pintura, tapiz o pauta mecánica bajo luz de estudio para definir el alcance exacto.
+              </p>
+            </div>
+          </li>
+          <li class="col">
+            <div class="sd-step h-100">
+              <div class="sd-step-num">02</div>
+              <h3 class="sd-step-title">Cotización cerrada</h3>
+              <p class="sd-step-desc mb-0">
+                Confirmas valor, adicionales (como el lavado exterior por $990) y hora de retiro antes de comenzar el trabajo.
+              </p>
+            </div>
+          </li>
+          <li class="col">
+            <div class="sd-step h-100">
+              <div class="sd-step-num">03</div>
+              <h3 class="sd-step-title">Ejecución en cabina</h3>
+              <p class="sd-step-desc mb-0">
+                Intervenimos con insumos pH neutro, maquinaria de extracción, selladores o vinilos aplicados con control de detalles.
+              </p>
+            </div>
+          </li>
+          <li class="col">
+            <div class="sd-step h-100">
+              <div class="sd-step-num">04</div>
+              <h3 class="sd-step-title">Control final y entrega</h3>
+              <p class="sd-step-desc mb-0">
+                Recorremos el vehículo punto por punto al entregar y te dejamos recomendaciones simples para prolongar el acabado.
+              </p>
+            </div>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- WP-BLOCK: santiago-detailing/faq-accordion -->
+    <section id="faq" class="sd-section sd-section-surface" data-wp-section="faq">
+      <div class="container sd-container">
+        <div class="row g-4 g-lg-5">
+          <div class="col-12 col-lg-4">
+            <h2 class="sd-section-title mb-3">Preguntas frecuentes</h2>
+            <p class="sd-section-lead mb-4">
+              Respuestas directas sobre tiempos, promociones y cuidados antes de agendar tu hora.
+            </p>
+            <a class="sd-inline-action" href="https://wa.me/56942687175?text=Hola%20Santiago%20Detailing%2C%20tengo%20una%20consulta%20antes%20de%20agendar." target="_blank" rel="noopener noreferrer">
+              Escribir consulta por WhatsApp
+            </a>
+          </div>
+
+          <div class="col-12 col-lg-8">
+            <div class="accordion accordion-flush sd-accordion" id="sdFaqAccordion">
+              <div class="accordion-item">
+                <h3 class="accordion-header">
+                  <button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#faq1" aria-expanded="true" aria-controls="faq1">
+                    ¿Cómo funciona la promoción de Detailing Interior desde $99.000?
+                  </button>
+                </h3>
+                <div id="faq1" class="accordion-collapse collapse show" data-bs-parent="#sdFaqAccordion">
+                  <div class="accordion-body">
+                    La tarifa promocional parte en <strong>$99.000 para City car</strong> (precio de referencia $139.990) e incluye lavado de alfombra, lavado de asientos, limpieza de techo e hidratación de plásticos. Además puedes sumar el <strong>lavado exterior por $990 adicionales</strong>. Para Sedán, SUV o Camioneta el valor se ajusta según tamaño.
+                  </div>
+                </div>
+              </div>
+
+              <div class="accordion-item">
+                <h3 class="accordion-header">
+                  <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq2" aria-expanded="false" aria-controls="faq2">
+                    ¿Cuánto demora un Detailing Interior o un Sellado Cerámico?
+                  </button>
+                </h3>
+                <div id="faq2" class="accordion-collapse collapse" data-bs-parent="#sdFaqAccordion">
+                  <div class="accordion-body">
+                    Un Detailing Interior completo toma entre <strong>4 y 6 horas</strong> incluyendo secado controlado. Un Detailing Exterior con sellado cerámico requiere entre <strong>1 y 2 días</strong> dependiendo del estado previo de la pintura y el curado del recubrimiento.
+                  </div>
+                </div>
+              </div>
+
+              <div class="accordion-item">
+                <h3 class="accordion-header">
+                  <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq3" aria-expanded="false" aria-controls="faq3">
+                    ¿El wrapping daña la pintura original del vehículo?
+                  </button>
+                </h3>
+                <div id="faq3" class="accordion-collapse collapse" data-bs-parent="#sdFaqAccordion">
+                  <div class="accordion-body">
+                    No. Al aplicarse sobre pintura original en buen estado, el vinilo automotriz actúa como una barrera física contra rayos UV y rayas superficiales, y puede retirarse más adelante conservando el color de fábrica.
+                  </div>
+                </div>
+              </div>
+
+              <div class="accordion-item">
+                <h3 class="accordion-header">
+                  <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq4" aria-expanded="false" aria-controls="faq4">
+                    ¿Puedo hacer mantención básica el mismo día que el detailing?
+                  </button>
+                </h3>
+                <div id="faq4" class="accordion-collapse collapse" data-bs-parent="#sdFaqAccordion">
+                  <div class="accordion-body">
+                    Sí. Podemos coordinar cambio de aceite, filtros o afinamiento preventivo junto con tu servicio de estética automotriz para que resuelvas todo en una sola visita a Sierra Bella 1552.
+                  </div>
+                </div>
+              </div>
+
+              <div class="accordion-item">
+                <h3 class="accordion-header">
+                  <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq5" aria-expanded="false" aria-controls="faq5">
+                    ¿Cuál es el horario de atención y dónde están ubicados?
+                  </button>
+                </h3>
+                <div id="faq5" class="accordion-collapse collapse" data-bs-parent="#sdFaqAccordion">
+                  <div class="accordion-body">
+                    Atendemos de <strong>10:00 a 19:00 hrs</strong> en <strong>Sierra Bella 1552, Santiago</strong>. Recomendamos reservar hora previamente vía WhatsApp al <strong>+56 9 4268 7175</strong> para asegurar disponibilidad en cabina.
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- WP-BLOCK: santiago-detailing/location-contact -->
+    <section id="ubicacion" class="sd-section" data-wp-section="location-contact">
+      <div class="container sd-container">
+        <div class="row g-4 g-lg-5 align-items-stretch">
+          <div class="col-12 col-lg-5 d-flex flex-column justify-content-between">
+            <div>
+              <h2 class="sd-section-title mb-3">Visítanos en Sierra Bella 1552</h2>
+              <p class="sd-section-lead mb-4">
+                Agenda tu evaluación presencial o escríbenos directo por WhatsApp con el modelo de tu auto.
+              </p>
+
+              <dl class="sd-contact-dl mb-4">
+                <div class="sd-contact-row">
+                  <dt>Dirección</dt>
+                  <dd>Sierra Bella 1552, Santiago, Chile</dd>
+                </div>
+                <div class="sd-contact-row">
+                  <dt>Horario</dt>
+                  <dd class="sd-mono-inline">10:00 a 19:00 hrs</dd>
+                </div>
+                <div class="sd-contact-row">
+                  <dt>WhatsApp</dt>
+                  <dd><a href="https://wa.me/56942687175" target="_blank" rel="noopener noreferrer" class="sd-contact-link sd-mono-inline">+56 9 4268 7175</a></dd>
+                </div>
+                <div class="sd-contact-row">
+                  <dt>Instagram</dt>
+                  <dd><a href="https://www.instagram.com/santiagodetailingcl/" target="_blank" rel="noopener noreferrer" class="sd-contact-link">@santiagodetailingcl</a></dd>
+                </div>
+              </dl>
+            </div>
+
+            <!-- Formulario rápido sin backend -> WhatsApp -->
+            <form id="sdQuickContactForm" class="sd-quick-form" novalidate>
+              <div class="sd-control-label mb-3">Consulta rápida a WhatsApp</div>
+              <div class="row g-2 mb-2">
+                <div class="col-12 col-sm-6">
+                  <label for="sdContactName" class="visually-hidden">Tu nombre</label>
+                  <input type="text" id="sdContactName" class="form-control sd-input" placeholder="Tu nombre" required maxlength="60" />
+                </div>
+                <div class="col-12 col-sm-6">
+                  <label for="sdContactCar" class="visually-hidden">Marca y modelo</label>
+                  <input type="text" id="sdContactCar" class="form-control sd-input" placeholder="Marca y modelo" required maxlength="60" />
+                </div>
+              </div>
+              <div class="mb-3">
+                <label for="sdContactMsg" class="visually-hidden">Qué necesitas para tu auto</label>
+                <textarea id="sdContactMsg" class="form-control sd-input" rows="2" placeholder="Cuéntanos qué servicio buscas (ej. Detailing interior + lavado exterior)" required maxlength="240"></textarea>
+              </div>
+              <button type="submit" class="btn sd-btn-whatsapp w-100 justify-content-center">
+                Abrir consulta en WhatsApp
+              </button>
+              <p id="sdFormFeedback" class="sd-form-feedback mt-2 mb-0" role="status" aria-live="polite"></p>
+            </form>
+          </div>
+
+          <div class="col-12 col-lg-7">
+            <div class="sd-map-frame h-100 d-flex flex-column">
+              <div class="sd-map-embed flex-grow-1">
+                <iframe
+                  title="Ubicación Santiago Detailing — Sierra Bella 1552, Santiago"
+                  src="https://www.google.com/maps?q=Sierra%20Bella%201552%2C%20Santiago%2C%20Chile&output=embed"
+                  loading="lazy"
+                  referrerpolicy="no-referrer-when-downgrade"
+                  allowfullscreen
+                ></iframe>
+              </div>
+              <div class="sd-map-bar d-flex flex-wrap align-items-center justify-content-between gap-2">
+                <span class="sd-mono-muted">Sierra Bella 1552 · Santiago Centro</span>
+                <a class="sd-inline-action" href="https://www.google.com/maps/search/?api=1&query=Sierra+Bella+1552,+Santiago,+Chile" target="_blank" rel="noopener noreferrer">
+                  Cómo llegar en Google Maps
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- WP-BLOCK: santiago-detailing/site-footer -->
+  <footer class="sd-footer" data-wp-section="footer">
+    <div class="container sd-container">
+      <div class="row g-4 align-items-center pb-4 sd-footer-top">
+        <div class="col-12 col-md-6">
+          <div class="d-flex align-items-center gap-3">
+            <span class="sd-brand-emblem">
+              <img src="../linea-grafica/assets/logo-web.png" alt="Santiago Detailing" width="40" height="40" />
+            </span>
+            <div>
+              <div class="sd-brand-name">SANTIAGO DETAILING</div>
+              <div class="sd-footer-tagline">Porque los detalles importan</div>
+            </div>
+          </div>
+        </div>
+        <div class="col-12 col-md-6">
+          <ul class="list-unstyled d-flex flex-wrap gap-3 gap-md-4 justify-content-md-end mb-0 sd-footer-links">
+            <li><a href="#servicios">Servicios</a></li>
+            <li><a href="#cotizador">Cotizador</a></li>
+            <li><a href="#antes-despues">Antes y después</a></li>
+            <li><a href="#ubicacion">Ubicación</a></li>
+            <li><a href="https://www.instagram.com/santiagodetailingcl/" target="_blank" rel="noopener noreferrer">Instagram</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="d-flex flex-column flex-sm-row justify-content-between align-items-sm-center gap-2 pt-3 sd-footer-bottom">
+        <span>Sierra Bella 1552, Santiago · 10:00 a 19:00 hrs · +56 9 4268 7175</span>
+        <span>&copy; <span id="sdYear">2026</span> Santiago Detailing</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Barra fija táctil Mobile-First (acceso inmediato al pulgar en 375px–430px) -->
+  <div class="sd-mobile-dock d-lg-none" role="region" aria-label="Acciones rápidas">
+    <a href="#cotizador" class="sd-dock-btn sd-dock-btn--secondary">
+      Cotizar
+    </a>
+    <a href="https://wa.me/56942687175?text=Hola%20Santiago%20Detailing%2C%20quiero%20cotizar%20un%20servicio%20para%20mi%20auto." target="_blank" rel="noopener noreferrer" class="sd-dock-btn sd-dock-btn--whatsapp">
+      <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.52 3.48A11.86 11.86 0 0 0 12.06 0C5.49 0 .14 5.35.14 11.92c0 2.1.55 4.15 1.59 5.96L0 24l6.29-1.65a11.87 11.87 0 0 0 5.77 1.47h.01c6.57 0 11.92-5.35 11.92-11.92 0-3.18-1.24-6.17-3.47-8.42Zm-8.46 18.33h-.01a9.87 9.87 0 0 1-5.04-1.38l-.36-.21-3.73.98.99-3.64-.24-.37a9.87 9.87 0 0 1-1.52-5.27c0-5.46 4.44-9.9 9.91-9.9 2.65 0 5.13 1.03 7 2.9a9.83 9.83 0 0 1 2.9 7.01c0 5.46-4.44 9.88-9.9 9.88Zm5.43-7.41c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.17-.17.2-.35.22-.65.07-.3-.15-1.26-.46-2.4-1.48-.89-.79-1.49-1.77-1.66-2.07-.17-.3-.02-.46.13-.61.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.07-.15-.67-1.61-.92-2.2-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.79.37-.27.3-1.04 1.02-1.04 2.48s1.07 2.88 1.22 3.08c.15.2 2.1 3.2 5.08 4.49.71.31 1.26.49 1.69.63.71.23 1.36.2 1.87.12.57-.09 1.76-.72 2.01-1.41.25-.7.25-1.29.17-1.41-.07-.12-.27-.2-.57-.35Z"/></svg>
+      <span>WhatsApp</span>
+    </a>
+  </div>
+
+  <!-- Bootstrap 5.3.3 Bundle JS (Offcanvas + Accordion) -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js" integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz" crossorigin="anonymous" defer></script>
+  <script src="./app.js" defer></script>
+</body>
+</html>
